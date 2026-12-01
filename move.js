@@ -999,7 +999,7 @@ const MOVES = {
             type: "エスパー", pwr: 90, eng: 50 },
         "シンクロノイズ": {
             nameEn: "Synchronoise",
-            type: "エスパー", pwr: 80, eng: 50 },
+            type: "エスパー", pwr: 65, eng: 35 },
         "ミストボール": {
             nameEn: "Mist Ball",
             type: "エスパー", pwr: 120, eng: 60,
