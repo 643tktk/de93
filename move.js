@@ -84,7 +84,7 @@ const MOVES = {
             type: "みず", pwr: 3, eng: 3, turns: 1 },
         "みずびたし": {
             nameEn: "Soak",
-            type: "みず", pwr: 6, eng: 8, turns: 3 },
+            type: "みず", pwr: 6, eng: 8, turns: 2 },
         "めざめるパワー(水)": {
             nameEn: "Hidden Power (Water)",
             type: "みず", pwr: 9, eng: 8, turns: 3 },
