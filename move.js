@@ -813,6 +813,9 @@ const MOVES = {
         "れいとうビーム": {
             nameEn: "Ice Beam",
             type: "こおり", pwr: 90, eng: 55 },
+        "れいとうビーム+": {
+            nameEn: "Ice Beam+",
+            type: "こおり", pwr: 80, eng: 50 },
 
         /* かくとう (Fighting) */
         "インファイト": {
