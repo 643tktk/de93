@@ -1003,6 +1003,9 @@ const MOVES = {
         "シンクロノイズ": {
             nameEn: "Synchronoise",
             type: "エスパー", pwr: 65, eng: 35 },
+        "フォトンゲイザー": {
+            nameEn: "Photon Geyser",
+            type: "エスパー", pwr: 135, eng: 65 },
         "ミストボール": {
             nameEn: "Mist Ball",
             type: "エスパー", pwr: 120, eng: 60,

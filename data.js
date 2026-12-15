@@ -10598,8 +10598,8 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
-        "released": false,
+        "LegacyMove2": ["フォトンゲイザー"],
+        "released": true,
         "category": ["legendary", "ub"]
     },
     "801":               {"dex":  801,"name": "マギアナ", "nameEn": "Magearna",
