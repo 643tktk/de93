@@ -12129,7 +12129,7 @@ const POKEMON_DATA = {
         "move1": ["ひのこ", "やきつくす"],
         "LegacyMove1": [],
         "move2": ["ニトロチャージ", "ねっぷう", "かえんほうしゃ", "サイコショック"],
-        "LegacyMove2": [],
+        "LegacyMove2": ["アーマーキャノン"],
         "released": true,
         "category": ["normal"]
     },
@@ -12139,7 +12139,7 @@ const POKEMON_DATA = {
         "move1": ["ひのこ", "やきつくす"],
         "LegacyMove1": [],
         "move2": ["シャドーボール", "ニトロチャージ", "ねっぷう", "かえんほうしゃ"],
-        "LegacyMove2": [],
+        "LegacyMove2": ["むねんのつるぎ"],
         "released": true,
         "category": ["normal"]
     },

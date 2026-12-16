@@ -463,8 +463,13 @@ const MOVES = {
         /* ほのお (Fire) */
         "Vジェネレート": {
             nameEn: "V-create",
-            type: "ほのお", pwr: 95, eng: 40,
+            type: "ほのお", pwr: 90, eng: 40,
             effects: [{ target: "self",     stat: "def", stage: -3}],
+            chance: 1.0 },
+        "アーマーキャノン": {
+            nameEn: "Armor Cannon",
+            type: "ほのお", pwr: 95, eng: 40,
+            effects: [{ target: "self",     stat: "def", stage: -2}],
             chance: 1.0 },
         "ウェザーボール(炎)": {
             nameEn: "Weather Ball (Fire)",
@@ -539,6 +544,11 @@ const MOVES = {
             nameEn: "Mystical Fire+",
             type: "ほのお", pwr: 50, eng: 40,
             effects: [{ target: "opponent", stat: "atk", stage: -1}],
+            chance: 1.0 },
+        "むねんのつるぎ": {
+            nameEn: "Bitter Blade",
+            type: "ほのお", pwr: 60, eng: 35,
+            effects: [{ target: "self",     stat: "def", stage: 1}],
             chance: 1.0 },
 
         /* みず (Water) */
