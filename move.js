@@ -778,7 +778,7 @@ const MOVES = {
             nameEn: "Weather Ball (Ice)",
             type: "こおり", pwr: 60, eng: 35 },
         "ウェザーボール+(氷)": {
-            nameEn: "Weather Ball (Ice)",
+            nameEn: "Weather Ball+ (Ice)",
             type: "こおり", pwr: 50, eng: 35 },
         "オーロラビーム": {
             nameEn: "Aurora Beam",
@@ -1330,7 +1330,7 @@ const MOVES = {
             effects: [{ target: "opponent", stat: "atk", stage: -1}],
             chance: 0.1 },
         "ムーンフォース+": {
-            nameEn: "Moonblast",
+            nameEn: "Moonblast+",
             type: "フェアリー", pwr: 80, eng: 50,
             effects: [{ target: "opponent", stat: "atk", stage: -1}],
             chance: 0.1 }
