@@ -329,7 +329,7 @@ const MOVES = {
         /* ノーマル (Normal) */
         "ウェザーボール(ノーマル)": {
             nameEn: "Weather Ball (Normal)",
-            type: "ノーマル", pwr: 55, eng: 35 },
+            type: "ノーマル", pwr: 60, eng: 35 },
         "おんがえし": {
             nameEn: "Return",
             type: "ノーマル", pwr: 130, eng: 70 },
@@ -473,7 +473,7 @@ const MOVES = {
             chance: 1.0 },
         "ウェザーボール(炎)": {
             nameEn: "Weather Ball (Fire)",
-            type: "ほのお", pwr: 55, eng: 35 },
+            type: "ほのお", pwr: 60, eng: 35 },
         "オーバーヒート": {
             nameEn: "Overheat",
             type: "ほのお", pwr: 130, eng: 55,
@@ -575,7 +575,7 @@ const MOVES = {
             chance: 0.3 },
         "ウェザーボール(水)": {
             nameEn: "Weather Ball (Water)",
-            type: "みず", pwr: 55, eng: 35 },
+            type: "みず", pwr: 60, eng: 35 },
         "うたかたのアリア": {
             nameEn: "Sparkling Aria",
             type: "みず", pwr: 80, eng: 45 },
@@ -776,7 +776,7 @@ const MOVES = {
         /* こおり (Ice) */
         "ウェザーボール(氷)": {
             nameEn: "Weather Ball (Ice)",
-            type: "こおり", pwr: 55, eng: 35 },
+            type: "こおり", pwr: 60, eng: 35 },
         "ウェザーボール+(氷)": {
             nameEn: "Weather Ball (Ice)",
             type: "こおり", pwr: 50, eng: 35 },
@@ -1085,7 +1085,7 @@ const MOVES = {
             type: "いわ", pwr: 70, eng: 40 },
         "ウェザーボール(岩)": {
             nameEn: "Weather Ball (Rock)",
-            type: "いわ", pwr: 55, eng: 35 },
+            type: "いわ", pwr: 60, eng: 35 },
         "がんせきふうじ": {
             nameEn: "Rock Tomb",
             type: "いわ", pwr: 75, eng: 50,
