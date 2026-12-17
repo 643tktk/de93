@@ -6099,7 +6099,7 @@ const POKEMON_DATA = {
         "LegacyMove1": [],
         "move2": ["シャドーボール", "ゆきなだれ", "トリプルアクセル", "かみくだく", "ウェザーボール+(氷)"],
         "LegacyMove2": ["おんがえし"],
-        "released": false,
+        "released": true,
         "category": ["mega"]
     },
     "479":               {"dex":  479,"name": "ロトム", "nameEn": "Rotom",
