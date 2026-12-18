@@ -82,6 +82,155 @@
       margin-bottom: 6px;
     }
 
+    /* 所有タイプ / タイプ相性 チップ選択UI（横9 × 縦2） */
+    .type-filter-block {
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .type-group-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+
+    .affinity-rank-group,
+    .pos-type-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .affinity-rank-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background-color: #f8fafc;
+      color: #334155;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      text-align: left;
+    }
+
+    .affinity-rank-toggle:hover {
+      background-color: #f1f5f9;
+    }
+
+    .affinity-rank-group.has-selection .affinity-rank-toggle,
+    .pos-type-group.has-selection .affinity-rank-toggle {
+      border-color: #2c3e50;
+      background-color: #eef2f6;
+      color: #0f172a;
+    }
+
+    .affinity-rank-meta {
+      font-size: 11px;
+      font-weight: 600;
+      color: #64748b;
+    }
+
+    .affinity-rank-body {
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      padding: 4px 2px 2px;
+    }
+
+    .affinity-rank-group.expanded .affinity-rank-body,
+    .pos-type-group.expanded .affinity-rank-body {
+      display: flex;
+    }
+
+    .affinity-group-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .affinity-bound-btn {
+      padding: 4px 10px;
+      font-size: 12px;
+      border-radius: 12px;
+      border: 1px solid #cbd5e1;
+      background: #f1f5f9;
+      cursor: pointer;
+      color: #334155;
+      transition: all 0.15s ease;
+    }
+
+    .affinity-bound-btn.active {
+      background: #2c3e50;
+      color: #fff;
+      border-color: #2c3e50;
+    }
+
+    .type-chip-grid {
+      display: grid;
+      grid-template-columns: repeat(9, 1fr);
+      gap: 6px;
+    }
+
+    .type-chip-btn {
+      --type-color: #94a3b8;
+      width: 100%;
+      height: 34px;
+      border-radius: 8px;
+      border: 2px solid transparent;
+      background-color: var(--type-color);
+      color: #ffffff;
+      text-shadow: 0 0 2px rgba(0, 0, 0, 0.35);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+      user-select: none;
+      opacity: 0.5;
+    }
+
+    /* タイプ別の色 */
+    .type-chip-btn[data-type="ノーマル"] { --type-color: rgb(148, 148, 148); }
+    .type-chip-btn[data-type="くさ"] { --type-color: rgb(118, 168, 83); }
+    .type-chip-btn[data-type="ほのお"] { --type-color: rgb(213, 115, 74); }
+    .type-chip-btn[data-type="みず"] { --type-color: rgb(93, 131, 192); }
+    .type-chip-btn[data-type="でんき"] { --type-color: rgb(241, 217, 105); }
+    .type-chip-btn[data-type="むし"] { --type-color: rgb(159, 162, 82); }
+    .type-chip-btn[data-type="ひこう"] { --type-color: rgb(169, 194, 228); }
+    .type-chip-btn[data-type="いわ"] { --type-color: rgb(190, 184, 142); }
+    .type-chip-btn[data-type="どく"] { --type-color: rgb(110, 82, 148); }
+    .type-chip-btn[data-type="じめん"] { --type-color: rgb(150, 120, 75); }
+    .type-chip-btn[data-type="こおり"] { --type-color: rgb(131, 198, 231); }
+    .type-chip-btn[data-type="かくとう"] { --type-color: rgb(214, 159, 82); }
+    .type-chip-btn[data-type="エスパー"] { --type-color: rgb(207, 113, 125); }
+    .type-chip-btn[data-type="ゴースト"] { --type-color: rgb(99, 74, 110); }
+    .type-chip-btn[data-type="ドラゴン"] { --type-color: rgb(95, 92, 163); }
+    .type-chip-btn[data-type="あく"] { --type-color: rgb(75, 73, 72); }
+    .type-chip-btn[data-type="はがね"] { --type-color: rgb(119, 167, 198); }
+    .type-chip-btn[data-type="フェアリー"] { --type-color: rgb(212, 181, 210); }
+
+    .type-chip-btn:hover {
+      opacity: 0.75;
+    }
+
+    /* 選択中：色を濃く表示し、枠線を付ける */
+    .type-chip-btn.active {
+      opacity: 1;
+      color: #ffffff;
+      border-color: #1f2937;
+    }
+
     .input-group-row {
       display: flex;
       align-items: center;
@@ -299,63 +448,6 @@
       margin: 12px 0;
     }
 
-    .cond-popover {
-      position: absolute;
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-      padding: 8px;
-      z-index: 1100;
-      display: none;
-      min-width: 140px;
-    }
-    .cond-popover.active {
-      display: block;
-    }
-
-    .popover-header {
-      font-size: 11px;
-      font-weight: bold;
-      color: #64748b;
-      margin-top: 4px;
-      margin-bottom: 4px;
-      padding-left: 4px;
-    }
-    .popover-header:first-child {
-      margin-top: 0;
-    }
-
-    .cond-option {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13px;
-      padding: 5px 8px;
-      cursor: pointer;
-      border-radius: 4px;
-      color: #334155;
-      user-select: none;
-    }
-    .cond-option:hover {
-      background-color: #f1f5f9;
-    }
-    .cond-option.selected {
-      font-weight: 600;
-      color: #0f172a;
-    }
-
-    .check-icon {
-      width: 14px;
-      display: inline-block;
-      text-align: center;
-      font-size: 12px;
-      visibility: hidden;
-    }
-    .cond-option.selected .check-icon {
-      visibility: visible;
-    }
-
     .remove-btn {
       padding: 6px 10px;
       font-size: 13px;
@@ -504,7 +596,6 @@
       flex: 1.5;
     }
 
-    /* ポケモン名クリック時の技一覧展開エリア */
     .pokemon-moves-detail {
       background-color: #f8fafc;
       border: 1px solid #cbd5e1;
@@ -657,7 +748,42 @@
       visibility: visible;
     }
 
-    /* スマートフォン向けレスポンシブ対応 */
+
+    /* 技1タイプ / 技2タイプ 展開UI */
+    .move-type-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0;
+      padding: 0;
+      border: none;
+      background: none;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .move-type-section.has-selection .move-type-toggle {
+      color: #0f172a;
+    }
+
+    .move-type-body {
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      padding: 8px 2px 2px;
+    }
+
+    .move-type-section.expanded .move-type-body {
+      display: flex;
+    }
+
+    .move-type-section .move-type-toggle + .move-type-body,
+    .move-type-section > .checkbox-group {
+      margin-top: 0;
+    }
+
     @media (max-width: 480px) {
       body {
         padding: 8px;
@@ -666,6 +792,16 @@
 
       .card {
         padding: 16px;
+      }
+
+      .type-chip-grid {
+        gap: 4px;
+      }
+
+      .type-chip-btn {
+        height: 30px;
+        font-size: 12px;
+        border-radius: 6px;
       }
 
       .result-pokemon-row {
@@ -711,7 +847,6 @@
       }
     }
 
-    /* 画面上部固定バー */
     .sticky-top-bar {
       position: fixed;
       top: 0;
@@ -772,7 +907,6 @@
     <div>
       <div class="section-title">・ 種類 / 実装</div>
       <div class="category-toggle-container">
-
         <div class="category-toggle-row">
           <span class="category-label">一般</span>
           <div class="toggle-group" data-category="normal">
@@ -780,7 +914,6 @@
             <button type="button" class="toggle-btn" data-value="no">無</button>
           </div>
         </div>
-
         <div class="category-toggle-row">
           <span class="category-label">メガシンカ</span>
           <div class="toggle-group" data-category="mega">
@@ -788,7 +921,6 @@
             <button type="button" class="toggle-btn" data-value="no">無</button>
           </div>
         </div>
-
         <div class="category-toggle-row">
           <span class="category-label">伝説</span>
           <div class="toggle-group" data-category="legendary">
@@ -796,7 +928,6 @@
             <button type="button" class="toggle-btn" data-value="no">無</button>
           </div>
         </div>
-
         <div class="category-toggle-row">
           <span class="category-label">幻</span>
           <div class="toggle-group" data-category="mythical">
@@ -804,7 +935,6 @@
             <button type="button" class="toggle-btn" data-value="no">無</button>
           </div>
         </div>
-
         <div class="category-toggle-row">
           <span class="category-label">UB</span>
           <div class="toggle-group" data-category="ub">
@@ -812,7 +942,6 @@
             <button type="button" class="toggle-btn" data-value="no">無</button>
           </div>
         </div>
-
         <div class="category-toggle-row">
           <span class="category-label">パラドックス</span>
           <div class="toggle-group" data-category="paradox">
@@ -820,7 +949,6 @@
             <button type="button" class="toggle-btn" data-value="no">無</button>
           </div>
         </div>
-
         <div class="category-toggle-row">
           <span class="category-label">未実装</span>
           <div class="toggle-group" data-category="unreleased">
@@ -828,7 +956,6 @@
             <button type="button" class="toggle-btn active" data-value="no">無</button>
           </div>
         </div>
-
       </div>
     </div>
 
@@ -860,33 +987,293 @@
 
     <div class="divider"></div>
 
-    <!-- 1-1. 所有タイプ -->
+    <!-- 1-1. 所有タイプ（「一致」「除外」をそれぞれクリックで展開） -->
     <div>
       <div class="section-title">・ 所有タイプ</div>
-      <div id="posTypeInputsContainer"></div>
-      <button type="button" class="add-btn" id="addPosTypeBtn">項目追加 (最大6つまで)</button>
+      <div class="type-filter-block" id="posTypeFilterBlock">
+        <!-- 一致 -->
+        <div class="pos-type-group" id="posTypeMatchGroup" data-mode="一致">
+          <button type="button" class="affinity-rank-toggle" id="posTypeMatchToggle" aria-expanded="false">
+            <span>一致</span>
+            <span class="affinity-rank-meta" id="posTypeMatchMeta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="type-chip-grid" id="posTypeMatchGrid">
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn" data-mode="一致" data-type="フェアリー">妖</button>
+            </div>
 
-      <div class="checkbox-group" style="margin-top: 8px;">
-        <label class="checkbox-label"><input type="checkbox" id="posTypeOrSearch"> OR検索</label>
-      </div>
+            <div class="checkbox-group" style="margin-top: 2px;">
+              <label class="checkbox-label"><input type="checkbox" id="posTypeOrSearch"> OR検索</label>
+            </div>
 
-      <div class="pill-selector" style="margin-top: 8px;">
-        <button type="button" class="pill-btn active" data-value="all" id="typeCategoryAll">すべて</button>
-        <button type="button" class="pill-btn" data-value="single" id="typeCategorySingle">単タイプ</button>
-        <button type="button" class="pill-btn" data-value="dual" id="typeCategoryDual">複合タイプ</button>
+            <div class="pill-selector" style="margin-top: 2px;">
+              <button type="button" class="pill-btn active" data-value="all" id="typeCategoryAll">すべて</button>
+              <button type="button" class="pill-btn" data-value="single" id="typeCategorySingle">単タイプ</button>
+              <button type="button" class="pill-btn" data-value="dual" id="typeCategoryDual">複合タイプ</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 除外 -->
+        <div class="pos-type-group" id="posTypeExcludeGroup" data-mode="除外">
+          <button type="button" class="affinity-rank-toggle" id="posTypeExcludeToggle" aria-expanded="false">
+            <span>除外</span>
+            <span class="affinity-rank-meta" id="posTypeExcludeMeta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="type-chip-grid" id="posTypeExcludeGrid">
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn" data-mode="除外" data-type="フェアリー">妖</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
     <div class="divider"></div>
 
-    <!-- 1-2. タイプ相性 -->
+    <!-- 1-2. タイプ相性（初期はランク名のみ・クリックで展開） -->
     <div>
       <div class="section-title">・ タイプ相性</div>
-      <div id="affinityInputsContainer"></div>
-      <button type="button" class="add-btn" id="addAffinityBtn">項目追加 (最大5つまで)</button>
+      <div class="type-filter-block" id="affinityFilterBlock">
+        <!-- 二重弱点 -->
+        <div class="affinity-rank-group" data-rank="二重弱点">
+          <button type="button" class="affinity-rank-toggle" aria-expanded="false">
+            <span>二重弱点</span>
+            <span class="affinity-rank-meta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="affinity-group-header">
+              <button type="button" class="affinity-bound-btn" data-bound="以下">以下</button>
+            </div>
+            <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重弱点" data-type="フェアリー">妖</button>
+            </div>
+          </div>
+        </div>
 
-      <div class="checkbox-group" style="margin-top: 8px;">
-        <label class="checkbox-label"><input type="checkbox" id="affinityOrSearch"> OR検索</label>
+        <!-- 弱点 -->
+        <div class="affinity-rank-group" data-rank="弱点">
+          <button type="button" class="affinity-rank-toggle" aria-expanded="false">
+            <span>弱点</span>
+            <span class="affinity-rank-meta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="affinity-group-header">
+              <button type="button" class="affinity-bound-btn" data-bound="以上">以上</button>
+              <button type="button" class="affinity-bound-btn" data-bound="以下">以下</button>
+            </div>
+            <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="弱点" data-type="フェアリー">妖</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 等倍 -->
+        <div class="affinity-rank-group" data-rank="等倍">
+          <button type="button" class="affinity-rank-toggle" aria-expanded="false">
+            <span>等倍</span>
+            <span class="affinity-rank-meta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="affinity-group-header">
+              <button type="button" class="affinity-bound-btn" data-bound="以上">以上</button>
+              <button type="button" class="affinity-bound-btn" data-bound="以下">以下</button>
+            </div>
+            <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="等倍" data-type="フェアリー">妖</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 耐性 -->
+        <div class="affinity-rank-group" data-rank="耐性">
+          <button type="button" class="affinity-rank-toggle" aria-expanded="false">
+            <span>耐性</span>
+            <span class="affinity-rank-meta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="affinity-group-header">
+              <button type="button" class="affinity-bound-btn" data-bound="以上">以上</button>
+              <button type="button" class="affinity-bound-btn" data-bound="以下">以下</button>
+            </div>
+            <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="耐性" data-type="フェアリー">妖</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 二重耐性 -->
+        <div class="affinity-rank-group" data-rank="二重耐性">
+          <button type="button" class="affinity-rank-toggle" aria-expanded="false">
+            <span>二重耐性</span>
+            <span class="affinity-rank-meta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="affinity-group-header">
+              <button type="button" class="affinity-bound-btn" data-bound="以上">以上</button>
+              <button type="button" class="affinity-bound-btn" data-bound="以下">以下</button>
+            </div>
+            <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="二重耐性" data-type="フェアリー">妖</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 三重耐性 -->
+        <div class="affinity-rank-group" data-rank="三重耐性">
+          <button type="button" class="affinity-rank-toggle" aria-expanded="false">
+            <span>三重耐性</span>
+            <span class="affinity-rank-meta">未選択</span>
+          </button>
+          <div class="affinity-rank-body">
+            <div class="affinity-group-header">
+              <button type="button" class="affinity-bound-btn" data-bound="以上">以上</button>
+            </div>
+            <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn affinity-chip-btn" data-rank="三重耐性" data-type="フェアリー">妖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="checkbox-group" style="margin-top: 4px;">
+          <label class="checkbox-label"><input type="checkbox" id="affinityOrSearch"> OR検索</label>
+        </div>
       </div>
     </div>
 
@@ -905,12 +1292,34 @@
 
     <div class="divider"></div>
 
-    <!-- 3. 技1タイプ -->
-    <div>
-      <div class="section-title">・ 技1タイプ</div>
-      <div id="move1TypeInputsContainer"></div>
-      <button type="button" class="add-btn" id="addMove1TypeBtn">項目追加 (最大5つまで)</button>
-
+    <!-- 3-1. 技1タイプ（見出しクリックで展開） -->
+    <div class="move-type-section" id="move1TypeSection">
+      <button type="button" class="section-title move-type-toggle" aria-expanded="false">
+        <span>・ 技1タイプ</span>
+        <span class="affinity-rank-meta">未選択</span>
+      </button>
+      <div class="move-type-body">
+        <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn" data-type="フェアリー">妖</button>
+        </div>
+      </div>
       <div class="checkbox-group" style="margin-top: 8px;">
         <label class="checkbox-label"><input type="checkbox" id="move1TypeOrSearch"> OR検索</label>
       </div>
@@ -918,12 +1327,34 @@
 
     <div class="divider"></div>
 
-    <!-- 3-2. 技2タイプ -->
-    <div>
-      <div class="section-title">・ 技2タイプ</div>
-      <div id="move2TypeInputsContainer"></div>
-      <button type="button" class="add-btn" id="addMove2TypeBtn">項目追加 (最大5つまで)</button>
-
+    <!-- 3-2. 技2タイプ（見出しクリックで展開） -->
+    <div class="move-type-section" id="move2TypeSection">
+      <button type="button" class="section-title move-type-toggle" aria-expanded="false">
+        <span>・ 技2タイプ</span>
+        <span class="affinity-rank-meta">未選択</span>
+      </button>
+      <div class="move-type-body">
+        <div class="type-chip-grid">
+              <button type="button" class="type-chip-btn" data-type="ノーマル">普</button>
+              <button type="button" class="type-chip-btn" data-type="くさ">草</button>
+              <button type="button" class="type-chip-btn" data-type="ほのお">炎</button>
+              <button type="button" class="type-chip-btn" data-type="みず">水</button>
+              <button type="button" class="type-chip-btn" data-type="でんき">電</button>
+              <button type="button" class="type-chip-btn" data-type="むし">虫</button>
+              <button type="button" class="type-chip-btn" data-type="ひこう">飛</button>
+              <button type="button" class="type-chip-btn" data-type="いわ">岩</button>
+              <button type="button" class="type-chip-btn" data-type="どく">毒</button>
+              <button type="button" class="type-chip-btn" data-type="じめん">地</button>
+              <button type="button" class="type-chip-btn" data-type="こおり">氷</button>
+              <button type="button" class="type-chip-btn" data-type="かくとう">格</button>
+              <button type="button" class="type-chip-btn" data-type="エスパー">超</button>
+              <button type="button" class="type-chip-btn" data-type="ゴースト">霊</button>
+              <button type="button" class="type-chip-btn" data-type="ドラゴン">竜</button>
+              <button type="button" class="type-chip-btn" data-type="あく">悪</button>
+              <button type="button" class="type-chip-btn" data-type="はがね">鋼</button>
+              <button type="button" class="type-chip-btn" data-type="フェアリー">妖</button>
+        </div>
+      </div>
       <div class="checkbox-group" style="margin-top: 8px;">
         <label class="checkbox-label"><input type="checkbox" id="move2TypeOrSearch"> OR検索</label>
       </div>
@@ -991,30 +1422,142 @@
   </div>
 </div>
 
-<!-- 所有タイプ用 Popover -->
-<div class="cond-popover" id="posCondPopover">
-  <div class="cond-option selected" data-group="possession" data-value="一致"><span class="check-icon">✓</span>一致</div>
-  <div class="cond-option" data-group="possession" data-value="除外"><span class="check-icon">✓</span>除外</div>
-</div>
-
-<!-- タイプ相性用 Popover -->
-<div class="cond-popover" id="affinityCondPopover">
-  <div class="cond-option selected" data-group="affinity" data-value="二重弱点"><span class="check-icon">✓</span>二重弱点</div>
-  <div class="cond-option" data-group="affinity" data-value="弱点"><span class="check-icon">✓</span>弱点</div>
-  <div class="cond-option" data-group="affinity" data-value="等倍"><span class="check-icon">✓</span>等倍</div>
-  <div class="cond-option" data-group="affinity" data-value="耐性"><span class="check-icon">✓</span>耐性</div>
-  <div class="cond-option" data-group="affinity" data-value="二重耐性"><span class="check-icon">✓</span>二重耐性</div>
-  <div class="cond-option" data-group="affinity" data-value="三重耐性"><span class="check-icon">✓</span>三重耐性</div>
-</div>
-
-<!-- サブ Popover (以上 / 以下) -->
-<div class="cond-popover" id="subCondPopover">
-  <div class="cond-option selected" data-value="-"><span class="check-icon">✓</span>-</div>
-  <div class="cond-option" data-value="以上"><span class="check-icon">✓</span>以上</div>
-  <div class="cond-option" data-value="以下"><span class="check-icon">✓</span>以下</div>
-</div>
-
 <script>
+  let selectedTypeCategory = 'all';
+
+  function updatePosTypeMatchMeta() {
+    const group = document.getElementById('posTypeMatchGroup');
+    const metaEl = document.getElementById('posTypeMatchMeta');
+    if (!group || !metaEl) return;
+
+    const matchTypes = Array.from(document.querySelectorAll('#posTypeMatchGrid .type-chip-btn.active')).map(b => b.innerText);
+    const isOr = document.getElementById('posTypeOrSearch')?.checked;
+
+    const parts = [];
+    if (matchTypes.length > 0) parts.push(matchTypes.join('・'));
+    if (selectedTypeCategory === 'single') parts.push('単タイプ');
+    if (selectedTypeCategory === 'dual') parts.push('複合タイプ');
+    if (isOr && matchTypes.length > 1) parts.push('OR');
+
+    if (parts.length === 0) {
+      group.classList.remove('has-selection');
+      metaEl.innerText = '未選択';
+    } else {
+      group.classList.add('has-selection');
+      metaEl.innerText = parts.join(' / ');
+    }
+  }
+
+  function updatePosTypeExcludeMeta() {
+    const group = document.getElementById('posTypeExcludeGroup');
+    const metaEl = document.getElementById('posTypeExcludeMeta');
+    if (!group || !metaEl) return;
+
+    const excludeTypes = Array.from(document.querySelectorAll('#posTypeExcludeGrid .type-chip-btn.active')).map(b => b.innerText);
+
+    if (excludeTypes.length === 0) {
+      group.classList.remove('has-selection');
+      metaEl.innerText = '未選択';
+    } else {
+      group.classList.add('has-selection');
+      metaEl.innerText = excludeTypes.join('・');
+    }
+  }
+
+  function updateAffinityGroupMeta(group) {
+    const selectedTypes = Array.from(group.querySelectorAll('.affinity-chip-btn.active')).map(b => b.innerText);
+    const activeBound = group.querySelector('.affinity-bound-btn.active');
+    const metaEl = group.querySelector('.affinity-rank-meta');
+
+    if (selectedTypes.length === 0 && !activeBound) {
+      group.classList.remove('has-selection');
+      if (metaEl) metaEl.innerText = '未選択';
+      return;
+    }
+
+    group.classList.add('has-selection');
+    const parts = [];
+    if (activeBound) parts.push(activeBound.dataset.bound);
+    if (selectedTypes.length > 0) parts.push(selectedTypes.join('・'));
+    if (metaEl) metaEl.innerText = parts.join(' / ');
+  }
+
+  function updateMoveTypeMeta(section) {
+    const selectedTypes = Array.from(section.querySelectorAll('.type-chip-btn.active')).map(b => b.innerText);
+    const metaEl = section.querySelector('.affinity-rank-meta');
+    if (selectedTypes.length === 0) {
+      section.classList.remove('has-selection');
+      if (metaEl) metaEl.innerText = '未選択';
+    } else {
+      section.classList.add('has-selection');
+      if (metaEl) metaEl.innerText = selectedTypes.join('・');
+    }
+  }
+
+  // 技1タイプ / 技2タイプ 見出しクリックで展開／折りたたみ
+  document.querySelectorAll('.move-type-section').forEach(section => {
+    const toggleBtn = section.querySelector('.move-type-toggle');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const expanded = section.classList.toggle('expanded');
+        toggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      });
+    }
+  });
+
+  // 所有タイプ（「一致」「除外」）見出しクリックで展開／折りたたみ
+  document.querySelectorAll('#posTypeFilterBlock .pos-type-group').forEach(group => {
+    const toggleBtn = group.querySelector('.affinity-rank-toggle');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const expanded = group.classList.toggle('expanded');
+        toggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      });
+    }
+  });
+
+  const posTypeOrSearchEl = document.getElementById('posTypeOrSearch');
+  if (posTypeOrSearchEl) {
+    posTypeOrSearchEl.addEventListener('change', updatePosTypeMatchMeta);
+  }
+
+  // 所有タイプ / タイプ相性 チップボタンのトグル（初期状態は全て未選択）
+  document.querySelectorAll('.type-chip-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.classList.toggle('active');
+      const group = btn.closest('.affinity-rank-group');
+      if (group) updateAffinityGroupMeta(group);
+      if (btn.closest('#posTypeMatchGroup')) updatePosTypeMatchMeta();
+      if (btn.closest('#posTypeExcludeGroup')) updatePosTypeExcludeMeta();
+      const moveSection = btn.closest('.move-type-section');
+      if (moveSection) updateMoveTypeMeta(moveSection);
+    });
+  });
+
+  // タイプ相性 ランク見出しクリックで展開／折りたたみ
+  document.querySelectorAll('.affinity-rank-group').forEach(group => {
+    const toggleBtn = group.querySelector('.affinity-rank-toggle');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const expanded = group.classList.toggle('expanded');
+        toggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      });
+    }
+
+    // 以上/以下ボタン（各ランクグループ内で単一選択・再クリックで解除）
+    const boundBtns = group.querySelectorAll('.affinity-bound-btn');
+    boundBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const isActive = btn.classList.contains('active');
+        boundBtns.forEach(b => b.classList.remove('active'));
+        if (!isActive) {
+          btn.classList.add('active');
+        }
+        updateAffinityGroupMeta(group);
+      });
+    });
+  });
+
   // スクロール検知による上部ボタンの表示・非表示切り替え
   const stickyTopBar = document.getElementById('stickyTopBar');
   const changeCondBtn = document.getElementById('changeCondBtn');
@@ -1098,7 +1641,6 @@
     return 0.7903;
   }
 
-  // CP計算（HP含め端数処理せず、最終結果のみ小数点以下切り捨て）
   function calcCP(baseAtk, baseDef, baseHp, ivAtk, ivDef, ivHp, cpm) {
     const rawAtk = (baseAtk + ivAtk) * cpm;
     const rawDef = (baseDef + ivDef) * cpm;
@@ -1107,7 +1649,6 @@
     return Math.max(10, cp);
   }
 
-  // SCP計算（HPのみ小数点以下切り捨て、最終SCPも小数点以下切り捨て）
   function calcSCP(baseAtk, baseDef, baseHp, ivAtk, ivDef, ivHp, cpm) {
     const atk = (baseAtk + ivAtk) * cpm;
     const def = (baseDef + ivDef) * cpm;
@@ -1115,7 +1656,6 @@
     return Math.floor(Math.pow(atk * def * hp, 2 / 3) / 10);
   }
 
-  // 全個体値（0〜15）の組み合わせで最大SCPを探索
   function getMaxSCPDataForPokemon(pokemon, maxCp) {
     const base = pokemon.stats;
     if (!base) return { scp: 0, atk: 0, def: 0, hp: 0 };
@@ -1184,26 +1724,10 @@
       const target = e.target === 'self' ? '自身' : e.target === 'opponent' ? '相手' : e.target;
       const stat = e.stat === 'atk' ? '攻撃' : e.stat === 'def' ? '防御' : e.stat;
       const stage = e.stage > 0 ? `+${e.stage}` : `${e.stage}`;
-      
       return `${target}${stat}${stage}`;
     });
 
     return `${textList.join(' / ')}${probText}`;
-  }
-
-  const posCondPopover = document.getElementById('posCondPopover');
-  const affinityCondPopover = document.getElementById('affinityCondPopover');
-  const subCondPopover = document.getElementById('subCondPopover');
-  
-  let activeCondButton = null;
-  let activeSubCondButton = null;
-
-  function closeAllPopovers() {
-    if (posCondPopover) posCondPopover.classList.remove('active');
-    if (affinityCondPopover) affinityCondPopover.classList.remove('active');
-    if (subCondPopover) subCondPopover.classList.remove('active');
-    activeCondButton = null;
-    activeSubCondButton = null;
   }
 
   function hideAllAdvSuggestions() {
@@ -1213,7 +1737,7 @@
     });
   }
 
-  function createInputRow(placeholderText, condType = null, isRemovable = false, onRemove = null, listType = null) {
+  function createInputRow(placeholderText, isRemovable = false, onRemove = null, listType = null) {
     const row = document.createElement('div');
     row.className = 'input-group-row';
 
@@ -1259,94 +1783,6 @@
     });
 
     setupAutocomplete(input, sugList, listType);
-
-    if (condType === 'possession') {
-      const condBtn = document.createElement('button');
-      condBtn.type = 'button';
-      condBtn.className = 'cond-btn';
-      condBtn.innerText = '一致';
-      condBtn.dataset.group = 'possession';
-      condBtn.dataset.value = '一致';
-
-      condBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (activeCondButton === condBtn && posCondPopover.classList.contains('active')) {
-          closeAllPopovers();
-          return;
-        }
-        closeAllPopovers();
-
-        activeCondButton = condBtn;
-        const curVal = condBtn.dataset.value;
-        posCondPopover.querySelectorAll('.cond-option').forEach(opt => {
-          opt.classList.toggle('selected', opt.dataset.value === curVal);
-        });
-
-        const rect = condBtn.getBoundingClientRect();
-        posCondPopover.style.top = `${rect.bottom + window.scrollY + 4}px`;
-        posCondPopover.style.left = `${rect.left + window.scrollX}px`;
-        posCondPopover.classList.add('active');
-      });
-
-      row.appendChild(condBtn);
-
-    } else if (condType === 'affinity') {
-      const condBtn = document.createElement('button');
-      condBtn.type = 'button';
-      condBtn.className = 'cond-btn';
-      condBtn.innerText = '等倍';
-      condBtn.dataset.group = 'affinity';
-      condBtn.dataset.value = '等倍';
-
-      const subCondBtn = document.createElement('button');
-      subCondBtn.type = 'button';
-      subCondBtn.className = 'sub-cond-btn';
-      subCondBtn.innerText = '-';
-      subCondBtn.dataset.value = '-';
-
-      condBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (activeCondButton === condBtn && affinityCondPopover.classList.contains('active')) {
-          closeAllPopovers();
-          return;
-        }
-        closeAllPopovers();
-
-        activeCondButton = condBtn;
-        const curVal = condBtn.dataset.value;
-        affinityCondPopover.querySelectorAll('.cond-option').forEach(opt => {
-          opt.classList.toggle('selected', opt.dataset.value === curVal);
-        });
-
-        const rect = condBtn.getBoundingClientRect();
-        affinityCondPopover.style.top = `${rect.bottom + window.scrollY + 4}px`;
-        affinityCondPopover.style.left = `${rect.left + window.scrollX}px`;
-        affinityCondPopover.classList.add('active');
-      });
-
-      subCondBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (activeSubCondButton === subCondBtn && subCondPopover.classList.contains('active')) {
-          closeAllPopovers();
-          return;
-        }
-        closeAllPopovers();
-
-        activeSubCondButton = subCondBtn;
-        const curVal = subCondBtn.dataset.value || '-';
-        subCondPopover.querySelectorAll('.cond-option').forEach(opt => {
-          opt.classList.toggle('selected', opt.dataset.value === curVal);
-        });
-
-        const rect = subCondBtn.getBoundingClientRect();
-        subCondPopover.style.top = `${rect.bottom + window.scrollY + 4}px`;
-        subCondPopover.style.left = `${rect.left + window.scrollX}px`;
-        subCondPopover.classList.add('active');
-      });
-
-      row.appendChild(condBtn);
-      row.appendChild(subCondBtn);
-    }
 
     if (isRemovable) {
       const removeBtn = document.createElement('button');
@@ -1446,7 +1882,6 @@
 
     inputEl.addEventListener('keydown', (e) => {
       if (e.isComposing) return;
-
       if (!sugListEl.classList.contains('active')) return;
 
       const items = sugListEl.querySelectorAll('.adv-suggestion-item');
@@ -1475,58 +1910,18 @@
     });
   }
 
-  [posCondPopover, affinityCondPopover].forEach(popover => {
-    if (!popover) return;
-    popover.querySelectorAll('.cond-option').forEach(option => {
-      option.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (!activeCondButton) return;
-
-        const group = option.dataset.group;
-        const value = option.dataset.value;
-
-        activeCondButton.innerText = value;
-        activeCondButton.dataset.group = group;
-        activeCondButton.dataset.value = value;
-
-        closeAllPopovers();
-      });
-    });
-  });
-
-  subCondPopover.querySelectorAll('.cond-option').forEach(option => {
-    option.addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (!activeSubCondButton) return;
-
-      const value = option.dataset.value;
-      activeSubCondButton.innerText = value;
-      activeSubCondButton.dataset.value = value;
-
-      subCondPopover.querySelectorAll('.cond-option').forEach(opt => {
-        opt.classList.remove('selected');
-      });
-      option.classList.add('selected');
-
-      closeAllPopovers();
-    });
-  });
-
   document.addEventListener('click', (e) => {
-    if (!posCondPopover.contains(e.target) && !affinityCondPopover.contains(e.target) && !subCondPopover.contains(e.target)) {
-      closeAllPopovers();
-    }
     if (!e.target.classList.contains('adv-input')) {
       hideAllAdvSuggestions();
     }
   });
 
-  function setupDynamicSection(containerId, addBtnId, placeholder, condType = null, initialCount = 2, maxCount = 5, listType = null) {
+  function setupDynamicSection(containerId, addBtnId, placeholder, initialCount = 2, maxCount = 5, listType = null) {
     const container = document.getElementById(containerId);
     const addBtn = document.getElementById(addBtnId);
 
     for (let i = 0; i < initialCount; i++) {
-      container.appendChild(createInputRow(placeholder, condType, false, null, listType));
+      container.appendChild(createInputRow(placeholder, false, null, listType));
     }
 
     if (container.children.length >= maxCount) {
@@ -1535,7 +1930,7 @@
 
     addBtn.addEventListener('click', () => {
       if (container.children.length < maxCount) {
-        const newRow = createInputRow(placeholder, condType, true, () => {
+        const newRow = createInputRow(placeholder, true, () => {
           if (container.children.length < maxCount) {
             addBtn.style.display = 'block';
           }
@@ -1566,12 +1961,12 @@
     });
   });
 
-  let selectedTypeCategory = 'all';
   ['typeCategoryAll', 'typeCategorySingle', 'typeCategoryDual'].forEach(id => {
     document.getElementById(id).addEventListener('click', (e) => {
       document.querySelectorAll('.pill-btn:not(.cp-limit-btn)').forEach(btn => btn.classList.remove('active'));
       e.target.classList.add('active');
       selectedTypeCategory = e.target.dataset.value;
+      updatePosTypeMatchMeta();
     });
   });
 
@@ -1605,12 +2000,55 @@
     }
     moveMasterList = Array.from(moveSet);
 
-    setupDynamicSection('posTypeInputsContainer', 'addPosTypeBtn', '', 'possession', 2, 6, 'type');
-    setupDynamicSection('affinityInputsContainer', 'addAffinityBtn', '', 'affinity', 2, 5, 'type');
-    setupDynamicSection('moveInputsContainer', 'addMoveBtn', '', null, 2, 5, 'move');
-    setupDynamicSection('move1TypeInputsContainer', 'addMove1TypeBtn', '', null, 2, 5, 'type');
-    setupDynamicSection('move2TypeInputsContainer', 'addMove2TypeBtn', '', null, 2, 5, 'type');
+    setupDynamicSection('moveInputsContainer', 'addMoveBtn', '', 2, 5, 'move');
   });
+
+  // タイプ相性倍率の基準値
+  const AFFINITY_MULTIPLIERS = {
+    '二重弱点': 2.56,
+    '弱点': 1.6,
+    '等倍': 1.0,
+    '耐性': 0.625,
+    '二重耐性': 0.390625, // 0.625^2 (0.391表記)
+    '三重耐性': 0.244140625 // 0.625^3 (0.244表記)
+  };
+
+  function getEffectivenessMultiplier(pokeTypes, attackType) {
+    let mult = 1.0;
+    if (typeof TYPE_CHART === 'undefined') return mult;
+    const targetTypeKey = Object.keys(TYPE_CHART).find(t => normalizeText(t) === normalizeText(attackType));
+    if (!targetTypeKey || !TYPE_CHART[targetTypeKey]) return mult;
+
+    pokeTypes.forEach(pt => {
+      const defTypeKey = Object.keys(TYPE_CHART[targetTypeKey]).find(dt => normalizeText(dt) === normalizeText(pt));
+      if (defTypeKey && TYPE_CHART[targetTypeKey][defTypeKey] !== undefined) {
+        mult *= TYPE_CHART[targetTypeKey][defTypeKey];
+      }
+    });
+    return mult;
+  }
+
+  function matchesAffinityCondition(mult, rank, bound) {
+    const eps = 1e-4;
+    const base = AFFINITY_MULTIPLIERS[rank];
+    if (base === undefined) return false;
+
+    if (bound === '以上') {
+      return mult >= base - eps;
+    }
+    if (bound === '以下') {
+      return mult <= base + eps;
+    }
+
+    // 厳密一致（各ランクの閾値帯）
+    if (rank === '二重弱点') return mult >= 2.5 - eps;
+    if (rank === '弱点') return mult > 1.25 && mult < 2.5 - eps;
+    if (rank === '等倍') return Math.abs(mult - 1.0) <= eps;
+    if (rank === '耐性') return mult < 1.0 - eps && mult > 0.5 + eps;
+    if (rank === '二重耐性') return mult <= 0.5 + eps && mult > 0.3 + eps;
+    if (rank === '三重耐性') return mult <= 0.3 + eps;
+    return false;
+  }
 
   document.getElementById('execSearchBtn').addEventListener('click', () => {
     const getToggleValue = (cat) => {
@@ -1628,14 +2066,13 @@
     });
     const allowUnreleased = getToggleValue('unreleased') === 'yes';
 
-    // CP制限 & SCP指定の値取得
     const activeCpLimitBtn = document.querySelector('.cp-limit-btn.active');
-    const cpLimitType = activeCpLimitBtn ? activeCpLimitBtn.dataset.value : null; // 'SL', 'HL', 'ML'
+    const cpLimitType = activeCpLimitBtn ? activeCpLimitBtn.dataset.value : null;
     const maxCp = cpLimitType === 'SL' ? 1500 : cpLimitType === 'HL' ? 2500 : null;
 
     const scpInputVal = document.getElementById('scpInput').value.trim();
     const minScp = scpInputVal !== '' ? parseFloat(scpInputVal) : null;
-    const isScpSpecified = minScp !== null || cpLimitType !== null; // SCP/CP制限指定フラグ
+    const isScpSpecified = minScp !== null || cpLimitType !== null;
 
     const activeMatchBtn = document.querySelector('#globalMatchGroup .match-btn.active');
     const globalMatchMode = activeMatchBtn ? activeMatchBtn.dataset.value : 'partial';
@@ -1644,40 +2081,33 @@
       return normalizeText(targetText).includes(normalizeText(queryText));
     };
 
-    const posTypeRows = Array.from(document.getElementById('posTypeInputsContainer').children);
-    const posTypeConds = posTypeRows.map(row => {
-      const val = row.querySelector('input').value.trim();
-      const condBtn = row.querySelector('.cond-btn');
-      return {
-        val,
-        cond: condBtn ? condBtn.dataset.value : '一致'
-      };
-    }).filter(c => c.val !== '');
+    // 所有タイプ（一致・除外チップから取得）
+    const matchTypes = Array.from(document.querySelectorAll('#posTypeMatchGrid .type-chip-btn.active'))
+      .map(btn => btn.dataset.type);
+    const excludeTypes = Array.from(document.querySelectorAll('#posTypeExcludeGrid .type-chip-btn.active'))
+      .map(btn => btn.dataset.type);
     const posTypeOrSearch = document.getElementById('posTypeOrSearch').checked;
 
-    const affinityRows = Array.from(document.getElementById('affinityInputsContainer').children);
-    const affinityConds = affinityRows.map(row => {
-      const val = row.querySelector('input').value.trim();
-      const condBtn = row.querySelector('.cond-btn');
-      const subBtn = row.querySelector('.sub-cond-btn');
-      return {
-        val,
-        cond: condBtn ? condBtn.dataset.value : '二重弱点',
-        subCond: subBtn ? subBtn.dataset.value : '-'
-      };
-    }).filter(c => c.val !== '');
+    // タイプ相性（各ランクの選択チップと以上/以下を取得）
+    const affinityGroups = Array.from(document.querySelectorAll('#affinityFilterBlock .affinity-rank-group')).map(group => {
+      const rank = group.dataset.rank;
+      const activeBoundBtn = group.querySelector('.affinity-bound-btn.active');
+      const bound = activeBoundBtn ? activeBoundBtn.dataset.bound : null;
+      const types = Array.from(group.querySelectorAll('.affinity-chip-btn.active')).map(btn => btn.dataset.type);
+      return { rank, bound, types };
+    }).filter(g => g.types.length > 0);
     const affinityOrSearch = document.getElementById('affinityOrSearch').checked;
 
     const moveRows = Array.from(document.getElementById('moveInputsContainer').children);
     const moveConds = moveRows.map(row => row.querySelector('input').value.trim()).filter(v => v !== '');
     const moveOrSearch = document.getElementById('moveOrSearch').checked;
 
-    const move1TypeRows = Array.from(document.getElementById('move1TypeInputsContainer').children);
-    const move1TypeConds = move1TypeRows.map(row => row.querySelector('input').value.trim()).filter(v => v !== '');
+    const move1TypeConds = Array.from(document.querySelectorAll('#move1TypeSection .type-chip-btn.active'))
+      .map(btn => btn.dataset.type);
     const move1TypeOrSearch = document.getElementById('move1TypeOrSearch').checked;
 
-    const move2TypeRows = Array.from(document.getElementById('move2TypeInputsContainer').children);
-    const move2TypeConds = move2TypeRows.map(row => row.querySelector('input').value.trim()).filter(v => v !== '');
+    const move2TypeConds = Array.from(document.querySelectorAll('#move2TypeSection .type-chip-btn.active'))
+      .map(btn => btn.dataset.type);
     const move2TypeOrSearch = document.getElementById('move2TypeOrSearch').checked;
 
     const selectedEffects = Array.from(document.querySelectorAll('.effect-cb:checked')).map(cb => cb.value);
@@ -1703,7 +2133,6 @@
       if (selectedTypeCategory === 'single' && pokeTypes.length !== 1) return false;
       if (selectedTypeCategory === 'dual' && pokeTypes.length !== 2) return false;
 
-      // CP制限 & SCP指定のフィルタリング判定
       if (cpLimitType !== null || minScp !== null) {
         const statData = getMaxSCPDataForPokemon(pokemon, maxCp);
         if (cpLimitType !== null && statData.scp === 0) {
@@ -1716,52 +2145,39 @@
 
       const sectionResults = [];
 
-      if (posTypeConds.length > 0) {
-        const checkPosType = (c) => {
-          const hasType = pokeTypes.some(t => isTextMatch(t, c.val));
-          return c.cond === '一致' ? hasType : !hasType;
-        };
-        const posMatched = posTypeOrSearch 
-          ? posTypeConds.some(checkPosType) 
-          : posTypeConds.every(checkPosType);
-        sectionResults.push(posMatched);
+      if (matchTypes.length > 0 || excludeTypes.length > 0) {
+        let matchPassed = true;
+        if (matchTypes.length > 0) {
+          if (posTypeOrSearch) {
+            matchPassed = matchTypes.some(mType => pokeTypes.some(pt => isTextMatch(pt, mType)));
+          } else if (matchTypes.length === 1) {
+            matchPassed = pokeTypes.some(pt => isTextMatch(pt, matchTypes[0]));
+          } else {
+            const hasAllMatchTypes = matchTypes.every(mType => pokeTypes.some(pt => isTextMatch(pt, mType)));
+            const isExactTypeSet = pokeTypes.length === matchTypes.length;
+            matchPassed = hasAllMatchTypes && isExactTypeSet;
+          }
+        }
+
+        const excludePassed = excludeTypes.length === 0
+          ? true
+          : !excludeTypes.some(exType => pokeTypes.some(pt => isTextMatch(pt, exType)));
+
+        sectionResults.push(matchPassed && excludePassed);
       }
 
-      if (affinityConds.length > 0) {
-        const checkAffinity = (c) => {
-          let mult = 1.0;
-          if (typeof TYPE_CHART !== 'undefined') {
-            const targetTypeKey = Object.keys(TYPE_CHART).find(t => isTextMatch(t, c.val));
-            if (targetTypeKey && TYPE_CHART[targetTypeKey]) {
-              pokeTypes.forEach(pt => {
-                const defTypeKey = Object.keys(TYPE_CHART[targetTypeKey]).find(dt => normalizeText(dt) === normalizeText(pt));
-                if (defTypeKey && TYPE_CHART[targetTypeKey][defTypeKey] !== undefined) {
-                  mult *= TYPE_CHART[targetTypeKey][defTypeKey];
-                }
-              });
-            }
-          }
-
-          let label = '等倍';
-          if (mult >= 2.5) label = '二重弱点';
-          else if (mult > 1.2) label = '弱点';
-          else if (mult < 0.25) label = '三重耐性';
-          else if (mult < 0.5) label = '二重耐性';
-          else if (mult < 0.8) label = '耐性';
-
-          if (c.subCond === '以上') {
-            const multMap = { '二重弱点': 2.56, '弱点': 1.6, '等倍': 1.0, '耐性': 0.625, '二重耐性': 0.39, '三重耐性': 0.24 };
-            return mult >= (multMap[c.cond] || 0);
-          } else if (c.subCond === '以下') {
-            const multMap = { '二重弱点': 2.56, '弱点': 1.6, '等倍': 1.0, '耐性': 0.625, '二重耐性': 0.39, '三重耐性': 0.24 };
-            return mult <= (multMap[c.cond] || 99);
-          }
-          return label === c.cond;
+      if (affinityGroups.length > 0) {
+        const checkGroup = (g) => {
+          const checkType = (attackType) => {
+            const mult = getEffectivenessMultiplier(pokeTypes, attackType);
+            return matchesAffinityCondition(mult, g.rank, g.bound);
+          };
+          return affinityOrSearch ? g.types.some(checkType) : g.types.every(checkType);
         };
 
         const affinityMatched = affinityOrSearch
-          ? affinityConds.some(checkAffinity)
-          : affinityConds.every(checkAffinity);
+          ? affinityGroups.some(checkGroup)
+          : affinityGroups.every(checkGroup);
         sectionResults.push(affinityMatched);
       }
 
@@ -1830,7 +2246,6 @@
       return a.index - b.index;
     });
 
-    // 各ポケモンの最大SCP・ステータスデータ（攻撃/防御/HP）も保持して結果オブジェクトを作成
     const results = filteredEntries.map(item => {
       const statData = getMaxSCPDataForPokemon(item.pokemon, maxCp);
       return { key: item.key, pokemon: item.pokemon, statData };
@@ -1857,19 +2272,32 @@
       summaryTexts.push(`SCP指定: ${minScp}以上`);
     }
 
-    if (posTypeConds.length > 0) {
-      let posTxt = posTypeConds.map(c => `『${c.val}』${c.cond}`).join(', ');
+    if (matchTypes.length > 0 || excludeTypes.length > 0) {
+      const parts = [];
+      if (matchTypes.length > 0) {
+        const joiner = (posTypeOrSearch || matchTypes.length === 1) ? ' または ' : ' / ';
+        const modeLabel = (!posTypeOrSearch && matchTypes.length > 1) ? '完全一致' : '一致';
+        parts.push(`『${matchTypes.join(joiner)}』${modeLabel}`);
+      }
+      if (excludeTypes.length > 0) {
+        parts.push(`『${excludeTypes.join(', ')}』除外`);
+      }
+      let posTxt = parts.join(' 且つ ');
       if (selectedTypeCategory === 'single') posTxt += '（単タイプ）';
       if (selectedTypeCategory === 'dual') posTxt += '（複合タイプ）';
-      if (posTypeOrSearch && posTypeConds.length > 1) posTxt += ' [OR]';
+      if (posTypeOrSearch && matchTypes.length > 1) posTxt += ' [OR]';
       summaryTexts.push(`所有タイプ ${posTxt}`);
     } else if (selectedTypeCategory !== 'all') {
       summaryTexts.push(selectedTypeCategory === 'single' ? '単タイプ' : '複合タイプ');
     }
 
-    if (affinityConds.length > 0) {
-      let affTxt = affinityConds.map(c => `『${c.val}』 ${c.cond}${c.subCond !== '-' ? c.subCond : ''}`).join(', ');
-      if (affinityOrSearch && affinityConds.length > 1) affTxt += ' [OR]';
+    if (affinityGroups.length > 0) {
+      const joiner = affinityOrSearch ? ' または ' : ' / ';
+      let affTxt = affinityGroups.map(g => {
+        const boundTxt = g.bound ? `${g.bound}` : '';
+        return `${g.rank}${boundTxt}: 『${g.types.join(joiner)}』`;
+      }).join(', ');
+      if (affinityOrSearch) affTxt += ' [OR]';
       summaryTexts.push(`タイプ相性 ${affTxt}`);
     }
 
@@ -1947,7 +2375,6 @@
         const block = document.createElement('div');
         block.className = 'result-block';
 
-        // 1段目: 図鑑番号、ポケモン名、タイプ
         const baseRow = document.createElement('div');
         baseRow.className = 'result-pokemon-row';
 
@@ -1960,7 +2387,6 @@
         nameBadge.innerText = pokemon.name;
         nameBadge.title = 'クリックして技を表示/非表示';
 
-        // ポケモン名クリック時の技リスト開閉（トグル）機能
         let movesContainer = null;
         nameBadge.addEventListener('click', () => {
           if (movesContainer) {
@@ -2022,7 +2448,6 @@
         baseRow.appendChild(typeBadge);
         block.appendChild(baseRow);
 
-        // SCP/CP指定時：2段目に SCP / 攻撃 / 防御 / HP を表示
         if (isScpSpecified) {
           const scpRow = document.createElement('div');
           scpRow.className = 'result-pokemon-row';
@@ -2031,7 +2456,6 @@
           scpBadge.className = 'result-item-badge result-scp-badge';
           scpBadge.innerText = `SCP : ${statData.scp}`;
 
-          // 小数点第三位を切り上げて表示（小数点第二位まで）
           const ceilAtk = (Math.ceil(statData.atk * 100) / 100).toFixed(2);
           const ceilDef = (Math.ceil(statData.def * 100) / 100).toFixed(2);
 
@@ -2133,21 +2557,39 @@
     const scpInput = document.getElementById('scpInput');
     if (scpInput) scpInput.value = '';
 
-    const resetDynamicSection = (containerId, addBtnId, placeholder, condType, maxCount, listType) => {
+    document.querySelectorAll('.type-chip-btn').forEach(btn => {
+      btn.classList.remove('active');
+    });
+
+    document.querySelectorAll('.affinity-bound-btn').forEach(btn => {
+      btn.classList.remove('active');
+    });
+
+    document.querySelectorAll('.move-type-section').forEach(section => {
+      section.classList.remove('expanded');
+      const toggleBtn = section.querySelector('.move-type-toggle');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+      updateMoveTypeMeta(section);
+    });
+
+    document.querySelectorAll('.affinity-rank-group').forEach(group => {
+      group.classList.remove('expanded');
+      const toggleBtn = group.querySelector('.affinity-rank-toggle');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+      updateAffinityGroupMeta(group);
+    });
+
+    const resetDynamicSection = (containerId, addBtnId, placeholder, maxCount, listType) => {
       const container = document.getElementById(containerId);
       const addBtn = document.getElementById(addBtnId);
       container.innerHTML = '';
       for (let i = 0; i < 2; i++) {
-        container.appendChild(createInputRow(placeholder, condType, false, null, listType));
+        container.appendChild(createInputRow(placeholder, false, null, listType));
       }
       if (addBtn) addBtn.style.display = 'block';
     };
 
-    resetDynamicSection('posTypeInputsContainer', 'addPosTypeBtn', '', 'possession', 4, 'type');
-    resetDynamicSection('affinityInputsContainer', 'addAffinityBtn', '', 'affinity', 4, 'type');
-    resetDynamicSection('moveInputsContainer', 'addMoveBtn', '', null, 4, 'move');
-    resetDynamicSection('move1TypeInputsContainer', 'addMove1TypeBtn', '', null, 4, 'type');
-    resetDynamicSection('move2TypeInputsContainer', 'addMove2TypeBtn', '', null, 4, 'type');
+    resetDynamicSection('moveInputsContainer', 'addMoveBtn', '', 5, 'move');
 
     document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
       cb.checked = false;
@@ -2159,6 +2601,14 @@
       allPillBtn.classList.add('active');
       selectedTypeCategory = 'all';
     }
+
+    document.querySelectorAll('#posTypeFilterBlock .pos-type-group').forEach(group => {
+      group.classList.remove('expanded');
+      const toggleBtn = group.querySelector('.affinity-rank-toggle');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+    });
+    updatePosTypeMatchMeta();
+    updatePosTypeExcludeMeta();
 
     globalMatchButtons.forEach(btn => {
       if (btn.dataset.value === 'partial') {
@@ -2172,8 +2622,6 @@
     const resultsList = document.getElementById('resultsList');
     if (resultsSection) resultsSection.style.display = 'none';
     if (resultsList) resultsList.innerHTML = '';
-
-    closeAllPopovers();
   }
 
   document.getElementById('clearAllBtn').addEventListener('click', clearAllConditions);
