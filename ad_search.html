@@ -2275,14 +2275,14 @@
     if (matchTypes.length > 0 || excludeTypes.length > 0) {
       const parts = [];
       if (matchTypes.length > 0) {
-        const joiner = (posTypeOrSearch || matchTypes.length === 1) ? ' または ' : ' / ';
+        const joiner = (posTypeOrSearch || matchTypes.length === 1) ? ' , ' : ' , ';
         const modeLabel = (!posTypeOrSearch && matchTypes.length > 1) ? '完全一致' : '一致';
         parts.push(`『${matchTypes.join(joiner)}』${modeLabel}`);
       }
       if (excludeTypes.length > 0) {
         parts.push(`『${excludeTypes.join(', ')}』除外`);
       }
-      let posTxt = parts.join(' 且つ ');
+      let posTxt = parts.join(', ');
       if (selectedTypeCategory === 'single') posTxt += '（単タイプ）';
       if (selectedTypeCategory === 'dual') posTxt += '（複合タイプ）';
       if (posTypeOrSearch && matchTypes.length > 1) posTxt += ' [OR]';
@@ -2292,7 +2292,7 @@
     }
 
     if (affinityGroups.length > 0) {
-      const joiner = affinityOrSearch ? ' または ' : ' / ';
+      const joiner = affinityOrSearch ? ' , ' : ' , ';
       let affTxt = affinityGroups.map(g => {
         const boundTxt = g.bound ? `${g.bound}` : '';
         return `${g.rank}${boundTxt}: 『${g.types.join(joiner)}』`;
