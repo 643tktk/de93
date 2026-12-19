@@ -8448,7 +8448,7 @@ const POKEMON_DATA = {
         "move1": ["れんぞくぎり", "メタルクロー"],
         "LegacyMove1": [],
         "move2": ["はかいこうせん", "シザークロス", "マグネットボム"],
-        "LegacyMove2": ["テクノバスター(ノーマル)"],
+        "LegacyMove2": ["テクノバスター(普)"],
         "released": true,
         "category": ["mythical"]
     },
@@ -8458,7 +8458,7 @@ const POKEMON_DATA = {
         "move1": ["れんぞくぎり", "メタルクロー"],
         "LegacyMove1": [],
         "move2": ["シザークロス", "マグネットボム", "でんじほう"],
-        "LegacyMove2": ["テクノバスター(電気)"],
+        "LegacyMove2": ["テクノバスター(電)"],
         "released": true,
         "category": ["mythical"]
     },
@@ -10097,7 +10097,7 @@ const POKEMON_DATA = {
         "stats": { "atk": 198, "def": 198, "hp": 216 },
         "move1": [],
         "LegacyMove1": [],
-        "move2": [],
+        "move2": ["マルチアタック(普)"],
         "LegacyMove2": [],
         "released": false,
         "category": ["legendary"]
@@ -10107,7 +10107,7 @@ const POKEMON_DATA = {
         "stats": { "atk": 198, "def": 198, "hp": 216 },
         "move1": [],
         "LegacyMove1": [],
-        "move2": [],
+        "move2": ["マルチアタック(炎)"],
         "LegacyMove2": [],
         "released": false,
         "category": ["legendary"]
@@ -10117,7 +10117,7 @@ const POKEMON_DATA = {
         "stats": { "atk": 198, "def": 198, "hp": 216 },
         "move1": [],
         "LegacyMove1": [],
-        "move2": [],
+        "move2": ["マルチアタック(水)"],
         "LegacyMove2": [],
         "released": false,
         "category": ["legendary"]
@@ -10128,7 +10128,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(草)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10138,7 +10138,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(電)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10148,7 +10148,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(氷)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10158,7 +10158,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(格)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10168,7 +10168,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(毒)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10178,7 +10178,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(地)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10188,7 +10188,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(飛)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10198,7 +10198,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(超)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10208,7 +10208,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(虫)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10218,7 +10218,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(岩)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10228,7 +10228,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(霊)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10238,7 +10238,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(竜)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10248,7 +10248,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(悪)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10258,7 +10258,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(鋼)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -10268,7 +10268,7 @@ const POKEMON_DATA = {
         "move1": [],
         "LegacyMove1": [],
         "move2": [],
-        "LegacyMove2": [],
+        "move2": ["マルチアタック(妖)"],
         "released": false,
         "category": ["legendary"]
     },
@@ -12436,7 +12436,7 @@ const POKEMON_DATA = {
     "965":               {"dex":  965,"name": "ブロロン", "nameEn": "Varoom",
         "types": ["はがね", "どく"],
         "stats": { "atk": 123, "def": 107, "hp": 128 },
-        "move1": ["どくづきき", "したでなめる", "きんぞくおん"],
+        "move1": ["どくづき", "したでなめる", "きんぞくおん"],
         "LegacyMove1": [],
         "move2": ["アシッドボム", "ダストシュート", "ジャイロボール"],
         "LegacyMove2": [],

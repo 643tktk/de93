@@ -342,7 +342,7 @@ const MOVES = {
         "つのでつく": {
             nameEn: "Horn Attack",
             type: "ノーマル", pwr: 40, eng: 35 },
-        "テクノバスター(ノーマル)": {
+        "テクノバスター(普)": {
             nameEn: "Techno Blast (Normal)",
             type: "ノーマル", pwr: 120, eng: 55 },
         "とっておき": {
