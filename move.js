@@ -609,6 +609,9 @@ const MOVES = {
         "しおみず": {
             nameEn: "Brine",
             type: "みず", pwr: 100, eng: 60 },
+        "ダイビング": {
+            nameEn: "Dive",
+            type: "みず", pwr: 50, eng: 40 },
         "だくりゅう": {
             nameEn: "Muddy Water",
             type: "みず", pwr: 35, eng: 35,
