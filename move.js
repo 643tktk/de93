@@ -380,6 +380,9 @@ const MOVES = {
             type: "ノーマル", pwr: 70, eng: 45,
             effects: [{ target: "opponent", stat: "def", stage: -1}],
             chance: 1.0 },
+        "マルチアタック(普)": {
+            nameEn: "Multi-Attack (Normal)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "やつあたり": {
             nameEn: "Frustration",
             type: "ノーマル", pwr: 10, eng: 70 },
@@ -459,6 +462,9 @@ const MOVES = {
         "ぼうふう": {
             nameEn: "Hurricane",
             type: "ひこう", pwr: 110, eng: 60 },
+        "マルチアタック(飛)": {
+            nameEn: "Multi-Attack (Flying)",
+            type: "ノーマル", pwr: 10, eng: 100 },
 
         /* ほのお (Fire) */
         "Vジェネレート": {
@@ -468,7 +474,7 @@ const MOVES = {
             chance: 1.0 },
         "アーマーキャノン": {
             nameEn: "Armor Cannon",
-            type: "ほのお", pwr: 95, eng: 40,
+            type: "ほのお", pwr: 90, eng: 40,
             effects: [{ target: "self",     stat: "def", stage: -2}],
             chance: 1.0 },
         "ウェザーボール(炎)": {
@@ -545,9 +551,12 @@ const MOVES = {
             type: "ほのお", pwr: 50, eng: 40,
             effects: [{ target: "opponent", stat: "atk", stage: -1}],
             chance: 1.0 },
+        "マルチアタック(炎)": {
+            nameEn: "Multi-Attack (Fire)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "むねんのつるぎ": {
             nameEn: "Bitter Blade",
-            type: "ほのお", pwr: 60, eng: 35,
+            type: "ほのお", pwr: 60, eng: 40,
             effects: [{ target: "self",     stat: "def", stage: 1}],
             chance: 1.0 },
 
@@ -640,6 +649,9 @@ const MOVES = {
             type: "みず", pwr: 45, eng: 40,
             effects: [{ target: "opponent", stat: "atk", stage: -1}],
             chance: 1.0 },
+        "マルチアタック(水)": {
+            nameEn: "Multi-Attack (Water)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "みずのはどう": {
             nameEn: "Water Pulse",
             type: "みず", pwr: 80, eng: 50 },
@@ -696,6 +708,9 @@ const MOVES = {
         "パワーウィップ": {
             nameEn: "Power Whip",
             type: "くさ", pwr: 90, eng: 50 },
+        "マルチアタック(草)": {
+            nameEn: "Multi-Attack (Grass)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "リーフストーム": {
             nameEn: "Leaf Storm",
             type: "くさ", pwr: 130, eng: 55,
@@ -767,6 +782,9 @@ const MOVES = {
             type: "でんき", pwr: 65, eng: 35,
             effects: [{ target: "self",     stat: "def", stage: -1}],
             chance: 1.0 },
+        "マルチアタック(電)": {
+            nameEn: "Multi-Attack (Electric)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "ワイルドボルト": {
             nameEn: "Wild Charge",
             type: "でんき", pwr: 100, eng: 45,
@@ -817,6 +835,9 @@ const MOVES = {
             type: "こおり", pwr: 120, eng: 60,
             effects: [{ target: "opponent", stat: "atk", stage: -1}],
             chance: 0.3 },
+        "マルチアタック(氷)": {
+            nameEn: "Multi-Attack (Ice)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "ゆきなだれ": {
             nameEn: "Avalanche",
             type: "こおり", pwr: 90, eng: 45 },
@@ -899,6 +920,9 @@ const MOVES = {
         "フライングプレス": {
             nameEn: "Flying Press",
             type: "かくとう", pwr: 90, eng: 40 },
+        "マルチアタック(格)": {
+            nameEn: "Multi-Attack (Fighting)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "ローキック": {
             nameEn: "Low Sweep",
             type: "かくとう", pwr: 40, eng: 40 },
@@ -936,6 +960,9 @@ const MOVES = {
         "ヘドロばくだん": {
             nameEn: "Sludge Bomb",
             type: "どく", pwr: 80, eng: 50 },
+        "マルチアタック(毒)": {
+            nameEn: "Multi-Attack (Poison)",
+            type: "ノーマル", pwr: 10, eng: 100 },
 
         /* じめん (Ground) */
         "10まんばりき": {
@@ -984,6 +1011,9 @@ const MOVES = {
         "ホネこんぼう": {
             nameEn: "Bone Club",
             type: "じめん", pwr: 55, eng: 35 },
+        "マルチアタック(地)": {
+            nameEn: "Multi-Attack (Ground)",
+            type: "ノーマル", pwr: 10, eng: 100 },
 
         /* エスパー (Psychic) */
         "サイケこうせん": {
@@ -1019,6 +1049,9 @@ const MOVES = {
         "フォトンゲイザー": {
             nameEn: "Photon Geyser",
             type: "エスパー", pwr: 135, eng: 65 },
+        "マルチアタック(超)": {
+            nameEn: "Multi-Attack (Psychic)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "ミストボール": {
             nameEn: "Mist Ball",
             type: "エスパー", pwr: 120, eng: 60,
@@ -1070,6 +1103,9 @@ const MOVES = {
             type: "むし", pwr: 70, eng: 45,
             effects: [{ target: "opponent", stat: "atk", stage: -1}],
             chance: 1.0 },
+        "マルチアタック(虫)": {
+            nameEn: "Multi-Attack (Bug)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "むしのさざめき": {
             nameEn: "Bug Buzz",
             type: "むし", pwr: 100, eng: 60,
@@ -1106,6 +1142,9 @@ const MOVES = {
         "パワージェム": {
             nameEn: "Power Gem",
             type: "いわ", pwr: 85, eng: 50 },
+        "マルチアタック(岩)": {
+            nameEn: "Multi-Attack (Rock)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "メテオビーム": {
             nameEn: "Meteor Beam",
             type: "いわ", pwr: 120, eng: 60,
@@ -1167,6 +1206,9 @@ const MOVES = {
         "ポルターガイスト": {
             nameEn: "Poltergeist",
             type: "ゴースト", pwr: 150, eng: 75 },
+        "マルチアタック(霊)": {
+            nameEn: "Multi-Attack (Ghost)",
+            type: "ノーマル", pwr: 10, eng: 100 },
 
         /* ドラゴン (Dragon) */
         "あくうせつだん": {
@@ -1203,6 +1245,9 @@ const MOVES = {
         "ドラゴンクロー": {
             nameEn: "Dragon Claw",
             type: "ドラゴン", pwr: 80, eng: 50 },
+        "マルチアタック(竜)": {
+            nameEn: "Multi-Attack (Dragon)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "りゅうせいぐん": {
             nameEn: "Draco Meteor",
             type: "ドラゴン", pwr: 150, eng: 65,
@@ -1260,6 +1305,9 @@ const MOVES = {
         "ぶんまわす": {
             nameEn: "Brutal Swing",
             type: "あく", pwr: 60, eng: 35 },
+        "マルチアタック(悪)": {
+            nameEn: "Multi-Attack (Dark)",
+            type: "ノーマル", pwr: 10, eng: 100 },
 
         /* はがね (Steel) */
         "アイアンヘッド": {
@@ -1292,6 +1340,9 @@ const MOVES = {
         "マグネットボム": {
             nameEn: "Magnet Bomb",
             type: "はがね", pwr: 70, eng: 40 },
+        "マルチアタック(鋼)": {
+            nameEn: "Multi-Attack (Steel)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "ミラーショット": {
             nameEn: "Mirror Shot",
             type: "はがね", pwr: 35, eng: 35,
@@ -1324,6 +1375,9 @@ const MOVES = {
         "マジカルシャイン": {
             nameEn: "Dazzling Gleam",
             type: "フェアリー", pwr: 90, eng: 55 },
+        "マルチアタック(妖)": {
+            nameEn: "Multi-Attack (Fairy)",
+            type: "ノーマル", pwr: 10, eng: 100 },
         "ムーンフォース": {
             nameEn: "Moonblast",
             type: "フェアリー", pwr: 90, eng: 50,
