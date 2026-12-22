@@ -109,6 +109,7 @@ const TYPE_CHART = {
 
 const POKEMON_DATA = {
     "1":                 {"dex":    1,"name": "フシギダネ", "nameEn": "Bulbasaur",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 118, "def": 111, "hp": 128 },
         "move1": ["たいあたり", "つるのムチ"],
@@ -119,6 +120,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "2":                 {"dex":    2,"name": "フシギソウ", "nameEn": "Ivysaur",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 151, "def": 143, "hp": 155 },
         "move1": ["はっぱカッター", "つるのムチ"],
@@ -129,6 +131,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "3":                 {"dex":    3,"name": "フシギバナ", "nameEn": "Venusaur",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 198, "def": 189, "hp": 190 },
         "move1": ["はっぱカッター", "つるのムチ"],
@@ -139,6 +142,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "3-mega":            {"dex":    3,"name": "メガフシギバナ", "nameEn": "Mega Venusaur",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 241, "def": 246, "hp": 190 },
         "move1": ["はっぱカッター", "つるのムチ"],
@@ -149,6 +153,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "4":                 {"dex":    4,"name": "ヒトカゲ", "nameEn": "Charmander",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 116, "def": 93, "hp": 118 },
         "move1": ["ひっかく", "ひのこ"],
@@ -159,6 +164,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "5":                 {"dex":    5,"name": "リザード", "nameEn": "Charmeleon",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 158, "def": 126, "hp": 151 },
         "move1": ["ひのこ", "ほのおのキバ"],
@@ -169,6 +175,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "6":                 {"dex":    6,"name": "リザードン", "nameEn": "Charizard",
+        "color": "赤",
         "types": ["ほのお", "ひこう"],
         "stats": { "atk": 223, "def": 173, "hp": 186 },
         "move1": ["エアスラッシュ", "ほのおのうず"],
@@ -179,6 +186,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "6-mega-x":          {"dex":    6,"name": "メガリザードンX", "nameEn": "Mega Charizard X",
+        "color": "黒",
         "types": ["ほのお", "ドラゴン"],
         "stats": { "atk": 273, "def": 213, "hp": 186 },
         "move1": ["エアスラッシュ", "ほのおのうず"],
@@ -189,6 +197,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "6-mega-y":          {"dex":    6,"name": "メガリザードンY", "nameEn": "Mega Charizard Y",
+        "color": "赤",
         "types": ["ほのお", "ひこう"],
         "stats": { "atk": 319, "def": 212, "hp": 186 },
         "move1": ["エアスラッシュ", "ほのおのうず"],
@@ -199,6 +208,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "7":                 {"dex":    7,"name": "ゼニガメ", "nameEn": "Squirtle",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 94, "def": 121, "hp": 127 },
         "move1": ["たいあたり", "あわ"],
@@ -209,6 +219,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "8":                 {"dex":    8,"name": "カメール", "nameEn": "Wartortle",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 126, "def": 155, "hp": 153 },
         "move1": ["みずでっぽう", "たきのぼり", "かみつく"],
@@ -219,6 +230,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "9":                 {"dex":    9,"name": "カメックス", "nameEn": "Blastoise",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 171, "def": 207, "hp": 188 },
         "move1": ["ころがる", "みずでっぽう", "かみつく"],
@@ -229,6 +241,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "9-mega":            {"dex":    9,"name": "メガカメックス", "nameEn": "Mega Blastoise",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 264, "def": 237, "hp": 188 },
         "move1": ["ころがる", "みずでっぽう", "かみつく"],
@@ -239,6 +252,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "10":                {"dex":   10,"name": "キャタピー", "nameEn": "Caterpie",
+        "color": "緑",
         "types": ["むし"],
         "stats": { "atk": 55, "def": 55, "hp": 128 },
         "move1": ["たいあたり", "むしくい"],
@@ -249,6 +263,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "11":                {"dex":   11,"name": "トランセル", "nameEn": "Metapod",
+        "color": "緑",
         "types": ["むし"],
         "stats": { "atk": 45, "def": 80, "hp": 137 },
         "move1": ["たいあたり", "むしくい"],
@@ -259,6 +274,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "12":                {"dex":   12,"name": "バタフリー", "nameEn": "Butterfree",
+        "color": "白",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 167, "def": 137, "hp": 155 },
         "move1": ["むしのていこう", "ねんりき"],
@@ -269,6 +285,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "13":                {"dex":   13,"name": "ビードル", "nameEn": "Weedle",
+        "color": "茶",
         "types": ["むし", "どく"],
         "stats": { "atk": 63, "def": 50, "hp": 120 },
         "move1": ["どくばり", "むしくい"],
@@ -279,6 +296,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "14":                {"dex":   14,"name": "コクーン", "nameEn": "Kakuna",
+        "color": "黄",
         "types": ["むし", "どく"],
         "stats": { "atk": 46, "def": 75, "hp": 128 },
         "move1": ["どくばり", "むしくい"],
@@ -289,6 +307,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "15":                {"dex":   15,"name": "スピアー", "nameEn": "Beedrill",
+        "color": "黄",
         "types": ["むし", "どく"],
         "stats": { "atk": 169, "def": 130, "hp": 163 },
         "move1": ["どくづき", "どくばり", "まとわりつく"],
@@ -299,6 +318,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "15-mega":           {"dex":   15,"name": "メガスピアー", "nameEn": "Mega Beedrill",
+        "color": "黄",
         "types": ["むし", "どく"],
         "stats": { "atk": 303, "def": 148, "hp": 163 },
         "move1": ["どくづき", "どくばり", "まとわりつく"],
@@ -309,6 +329,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "16":                {"dex":   16,"name": "ポッポ", "nameEn": "Pidgey",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 85, "def": 73, "hp": 120 },
         "move1": ["たいあたり", "でんこうせっか"],
@@ -319,6 +340,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "17":                {"dex":   17,"name": "ピジョン", "nameEn": "Pidgeotto",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 117, "def": 105, "hp": 160 },
         "move1": ["つばさでうつ", "はがねのつばさ"],
@@ -329,6 +351,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "18":                {"dex":   18,"name": "ピジョット", "nameEn": "Pidgeot",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 166, "def": 154, "hp": 195 },
         "move1": ["エアスラッシュ", "はがねのつばさ"],
@@ -339,6 +362,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "18-mega":           {"dex":   18,"name": "メガピジョット", "nameEn": "Mega Pidgeot",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 280, "def": 175, "hp": 195 },
         "move1": ["エアスラッシュ", "はがねのつばさ"],
@@ -349,6 +373,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "19":                {"dex":   19,"name": "コラッタ", "nameEn": "Rattata",
+        "color": "紫",
         "types": ["ノーマル"],
         "stats": { "atk": 103, "def": 70, "hp": 102 },
         "move1": ["たいあたり", "でんこうせっか"],
@@ -359,6 +384,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "19-alolan":         {"dex":   19,"name": "コラッタ(アローラ)", "nameEn": "Rattata (Alolan)",
+        "color": "黒",
         "types": ["あく", "ノーマル"],
         "stats": { "atk": 103, "def": 70, "hp": 102 },
         "move1": ["たいあたり", "でんこうせっか"],
@@ -369,6 +395,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "20":                {"dex":   20,"name": "ラッタ", "nameEn": "Raticate",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 161, "def": 139, "hp": 146 },
         "move1": ["でんこうせっか", "かみつく"],
@@ -379,6 +406,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "20-alolan":         {"dex":   20,"name": "ラッタ(アローラ)", "nameEn": "Raticate (Alolan)",
+        "color": "黒",
         "types": ["あく", "ノーマル"],
         "stats": { "atk": 135, "def": 154, "hp": 181 },
         "move1": ["でんこうせっか", "かみつく"],
@@ -389,6 +417,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "21":                {"dex":   21,"name": "オニスズメ", "nameEn": "Spearow",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 112, "def": 60, "hp": 120 },
         "move1": ["でんこうせっか", "つつく"],
@@ -399,6 +428,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "22":                {"dex":   22,"name": "オニドリル", "nameEn": "Fearow",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 182, "def": 133, "hp": 163 },
         "move1": ["つつく", "はがねのつばさ"],
@@ -409,6 +439,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "23":                {"dex":   23,"name": "アーボ", "nameEn": "Ekans",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 110, "def": 97, "hp": 111 },
         "move1": ["どくばり", "ようかいえき"],
@@ -419,6 +450,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "24":                {"dex":   24,"name": "アーボック", "nameEn": "Arbok",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 167, "def": 153, "hp": 155 },
         "move1": ["ようかいえき", "どくばり", "ドラゴンテール", "かみつく"],
@@ -429,6 +461,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "25":                {"dex":   25,"name": "ピカチュウ", "nameEn": "Pikachu",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 112, "def": 96, "hp": 111 },
         "move1": ["でんこうせっか", "でんきショック"],
@@ -439,6 +472,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "26":                {"dex":   26,"name": "ライチュウ", "nameEn": "Raichu",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 193, "def": 151, "hp": 155 },
         "move1": ["ボルトチェンジ", "スパーク", "でんきショック", "あまえる"],
@@ -449,6 +483,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "26-alolan":         {"dex":   26,"name": "ライチュウ(アローラ)", "nameEn": "Raichu (Alolan)",
+        "color": "茶",
         "types": ["でんき", "エスパー"],
         "stats": { "atk": 201, "def": 154, "hp": 155 },
         "move1": ["ボルトチェンジ", "スパーク", "でんきショック"],
@@ -459,6 +494,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "26-mega-x":         {"dex":   26,"name": "メガライチュウX", "nameEn": "Mega Raichu X",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 277, "def": 203, "hp": 155 },
         "move1": ["ボルトチェンジ", "スパーク", "でんきショック", "あまえる"],
@@ -469,6 +505,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "26-mega-y":         {"dex":   26,"name": "メガライチュウY", "nameEn": "Mega Raichu Y",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 339, "def": 157, "hp": 155 },
         "move1": ["ボルトチェンジ", "スパーク", "でんきショック", "あまえる"],
@@ -479,6 +516,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "27":                {"dex":   27,"name": "サンド", "nameEn": "Sandshrew",
+        "color": "黄",
         "types": ["じめん"],
         "stats": { "atk": 126, "def": 120, "hp": 137 },
         "move1": ["ひっかく", "マッドショット", "すなかけ"],
@@ -489,6 +527,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "27-alolan":         {"dex":   27,"name": "サンド(アローラ)", "nameEn": "Sandshrew (Alolan)",
+        "color": "白",
         "types": ["こおり", "はがね"],
         "stats": { "atk": 125, "def": 129, "hp": 137 },
         "move1": ["メタルクロー", "こなゆき"],
@@ -499,6 +538,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "28":                {"dex":   28,"name": "サンドパン", "nameEn": "Sandslash",
+        "color": "黄",
         "types": ["じめん"],
         "stats": { "atk": 182, "def": 175, "hp": 181 },
         "move1": ["マッドショット", "すなかけ", "メタルクロー"],
@@ -509,6 +549,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "28-alolan":         {"dex":   28,"name": "サンドパン(アローラ)", "nameEn": "Sandslash (Alolan)",
+        "color": "青",
         "types": ["こおり", "はがね"],
         "stats": { "atk": 177, "def": 195, "hp": 181 },
         "move1": ["メタルクロー", "こなゆき"],
@@ -519,6 +560,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "29":                {"dex":   29,"name": "ニドラン♀", "nameEn": "Nidoran♀",
+        "color": "青",
         "types": ["どく"],
         "stats": { "atk": 86, "def": 89, "hp": 146 },
         "move1": ["どくばり", "かみつく"],
@@ -529,6 +571,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "30":                {"dex":   30,"name": "ニドリーナ", "nameEn": "Nidorina",
+        "color": "青",
         "types": ["どく"],
         "stats": { "atk": 117, "def": 120, "hp": 172 },
         "move1": ["どくばり", "かみつく"],
@@ -539,6 +582,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "31":                {"dex":   31,"name": "ニドクイン", "nameEn": "Nidoqueen",
+        "color": "青",
         "types": ["どく", "じめん"],
         "stats": { "atk": 180, "def": 173, "hp": 207 },
         "move1": ["どくづき", "どくばり", "どろかけ", "かみつく"],
@@ -549,6 +593,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "32":                {"dex":   32,"name": "ニドラン♂", "nameEn": "Nidoran♂",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 105, "def": 76, "hp": 130 },
         "move1": ["つつく", "どくばり"],
@@ -559,6 +604,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "33":                {"dex":   33,"name": "ニドリーノ", "nameEn": "Nidorino",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 137, "def": 111, "hp": 156 },
         "move1": ["どくづき", "どくばり"],
@@ -569,6 +615,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "34":                {"dex":   34,"name": "ニドキング", "nameEn": "Nidoking",
+        "color": "紫",
         "types": ["どく", "じめん"],
         "stats": { "atk": 204, "def": 156, "hp": 191 },
         "move1": ["にどげり", "どくづき", "どくばり", "アイアンテール"],
@@ -579,6 +626,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "35":                {"dex":   35,"name": "ピッピ", "nameEn": "Clefairy",
+        "color": "桃",
         "types": ["フェアリー"],
         "stats": { "atk": 107, "def": 108, "hp": 172 },
         "move1": ["はたく", "しねんのずつき"],
@@ -589,6 +637,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "36":                {"dex":   36,"name": "ピクシー", "nameEn": "Clefable",
+        "color": "桃",
         "types": ["フェアリー"],
         "stats": { "atk": 178, "def": 162, "hp": 216 },
         "move1": ["チャージビーム", "しねんのずつき", "あまえる", "ようせいのかぜ"],
@@ -599,6 +648,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "36-mega":           {"dex":   36,"name": "メガピクシー", "nameEn": "Mega Clefable",
+        "color": "桃",
         "types": ["フェアリー", "ひこう"],
         "stats": { "atk": 253, "def": 205, "hp": 216 },
         "move1": ["チャージビーム", "しねんのずつき", "あまえる", "ようせいのかぜ"],
@@ -609,6 +659,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "37":                {"dex":   37,"name": "ロコン", "nameEn": "Vulpix",
+        "color": "茶",
         "types": ["ほのお"],
         "stats": { "atk": 96, "def": 109, "hp": 116 },
         "move1": ["でんこうせっか", "ひのこ"],
@@ -619,6 +670,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "37-alolan":         {"dex":   37,"name": "ロコン(アローラ)", "nameEn": "Vulpix (Alolan)",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 96, "def": 109, "hp": 116 },
         "move1": ["しねんのずつき", "こなゆき"],
@@ -629,6 +681,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "38":                {"dex":   38,"name": "キュウコン", "nameEn": "Ninetales",
+        "color": "黄",
         "types": ["ほのお"],
         "stats": { "atk": 169, "def": 190, "hp": 177 },
         "move1": ["ほのおのうず", "だましうち"],
@@ -639,6 +692,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "38-alolan":         {"dex":   38,"name": "キュウコン(アローラ)", "nameEn": "Ninetales (Alolan)",
+        "color": "青",
         "types": ["こおり", "フェアリー"],
         "stats": { "atk": 170, "def": 193, "hp": 177 },
         "move1": ["こなゆき", "だましうち", "あまえる"],
@@ -649,6 +703,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "39":                {"dex":   39,"name": "プリン", "nameEn": "Jigglypuff",
+        "color": "桃",
         "types": ["ノーマル", "フェアリー"],
         "stats": { "atk": 80, "def": 41, "hp": 251 },
         "move1": ["はたく", "だましうち"],
@@ -659,6 +714,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "40":                {"dex":   40,"name": "プクリン", "nameEn": "Wigglytuff",
+        "color": "桃",
         "types": ["ノーマル", "フェアリー"],
         "stats": { "atk": 156, "def": 90, "hp": 295 },
         "move1": ["はたく", "だましうち", "あまえる"],
@@ -669,6 +725,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "41":                {"dex":   41,"name": "ズバット", "nameEn": "Zubat",
+        "color": "紫",
         "types": ["どく", "ひこう"],
         "stats": { "atk": 83, "def": 73, "hp": 120 },
         "move1": ["でんこうせっか", "かみつく"],
@@ -679,6 +736,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "42":                {"dex":   42,"name": "ゴルバット", "nameEn": "Golbat",
+        "color": "紫",
         "types": ["どく", "ひこう"],
         "stats": { "atk": 161, "def": 150, "hp": 181 },
         "move1": ["つばさでうつ", "かみつく"],
@@ -689,6 +747,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "43":                {"dex":   43,"name": "ナゾノクサ", "nameEn": "Oddish",
+        "color": "青",
         "types": ["くさ", "どく"],
         "stats": { "atk": 131, "def": 112, "hp": 128 },
         "move1": ["ようかいえき", "はっぱカッター"],
@@ -699,6 +758,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "44":                {"dex":   44,"name": "クサイハナ", "nameEn": "Gloom",
+        "color": "青",
         "types": ["くさ", "どく"],
         "stats": { "atk": 153, "def": 136, "hp": 155 },
         "move1": ["ようかいえき", "はっぱカッター"],
@@ -709,6 +769,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "45":                {"dex":   45,"name": "ラフレシア", "nameEn": "Vileplume",
+        "color": "赤",
         "types": ["くさ", "どく"],
         "stats": { "atk": 202, "def": 167, "hp": 181 },
         "move1": ["ようかいえき", "はっぱカッター"],
@@ -719,6 +780,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "46":                {"dex":   46,"name": "パラス", "nameEn": "Paras",
+        "color": "赤",
         "types": ["むし", "くさ"],
         "stats": { "atk": 121, "def": 99, "hp": 111 },
         "move1": ["ひっかく", "むしくい"],
@@ -729,6 +791,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "47":                {"dex":   47,"name": "パラセクト", "nameEn": "Parasect",
+        "color": "赤",
         "types": ["むし", "くさ"],
         "stats": { "atk": 165, "def": 146, "hp": 155 },
         "move1": ["むしのていこう", "れんぞくぎり"],
@@ -739,6 +802,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "48":                {"dex":   48,"name": "コンパン", "nameEn": "Venonat",
+        "color": "紫",
         "types": ["むし", "どく"],
         "stats": { "atk": 100, "def": 100, "hp": 155 },
         "move1": ["むしくい", "ねんりき"],
@@ -749,6 +813,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "49":                {"dex":   49,"name": "モルフォン", "nameEn": "Venomoth",
+        "color": "紫",
         "types": ["むし", "どく"],
         "stats": { "atk": 179, "def": 143, "hp": 172 },
         "move1": ["まとわりつく", "ねんりき", "サイコウェーブ"],
@@ -759,6 +824,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "50":                {"dex":   50,"name": "ディグダ", "nameEn": "Diglett",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 109, "def": 78, "hp": 67 },
         "move1": ["ひっかく", "どろかけ", "マッドショット"],
@@ -769,6 +835,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "50-alolan":         {"dex":   50,"name": "ディグダ(アローラ)", "nameEn": "Diglett (Alolan)",
+        "color": "茶",
         "types": ["じめん", "はがね"],
         "stats": { "atk": 108, "def": 81, "hp": 67 },
         "move1": ["どろかけ", "すなかけ", "メタルクロー"],
@@ -779,6 +846,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "51":                {"dex":   51,"name": "ダグトリオ", "nameEn": "Dugtrio",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 167, "def": 136, "hp": 111 },
         "move1": ["どろかけ", "マッドショット", "ふいうち"],
@@ -789,6 +857,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "51-alolan":         {"dex":   51,"name": "ダグトリオ(アローラ)", "nameEn": "Dugtrio (Alolan)",
+        "color": "茶",
         "types": ["じめん", "はがね"],
         "stats": { "atk": 201, "def": 142, "hp": 111 },
         "move1": ["どろかけ", "すなかけ", "メタルクロー"],
@@ -799,6 +868,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "52":                {"dex":   52,"name": "ニャース", "nameEn": "Meowth",
+        "color": "黄",
         "types": ["ノーマル"],
         "stats": { "atk": 92, "def": 78, "hp": 120 },
         "move1": ["ひっかく", "かみつく"],
@@ -809,6 +879,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "52-alolan":         {"dex":   52,"name": "ニャース(アローラ)", "nameEn": "Meowth (Alolan)",
+        "color": "青",
         "types": ["あく"],
         "stats": { "atk": 99, "def": 78, "hp": 120 },
         "move1": ["ひっかく", "かみつく"],
@@ -819,6 +890,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "52-galarian":       {"dex":   52,"name": "ニャース(ガラル)", "nameEn": "Meowth (Galarian)",
+        "color": "茶",
         "types": ["はがね"],
         "stats": { "atk": 115, "def": 92, "hp": 137 },
         "move1": ["ひっかく", "メタルクロー", "きんぞくおん"],
@@ -829,6 +901,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "53":                {"dex":   53,"name": "ペルシアン", "nameEn": "Persian",
+        "color": "黄",
         "types": ["ノーマル"],
         "stats": { "atk": 150, "def": 136, "hp": 163 },
         "move1": ["ひっかく", "だましうち"],
@@ -839,6 +912,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "53-alolan":         {"dex":   53,"name": "ペルシアン(アローラ)", "nameEn": "Persian (Alolan)",
+        "color": "青",
         "types": ["あく"],
         "stats": { "atk": 158, "def": 136, "hp": 163 },
         "move1": ["ひっかく", "だましうち"],
@@ -849,6 +923,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "54":                {"dex":   54,"name": "コダック", "nameEn": "Psyduck",
+        "color": "黄",
         "types": ["みず"],
         "stats": { "atk": 122, "def": 95, "hp": 137 },
         "move1": ["みずでっぽう", "しねんのずつき"],
@@ -859,6 +934,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "55":                {"dex":   55,"name": "ゴルダック", "nameEn": "Golduck",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 191, "def": 162, "hp": 190 },
         "move1": ["みずでっぽう", "ねんりき"],
@@ -869,6 +945,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "56":                {"dex":   56,"name": "マンキー", "nameEn": "Mankey",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 148, "def": 82, "hp": 120 },
         "move1": ["ひっかく", "からてチョップ"],
@@ -879,6 +956,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "57":                {"dex":   57,"name": "オコリザル", "nameEn": "Primeape",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 207, "def": 138, "hp": 163 },
         "move1": ["けたぐり", "カウンター"],
@@ -889,6 +967,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "58":                {"dex":   58,"name": "ガーディ", "nameEn": "Growlithe",
+        "color": "茶",
         "types": ["ほのお"],
         "stats": { "atk": 136, "def": 93, "hp": 146 },
         "move1": ["ひのこ", "かみつく"],
@@ -899,6 +978,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "58-hisuian":        {"dex":   58,"name": "ガーディ(ヒスイ)", "nameEn": "Growlithe (Hisuian)",
+        "color": "茶",
         "types": ["ほのお", "いわ"],
         "stats": { "atk": 142, "def": 92, "hp": 155 },
         "move1": ["ひのこ", "かみつく"],
@@ -909,6 +989,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "59":                {"dex":   59,"name": "ウインディ", "nameEn": "Arcanine",
+        "color": "茶",
         "types": ["ほのお"],
         "stats": { "atk": 227, "def": 166, "hp": 207 },
         "move1": ["ほのおのキバ", "かみなりのキバ", "バークアウト"],
@@ -919,6 +1000,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "59-hisuian":        {"dex":   59,"name": "ウインディ(ヒスイ)", "nameEn": "Arcanine (Hisuian)",
+        "color": "茶",
         "types": ["ほのお", "いわ"],
         "stats": { "atk": 232, "def": 165, "hp": 216 },
         "move1": ["いわくだき", "ほのおのキバ", "バークアウト"],
@@ -929,6 +1011,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "60":                {"dex":   60,"name": "ニョロモ", "nameEn": "Poliwag",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 101, "def": 82, "hp": 120 },
         "move1": ["マッドショット", "あわ"],
@@ -939,6 +1022,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "61":                {"dex":   61,"name": "ニョロゾ", "nameEn": "Poliwhirl",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 130, "def": 123, "hp": 163 },
         "move1": ["マッドショット", "あわ"],
@@ -949,6 +1033,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "62":                {"dex":   62,"name": "ニョロボン", "nameEn": "Poliwrath",
+        "color": "青",
         "types": ["みず", "かくとう"],
         "stats": { "atk": 182, "def": 184, "hp": 207 },
         "move1": ["いわくだき", "マッドショット", "あわ"],
@@ -959,6 +1044,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "63":                {"dex":   63,"name": "ケーシィ", "nameEn": "Abra",
+        "color": "茶",
         "types": ["エスパー"],
         "stats": { "atk": 195, "def": 82, "hp": 93 },
         "move1": ["チャージビーム", "しねんのずつき"],
@@ -969,6 +1055,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "64":                {"dex":   64,"name": "ユンゲラー", "nameEn": "Kadabra",
+        "color": "茶",
         "types": ["エスパー"],
         "stats": { "atk": 232, "def": 117, "hp": 120 },
         "move1": ["サイコカッター", "ねんりき"],
@@ -979,6 +1066,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "65":                {"dex":   65,"name": "フーディン", "nameEn": "Alakazam",
+        "color": "茶",
         "types": ["エスパー"],
         "stats": { "atk": 271, "def": 167, "hp": 146 },
         "move1": ["サイコカッター", "ねんりき"],
@@ -989,6 +1077,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "65-mega":           {"dex":   65,"name": "メガフーディン", "nameEn": "Mega Alakazam",
+        "color": "茶",
         "types": ["エスパー"],
         "stats": { "atk": 367, "def": 207, "hp": 146 },
         "move1": ["サイコカッター", "ねんりき"],
@@ -999,6 +1088,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "66":                {"dex":   66,"name": "ワンリキー", "nameEn": "Machop",
+        "color": "灰",
         "types": ["かくとう"],
         "stats": { "atk": 137, "def": 82, "hp": 172 },
         "move1": ["いわくだき", "からてチョップ"],
@@ -1009,6 +1099,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "67":                {"dex":   67,"name": "ゴーリキー", "nameEn": "Machoke",
+        "color": "灰",
         "types": ["かくとう"],
         "stats": { "atk": 177, "def": 125, "hp": 190 },
         "move1": ["けたぐり", "からてチョップ"],
@@ -1019,6 +1110,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "68":                {"dex":   68,"name": "カイリキー", "nameEn": "Machamp",
+        "color": "灰",
         "types": ["かくとう"],
         "stats": { "atk": 234, "def": 159, "hp": 207 },
         "move1": ["カウンター", "バレットパンチ"],
@@ -1029,6 +1121,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "69":                {"dex":   69,"name": "マダツボミ", "nameEn": "Bellsprout",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 139, "def": 61, "hp": 137 },
         "move1": ["ようかいえき", "つるのムチ"],
@@ -1039,6 +1132,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "70":                {"dex":   70,"name": "ウツドン", "nameEn": "Weepinbell",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 172, "def": 92, "hp": 163 },
         "move1": ["ようかいえき", "タネマシンガン"],
@@ -1049,6 +1143,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "71":                {"dex":   71,"name": "ウツボット", "nameEn": "Victreebel",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 207, "def": 135, "hp": 190 },
         "move1": ["ようかいえき", "はっぱカッター", "ふいうち"],
@@ -1059,6 +1154,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "71-mega":           {"dex":   71,"name": "メガウツボット", "nameEn": "Mega Victreebel",
+        "color": "黄",
         "types": ["くさ", "どく"],
         "stats": { "atk": 265, "def": 181, "hp": 190 },
         "move1": ["ようかいえき", "はっぱカッター", "ふいうち"],
@@ -1069,6 +1165,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "72":                {"dex":   72,"name": "メノクラゲ", "nameEn": "Tentacool",
+        "color": "青",
         "types": ["みず", "どく"],
         "stats": { "atk": 97, "def": 149, "hp": 120 },
         "move1": ["どくばり", "あわ"],
@@ -1079,6 +1176,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "73":                {"dex":   73,"name": "ドククラゲ", "nameEn": "Tentacruel",
+        "color": "青",
         "types": ["みず", "どく"],
         "stats": { "atk": 166, "def": 209, "hp": 190 },
         "move1": ["ようかいえき", "どくづき", "どくばり"],
@@ -1089,6 +1187,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "74":                {"dex":   74,"name": "イシツブテ", "nameEn": "Geodude",
+        "color": "茶",
         "types": ["いわ", "じめん"],
         "stats": { "atk": 132, "def": 132, "hp": 120 },
         "move1": ["たいあたり", "いわおとし"],
@@ -1099,6 +1198,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "74-alolan":         {"dex":   74,"name": "イシツブテ(アローラ)", "nameEn": "Geodude (Alolan)",
+        "color": "灰",
         "types": ["いわ", "でんき"],
         "stats": { "atk": 132, "def": 132, "hp": 120 },
         "move1": ["いわおとし", "ボルトチェンジ"],
@@ -1109,6 +1209,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "75":                {"dex":   75,"name": "ゴローン", "nameEn": "Graveler",
+        "color": "茶",
         "types": ["いわ", "じめん"],
         "stats": { "atk": 164, "def": 164, "hp": 146 },
         "move1": ["どろかけ", "マッドショット", "いわおとし"],
@@ -1119,6 +1220,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "75-alolan":         {"dex":   75,"name": "ゴローン(アローラ)", "nameEn": "Graveler (Alolan)",
+        "color": "灰",
         "types": ["いわ", "でんき"],
         "stats": { "atk": 164, "def": 164, "hp": 146 },
         "move1": ["いわおとし", "ボルトチェンジ"],
@@ -1129,6 +1231,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "76":                {"dex":   76,"name": "ゴローニャ", "nameEn": "Golem",
+        "color": "茶",
         "types": ["いわ", "じめん"],
         "stats": { "atk": 211, "def": 198, "hp": 190 },
         "move1": ["どろかけ", "マッドショット", "いわおとし"],
@@ -1139,6 +1242,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "76-alolan":         {"dex":   76,"name": "ゴローニャ(アローラ)", "nameEn": "Golem (Alolan)",
+        "color": "灰",
         "types": ["いわ", "でんき"],
         "stats": { "atk": 211, "def": 198, "hp": 190 },
         "move1": ["いわおとし", "ボルトチェンジ"],
@@ -1149,6 +1253,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "77":                {"dex":   77,"name": "ポニータ", "nameEn": "Ponyta",
+        "color": "黄",
         "types": ["ほのお"],
         "stats": { "atk": 170, "def": 127, "hp": 137 },
         "move1": ["たいあたり", "ひのこ"],
@@ -1159,6 +1264,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "77-galarian":       {"dex":   77,"name": "ポニータ(ガラル)", "nameEn": "Ponyta (Galarian)",
+        "color": "白",
         "types": ["エスパー"],
         "stats": { "atk": 170, "def": 127, "hp": 137 },
         "move1": ["けたぐり", "サイコカッター"],
@@ -1169,6 +1275,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "78":                {"dex":   78,"name": "ギャロップ", "nameEn": "Rapidash",
+        "color": "黄",
         "types": ["ほのお"],
         "stats": { "atk": 207, "def": 162, "hp": 163 },
         "move1": ["けたぐり", "ほのおのうず", "やきつくす"],
@@ -1179,6 +1286,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "78-galarian":       {"dex":   78,"name": "ギャロップ(ガラル)", "nameEn": "Rapidash (Galarian)",
+        "color": "白",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 207, "def": 162, "hp": 163 },
         "move1": ["けたぐり", "サイコカッター", "ようせいのかぜ"],
@@ -1189,6 +1297,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "79":                {"dex":   79,"name": "ヤドン", "nameEn": "Slowpoke",
+        "color": "桃",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 109, "def": 98, "hp": 207 },
         "move1": ["みずでっぽう", "ねんりき"],
@@ -1199,6 +1308,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "79-galarian":       {"dex":   79,"name": "ヤドン(ガラル)", "nameEn": "Slowpoke (Galarian)",
+        "color": "桃",
         "types": ["エスパー"],
         "stats": { "atk": 109, "def": 98, "hp": 207 },
         "move1": ["アイアンテール", "ねんりき"],
@@ -1209,6 +1319,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "80":                {"dex":   80,"name": "ヤドラン", "nameEn": "Slowbro",
+        "color": "桃",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 177, "def": 180, "hp": 216 },
         "move1": ["みずでっぽう", "ねんりき"],
@@ -1219,6 +1330,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "80-mega":           {"dex":   80,"name": "メガヤドラン", "nameEn": "Mega Slowbro",
+        "color": "桃",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 224, "def": 259, "hp": 216 },
         "move1": ["みずでっぽう", "ねんりき"],
@@ -1229,6 +1341,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "80-galarian":       {"dex":   80,"name": "ヤドラン(ガラル)", "nameEn": "Slowbro (Galarian)",
+        "color": "桃",
         "types": ["どく", "エスパー"],
         "stats": { "atk": 182, "def": 156, "hp": 216 },
         "move1": ["どくづき", "ねんりき"],
@@ -1239,6 +1352,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "81":                {"dex":   81,"name": "コイル", "nameEn": "Magnemite",
+        "color": "灰",
         "types": ["でんき", "はがね"],
         "stats": { "atk": 165, "def": 121, "hp": 93 },
         "move1": ["きんぞくおん", "スパーク", "でんきショック", "ボルトチェンジ"],
@@ -1249,6 +1363,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "82":                {"dex":   82,"name": "レアコイル", "nameEn": "Magneton",
+        "color": "灰",
         "types": ["でんき", "はがね"],
         "stats": { "atk": 223, "def": 169, "hp": 137 },
         "move1": ["きんぞくおん", "スパーク", "チャージビーム", "でんきショック", "ボルトチェンジ", ],
@@ -1259,6 +1374,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "83":                {"dex":   83,"name": "カモネギ", "nameEn": "Farfetch'd",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 124, "def": 115, "hp": 141 },
         "move1": ["エアスラッシュ", "れんぞくぎり"],
@@ -1269,6 +1385,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "83-galarian":       {"dex":   83,"name": "カモネギ(ガラル)", "nameEn": "Farfetch'd (Galarian)",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 174, "def": 114, "hp": 141 },
         "move1": ["いわくだき", "れんぞくぎり"],
@@ -1279,6 +1396,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "84":                {"dex":   84,"name": "ドードー", "nameEn": "Doduo",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 158, "def": 83, "hp": 111 },
         "move1": ["つつく", "でんこうせっか"],
@@ -1289,6 +1407,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "85":                {"dex":   85,"name": "ドードリオ", "nameEn": "Dodrio",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 218, "def": 140, "hp": 155 },
         "move1": ["つつく", "はがねのつばさ", "だましうち"],
@@ -1299,6 +1418,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "86":                {"dex":   86,"name": "パウワウ", "nameEn": "Seel",
+        "color": "白",
         "types": ["みず"],
         "stats": { "atk": 85, "def": 121, "hp": 163 },
         "move1": ["したでなめる", "こおりのつぶて"],
@@ -1309,6 +1429,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "87":                {"dex":   87,"name": "ジュゴン", "nameEn": "Dewgong",
+        "color": "白",
         "types": ["みず", "こおり"],
         "stats": { "atk": 139, "def": 177, "hp": 207 },
         "move1": ["アイアンテール", "こおりのいぶき"],
@@ -1319,6 +1440,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "88":                {"dex":   88,"name": "ベトベター", "nameEn": "Grimer",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 135, "def": 90, "hp": 190 },
         "move1": ["どくづき", "どろかけ"],
@@ -1329,6 +1451,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "88-alolan":         {"dex":   88,"name": "ベトベター(アローラ)", "nameEn": "Grimer (Alolan)",
+        "color": "緑",
         "types": ["どく", "あく"],
         "stats": { "atk": 135, "def": 90, "hp": 190 },
         "move1": ["どくづき", "かみつく"],
@@ -1339,6 +1462,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "89":                {"dex":   89,"name": "ベトベトン", "nameEn": "Muk",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 190, "def": 172, "hp": 233 },
         "move1": ["どくづき", "まとわりつく"],
@@ -1349,6 +1473,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "89-alolan":         {"dex":   89,"name": "ベトベトン(アローラ)", "nameEn": "Muk (Alolan)",
+        "color": "緑",
         "types": ["どく", "あく"],
         "stats": { "atk": 190, "def": 172, "hp": 233 },
         "move1": ["どくづき", "かみつく", "バークアウト"],
@@ -1359,6 +1484,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "90":                {"dex":   90,"name": "シェルダー", "nameEn": "Shellder",
+        "color": "紫",
         "types": ["みず"],
         "stats": { "atk": 116, "def": 134, "hp": 102 },
         "move1": ["たいあたり", "こおりのつぶて"],
@@ -1369,6 +1495,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "91":                {"dex":   91,"name": "パルシェン", "nameEn": "Cloyster",
+        "color": "紫",
         "types": ["みず", "こおり"],
         "stats": { "atk": 186, "def": 256, "hp": 137 },
         "move1": ["こおりのいぶき", "こおりのつぶて"],
@@ -1379,6 +1506,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "92":                {"dex":   92,"name": "ゴース", "nameEn": "Gastly",
+        "color": "紫",
         "types": ["ゴースト", "どく"],
         "stats": { "atk": 186, "def": 67, "hp": 102 },
         "move1": ["したでなめる", "おどろかす"],
@@ -1389,6 +1517,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "93":                {"dex":   93,"name": "ゴースト", "nameEn": "Haunter",
+        "color": "紫",
         "types": ["ゴースト", "どく"],
         "stats": { "atk": 223, "def": 107, "hp": 128 },
         "move1": ["シャドークロー", "おどろかす"],
@@ -1399,6 +1528,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "94":                {"dex":   94,"name": "ゲンガー", "nameEn": "Gengar",
+        "color": "紫",
         "types": ["ゴースト", "どく"],
         "stats": { "atk": 261, "def": 149, "hp": 155 },
         "move1": ["たたりめ", "シャドークロー", "ふいうち"],
@@ -1409,6 +1539,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "94-mega":           {"dex":   94,"name": "メガゲンガー", "nameEn": "Mega Gengar",
+        "color": "紫",
         "types": ["ゴースト", "どく"],
         "stats": { "atk": 349, "def": 199, "hp": 155 },
         "move1": ["たたりめ", "シャドークロー", "ふいうち"],
@@ -1419,6 +1550,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "95":                {"dex":   95,"name": "イワーク", "nameEn": "Onix",
+        "color": "灰",
         "types": ["いわ", "じめん"],
         "stats": { "atk": 85, "def": 232, "hp": 111 },
         "move1": ["たいあたり", "いわおとし"],
@@ -1429,6 +1561,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "96":                {"dex":   96,"name": "スリープ", "nameEn": "Drowzee",
+        "color": "黄",
         "types": ["エスパー"],
         "stats": { "atk": 89, "def": 136, "hp": 155 },
         "move1": ["はたく", "ねんりき"],
@@ -1439,6 +1572,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "97":                {"dex":   97,"name": "スリーパー", "nameEn": "Hypno",
+        "color": "黄",
         "types": ["エスパー"],
         "stats": { "atk": 144, "def": 193, "hp": 198 },
         "move1": ["しねんのずつき", "ねんりき"],
@@ -1449,6 +1583,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "98":                {"dex":   98,"name": "クラブ", "nameEn": "Krabby",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 181, "def": 124, "hp": 102 },
         "move1": ["マッドショット", "あわ"],
@@ -1459,6 +1594,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "99":                {"dex":   99,"name": "キングラー", "nameEn": "Kingler",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 240, "def": 181, "hp": 146 },
         "move1": ["メタルクロー", "あわ"],
@@ -1469,6 +1605,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "100":               {"dex":  100,"name": "ビリリダマ", "nameEn": "Voltorb",
+        "color": "赤",
         "types": ["でんき"],
         "stats": { "atk": 109, "def": 111, "hp": 120 },
         "move1": ["たいあたり", "スパーク"],
@@ -1479,6 +1616,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "100-hisuian":       {"dex":  100,"name": "ビリリダマ(ヒスイ)", "nameEn": "Voltorb (Hisuian)",
+        "color": "赤",
         "types": ["でんき", "くさ"],
         "stats": { "atk": 109, "def": 111, "hp": 120 },
         "move1": ["たいあたり", "チャージビーム"],
@@ -1489,6 +1627,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "101":               {"dex":  101,"name": "マルマイン", "nameEn": "Electrode",
+        "color": "赤",
         "types": ["でんき"],
         "stats": { "atk": 173, "def": 173, "hp": 155 },
         "move1": ["スパーク", "ボルトチェンジ"],
@@ -1499,6 +1638,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "101-hisuian":       {"dex":  101,"name": "マルマイン(ヒスイ)", "nameEn": "Electrode (Hisuian)",
+        "color": "赤",
         "types": ["でんき", "くさ"],
         "stats": { "atk": 176, "def": 176, "hp": 155 },
         "move1": ["たいあたり", "でんきショック"],
@@ -1509,6 +1649,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "102":               {"dex":  102,"name": "タマタマ", "nameEn": "Exeggcute",
+        "color": "桃",
         "types": ["くさ", "エスパー"],
         "stats": { "atk": 107, "def": 125, "hp": 155 },
         "move1": ["タネマシンガン", "ねんりき"],
@@ -1519,6 +1660,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "103":               {"dex":  103,"name": "ナッシー", "nameEn": "Exeggutor",
+        "color": "黄",
         "types": ["くさ", "エスパー"],
         "stats": { "atk": 233, "def": 149, "hp": 216 },
         "move1": ["タネマシンガン", "じんつうりき", "ねんりき"],
@@ -1529,6 +1671,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "103-alolan":        {"dex":  103,"name": "ナッシー(アローラ)", "nameEn": "Exeggutor (Alolan)",
+        "color": "黄",
         "types": ["くさ", "ドラゴン"],
         "stats": { "atk": 230, "def": 153, "hp": 216 },
         "move1": ["タネマシンガン", "ドラゴンテール"],
@@ -1539,6 +1682,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "104":               {"dex":  104,"name": "カラカラ", "nameEn": "Cubone",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 90, "def": 144, "hp": 137 },
         "move1": ["いわくだき", "どろかけ"],
@@ -1549,6 +1693,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "105":               {"dex":  105,"name": "ガラガラ", "nameEn": "Marowak",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 144, "def": 186, "hp": 155 },
         "move1": ["いわくだき", "どろかけ"],
@@ -1559,6 +1704,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "105-alolan":        {"dex":  105,"name": "ガラガラ(アローラ)", "nameEn": "Marowak (Alolan)",
+        "color": "紫",
         "types": ["ほのお", "ゴースト"],
         "stats": { "atk": 144, "def": 186, "hp": 155 },
         "move1": ["いわくだき", "たたりめ", "ほのおのうず"],
@@ -1569,6 +1715,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "106":               {"dex":  106,"name": "サワムラー", "nameEn": "Hitmonlee",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 224, "def": 181, "hp": 137 },
         "move1": ["けたぐり", "いわくだき", "にどげり"],
@@ -1579,6 +1726,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "107":               {"dex":  107,"name": "エビワラー", "nameEn": "Hitmonchan",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 193, "def": 197, "hp": 137 },
         "move1": ["カウンター", "バレットパンチ"],
@@ -1589,6 +1737,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "108":               {"dex":  108,"name": "ベロリンガ", "nameEn": "Lickitung",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 108, "def": 137, "hp": 207 },
         "move1": ["したでなめる", "しねんのずつき"],
@@ -1599,6 +1748,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "109":               {"dex":  109,"name": "ドガース", "nameEn": "Koffing",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 119, "def": 141, "hp": 120 },
         "move1": ["たいあたり", "まとわりつく"],
@@ -1609,6 +1759,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "110":               {"dex":  110,"name": "マタドガス", "nameEn": "Weezing",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 174, "def": 197, "hp": 163 },
         "move1": ["たいあたり", "ころがる", "まとわりつく"],
@@ -1619,6 +1770,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "110-galarian":      {"dex":  110,"name": "マタドガス(ガラル)", "nameEn": "Weezing (Galarian)",
+        "color": "灰",
         "types": ["どく", "フェアリー"],
         "stats": { "atk": 174, "def": 197, "hp": 163 },
         "move1": ["たいあたり", "ようせいのかぜ"],
@@ -1629,6 +1781,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "111":               {"dex":  111,"name": "サイホーン", "nameEn": "Rhyhorn",
+        "color": "灰",
         "types": ["じめん", "いわ"],
         "stats": { "atk": 140, "def": 127, "hp": 190 },
         "move1": ["いわくだき", "どろかけ"],
@@ -1639,6 +1792,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "112":               {"dex":  112,"name": "サイドン", "nameEn": "Rhydon",
+        "color": "灰",
         "types": ["じめん", "いわ"],
         "stats": { "atk": 222, "def": 171, "hp": 233 },
         "move1": ["いわくだき", "どろかけ"],
@@ -1649,6 +1803,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "113":               {"dex":  113,"name": "ラッキー", "nameEn": "Chansey",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 60, "def": 128, "hp": 487 },
         "move1": ["はたく", "しねんのずつき"],
@@ -1659,6 +1814,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "114":               {"dex":  114,"name": "モンジャラ", "nameEn": "Tangela",
+        "color": "青",
         "types": ["くさ"],
         "stats": { "atk": 183, "def": 169, "hp": 163 },
         "move1": ["まとわりつく", "つるのムチ"],
@@ -1669,6 +1825,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "115":               {"dex":  115,"name": "ガルーラ", "nameEn": "Kangaskhan",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 181, "def": 165, "hp": 233 },
         "move1": ["けたぐり", "どろかけ"],
@@ -1679,6 +1836,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "115-mega":          {"dex":  115,"name": "メガガルーラ", "nameEn": "Mega Kangaskhan",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 246, "def": 210, "hp": 233 },
         "move1": ["けたぐり", "どろかけ"],
@@ -1689,6 +1847,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "116":               {"dex":  116,"name": "タッツー", "nameEn": "Horsea",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 129, "def": 103, "hp": 102 },
         "move1": ["みずでっぽう", "あわ"],
@@ -1699,6 +1858,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "117":               {"dex":  117,"name": "シードラ", "nameEn": "Seadra",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 187, "def": 156, "hp": 146 },
         "move1": ["みずでっぽう", "りゅうのいぶき"],
@@ -1709,6 +1869,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "118":               {"dex":  118,"name": "トサキント", "nameEn": "Goldeen",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 123, "def": 110, "hp": 128 },
         "move1": ["つつく", "マッドショット"],
@@ -1719,6 +1880,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "119":               {"dex":  119,"name": "アズマオウ", "nameEn": "Seaking",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 175, "def": 147, "hp": 190 },
         "move1": ["つつく", "たきのぼり"],
@@ -1729,6 +1891,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "120":               {"dex":  120,"name": "ヒトデマン", "nameEn": "Staryu",
+        "color": "茶",
         "types": ["みず"],
         "stats": { "atk": 137, "def": 112, "hp": 102 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -1739,6 +1902,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "121":               {"dex":  121,"name": "スターミー", "nameEn": "Starmie",
+        "color": "紫",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 210, "def": 184, "hp": 155 },
         "move1": ["めざめるパワー", "みずでっぽう", "サイコウェーブ"],
@@ -1749,6 +1913,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "121-mega":          {"dex":  121,"name": "メガスターミー", "nameEn": "Mega Starmie",
+        "color": "紫",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 276, "def": 229, "hp": 155 },
         "move1": ["めざめるパワー", "みずでっぽう", "サイコウェーブ"],
@@ -1759,6 +1924,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "122":               {"dex":  122,"name": "バリヤード", "nameEn": "Mr. Mime",
+        "color": "桃",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 192, "def": 205, "hp": 120 },
         "move1": ["マジカルリーフ", "ねんりき", "しねんのずつき", "サイコウェーブ"],
@@ -1769,6 +1935,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "122-galarian":      {"dex":  122,"name": "バリヤード(ガラル)", "nameEn": "Mr. Mime (Galarian)",
+        "color": "白",
         "types": ["こおり", "エスパー"],
         "stats": { "atk": 183, "def": 169, "hp": 137 },
         "move1": ["ねんりき", "しねんのずつき"],
@@ -1779,6 +1946,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "123":               {"dex":  123,"name": "ストライク", "nameEn": "Scyther",
+        "color": "緑",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 218, "def": 170, "hp": 172 },
         "move1": ["エアスラッシュ", "れんぞくぎり"],
@@ -1789,6 +1957,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "124":               {"dex":  124,"name": "ルージュラ", "nameEn": "Jynx",
+        "color": "赤",
         "types": ["こおり", "エスパー"],
         "stats": { "atk": 223, "def": 151, "hp": 163 },
         "move1": ["ねんりき", "こおりのいぶき"],
@@ -1799,6 +1968,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "125":               {"dex":  125,"name": "エレブー", "nameEn": "Electabuzz",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 198, "def": 158, "hp": 163 },
         "move1": ["けたぐり", "からてチョップ", "でんきショック"],
@@ -1809,6 +1979,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "126":               {"dex":  126,"name": "ブーバー", "nameEn": "Magmar",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 206, "def": 154, "hp": 163 },
         "move1": ["からてチョップ", "ひのこ"],
@@ -1819,6 +1990,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "127":               {"dex":  127,"name": "カイロス", "nameEn": "Pinsir",
+        "color": "茶",
         "types": ["むし"],
         "stats": { "atk": 238, "def": 182, "hp": 163 },
         "move1": ["いわくだき", "むしくい", "れんぞくぎり"],
@@ -1829,6 +2001,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "127-mega":          {"dex":  127,"name": "メガカイロス", "nameEn": "Mega Pinsir",
+        "color": "茶",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 305, "def": 231, "hp": 163 },
         "move1": ["いわくだき", "むしくい", "れんぞくぎり"],
@@ -1839,6 +2012,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "128":               {"dex":  128,"name": "ケンタロス", "nameEn": "Tauros",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 198, "def": 183, "hp": 181 },
         "move1": ["たいあたり", "しねんのずつき"],
@@ -1849,6 +2023,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "128-combat":        {"dex":  128,"name": "ケンタロス(パルデア単)", "nameEn": "Tauros (Combat)",
+        "color": "黒",
         "types": ["かくとう"],
         "stats": { "atk": 210, "def": 193, "hp": 181 },
         "move1": ["たいあたり", "にどげり", "しねんのずつき"],
@@ -1859,6 +2034,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "128-blaze":         {"dex":  128,"name": "ケンタロス(パルデア炎)", "nameEn": "Tauros (Blaze)",
+        "color": "黒",
         "types": ["かくとう", "ほのお"],
         "stats": { "atk": 210, "def": 193, "hp": 181 },
         "move1": ["たいあたり", "にどげり", "しねんのずつき"],
@@ -1869,6 +2045,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "128-aqua":          {"dex":  128,"name": "ケンタロス(パルデア水)", "nameEn": "Tauros (Aqua)",
+        "color": "黒",
         "types": ["かくとう", "みず"],
         "stats": { "atk": 210, "def": 193, "hp": 181 },
         "move1": ["たいあたり", "にどげり", "しねんのずつき"],
@@ -1879,6 +2056,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "129":               {"dex":  129,"name": "コイキング", "nameEn": "Magikarp",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 29, "def": 85, "hp": 85 },
         "move1": ["はねる"],
@@ -1889,6 +2067,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "130":               {"dex":  130,"name": "ギャラドス", "nameEn": "Gyarados",
+        "color": "青",
         "types": ["みず", "ひこう"],
         "stats": { "atk": 237, "def": 186, "hp": 216 },
         "move1": ["たきのぼり", "りゅうのいぶき", "かみつく"],
@@ -1899,6 +2078,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "130-mega":          {"dex":  130,"name": "メガギャラドス", "nameEn": "Mega Gyarados",
+        "color": "青",
         "types": ["みず", "あく"],
         "stats": { "atk": 292, "def": 247, "hp": 216 },
         "move1": ["たきのぼり", "りゅうのいぶき", "かみつく"],
@@ -1909,6 +2089,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "131":               {"dex":  131,"name": "ラプラス", "nameEn": "Lapras",
+        "color": "青",
         "types": ["みず", "こおり"],
         "stats": { "atk": 165, "def": 174, "hp": 277 },
         "move1": ["みずでっぽう", "サイコウェーブ", "こおりのいぶき"],
@@ -1919,6 +2100,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "132":               {"dex":  132,"name": "メタモン", "nameEn": "Ditto",
+        "color": "紫",
         "types": ["ノーマル"],
         "stats": { "atk": 91, "def": 91, "hp": 134 },
         "move1": ["へんしん"],
@@ -1929,6 +2111,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "133":               {"dex":  133,"name": "イーブイ", "nameEn": "Eevee",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 104, "def": 114, "hp": 146 },
         "move1": ["でんこうせっか", "たいあたり"],
@@ -1939,6 +2122,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "134":               {"dex":  134,"name": "シャワーズ", "nameEn": "Vaporeon",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 205, "def": 161, "hp": 277 },
         "move1": ["みずでっぽう"],
@@ -1949,6 +2133,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "135":               {"dex":  135,"name": "サンダース", "nameEn": "Jolteon",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 232, "def": 182, "hp": 163 },
         "move1": ["でんきショック", "ボルトチェンジ"],
@@ -1959,6 +2144,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "136":               {"dex":  136,"name": "ブースター", "nameEn": "Flareon",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 246, "def": 179, "hp": 163 },
         "move1": ["ひのこ", "ほのおのうず"],
@@ -1969,6 +2155,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "137":               {"dex":  137,"name": "ポリゴン", "nameEn": "Porygon",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 153, "def": 136, "hp": 163 },
         "move1": ["めざめるパワー", "チャージビーム"],
@@ -1979,6 +2166,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "138":               {"dex":  138,"name": "オムナイト", "nameEn": "Omanyte",
+        "color": "青",
         "types": ["いわ", "みず"],
         "stats": { "atk": 155, "def": 153, "hp": 111 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -1989,6 +2177,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "139":               {"dex":  139,"name": "オムスター", "nameEn": "Omastar",
+        "color": "青",
         "types": ["いわ", "みず"],
         "stats": { "atk": 207, "def": 201, "hp": 172 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -1999,6 +2188,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "140":               {"dex":  140,"name": "カブト", "nameEn": "Kabuto",
+        "color": "茶",
         "types": ["いわ", "みず"],
         "stats": { "atk": 148, "def": 140, "hp": 102 },
         "move1": ["ひっかく", "マッドショット"],
@@ -2009,6 +2199,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "141":               {"dex":  141,"name": "カブトプス", "nameEn": "Kabutops",
+        "color": "茶",
         "types": ["いわ", "みず"],
         "stats": { "atk": 220, "def": 186, "hp": 155 },
         "move1": ["いわくだき", "マッドショット", "たきのぼり"],
@@ -2019,6 +2210,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "142":               {"dex":  142,"name": "プテラ", "nameEn": "Aerodactyl",
+        "color": "紫",
         "types": ["いわ", "ひこう"],
         "stats": { "atk": 221, "def": 159, "hp": 190 },
         "move1": ["いわおとし", "はがねのつばさ", "りゅうのいぶき", "かみつく"],
@@ -2029,6 +2221,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "142-mega":          {"dex":  142,"name": "メガプテラ", "nameEn": "Mega Aerodactyl",
+        "color": "紫",
         "types": ["いわ", "ひこう"],
         "stats": { "atk": 292, "def": 210, "hp": 190 },
         "move1": ["いわおとし", "はがねのつばさ", "りゅうのいぶき", "かみつく"],
@@ -2039,6 +2232,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "143":               {"dex":  143,"name": "カビゴン", "nameEn": "Snorlax",
+        "color": "黒",
         "types": ["ノーマル"],
         "stats": { "atk": 190, "def": 169, "hp": 330 },
         "move1": ["したでなめる", "しねんのずつき", "サイコウェーブ"],
@@ -2049,6 +2243,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "144":               {"dex":  144,"name": "フリーザー", "nameEn": "Articuno",
+        "color": "青",
         "types": ["こおり", "ひこう"],
         "stats": { "atk": 192, "def": 236, "hp": 207 },
         "move1": ["こおりのいぶき", "こおりのつぶて", "こなゆき"],
@@ -2059,6 +2254,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "144-galarian":      {"dex":  144,"name": "フリーザー(ガラル)", "nameEn": "Articuno (Galarian)",
+        "color": "紫",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 250, "def": 197, "hp": 207 },
         "move1": ["ねんりき", "サイコカッター"],
@@ -2069,6 +2265,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "145":               {"dex":  145,"name": "サンダー", "nameEn": "Zapdos",
+        "color": "黄",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 253, "def": 185, "hp": 207 },
         "move1": ["チャージビーム"],
@@ -2079,6 +2276,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "145-galarian":      {"dex":  145,"name": "サンダー(ガラル)", "nameEn": "Zapdos (Galarian)",
+        "color": "黄",
         "types": ["かくとう", "ひこう"],
         "stats": { "atk": 252, "def": 189, "hp": 207 },
         "move1": ["カウンター", "けたぐり"],
@@ -2089,6 +2287,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "146":               {"dex":  146,"name": "ファイヤー", "nameEn": "Moltres",
+        "color": "黄",
         "types": ["ほのお", "ひこう"],
         "stats": { "atk": 251, "def": 181, "hp": 207 },
         "move1": ["つばさでうつ", "ほのおのうず"],
@@ -2099,6 +2298,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "146-galarian":      {"dex":  146,"name": "ファイヤー(ガラル)", "nameEn": "Moltres (Galarian)",
+        "color": "赤",
         "types": ["あく", "ひこう"],
         "stats": { "atk": 202, "def": 231, "hp": 207 },
         "move1": ["つばさでうつ", "ふいうち"],
@@ -2109,6 +2309,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "147":               {"dex":  147,"name": "ミニリュウ", "nameEn": "Dratini",
+        "color": "青",
         "types": ["ドラゴン"],
         "stats": { "atk": 119, "def": 91, "hp": 121 },
         "move1": ["アイアンテール", "りゅうのいぶき"],
@@ -2119,6 +2320,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "148":               {"dex":  148,"name": "ハクリュー", "nameEn": "Dragonair",
+        "color": "青",
         "types": ["ドラゴン"],
         "stats": { "atk": 163, "def": 135, "hp": 156 },
         "move1": ["アイアンテール", "りゅうのいぶき"],
@@ -2129,6 +2331,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "149":               {"dex":  149,"name": "カイリュー", "nameEn": "Dragonite",
+        "color": "茶",
         "types": ["ドラゴン", "ひこう"],
         "stats": { "atk": 263, "def": 198, "hp": 209 },
         "move1": ["はがねのつばさ", "ドラゴンテール", "りゅうのいぶき"],
@@ -2139,6 +2342,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "149-mega":          {"dex":  149,"name": "メガカイリュー", "nameEn": "Mega Dragonite",
+        "color": "茶",
         "types": ["ドラゴン", "ひこう"],
         "stats": { "atk": 299, "def": 255, "hp": 209 },
         "move1": ["はがねのつばさ", "ドラゴンテール", "りゅうのいぶき"],
@@ -2149,6 +2353,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "150":               {"dex":  150,"name": "ミュウツー", "nameEn": "Mewtwo",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 300, "def": 182, "hp": 214 },
         "move1": ["サイコカッター", "ねんりき"],
@@ -2159,6 +2364,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "150-armored":       {"dex":  150,"name": "アーマードミュウツー", "nameEn": "Mewtwo (Armored)",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 182, "def": 278, "hp": 214 },
         "move1": ["アイアンテール", "ねんりき"],
@@ -2169,6 +2375,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "150-mega-x":        {"dex":  150,"name": "メガミュウツーX", "nameEn": "Mega Mewtwo X",
+        "color": "紫",
         "types": ["エスパー", "かくとう"],
         "stats": { "atk": 412, "def": 222, "hp": 235 },
         "move1": ["サイコカッター", "ねんりき"],
@@ -2179,6 +2386,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "150-mega-y":        {"dex":  150,"name": "メガミュウツーY", "nameEn": "Mega Mewtwo Y",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 426, "def": 229, "hp": 235 },
         "move1": ["サイコカッター", "ねんりき"],
@@ -2189,20 +2397,18 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "151":               {"dex":  151,"name": "ミュウ", "nameEn": "Mew",
+        "color": "桃",
         "types": ["エスパー"],
         "stats": { "atk": 210, "def": 210, "hp": 225 },
-        "move1": ["はたく", "いあいぎり", "いわくだき", "どくづき", "むしのていこう", "まとわりつく", "シャドークロー",
-                  "はがねのつばさ", "たきのぼり", "チャージビーム", "ボルトチェンジ", "こおりのいぶき", "ドラゴンテール", "バークアウト"],
+        "move1": ["はたく", "いあいぎり", "いわくだき", "どくづき", "むしのていこう", "まとわりつく", "シャドークロー",                  "はがねのつばさ", "たきのぼり", "チャージビーム", "ボルトチェンジ", "こおりのいぶき", "ドラゴンテール", "バークアウト"],
         "LegacyMove1": [],
-        "move2": ["はかいこうせん", "きあいだま", "ローキック", "じならし", "げんしのちから", "いわなだれ", "ストーンエッジ",
-                  "ラスターカノン", "ジャイロボール", "オーバーヒート", "ニトロチャージ", "なみのり", "エナジーボール",
-                  "ソーラービーム", "くさむすび", "10まんボルト", "ワイルドボルト", "かみなり", "サイコショック",
-                  "サイコキネシス", "ふぶき", "れいとうビーム", "ドラゴンクロー", "あくのはどう", "マジカルシャイン"],
+        "move2": ["はかいこうせん", "きあいだま", "ローキック", "じならし", "げんしのちから", "いわなだれ", "ストーンエッジ",                  "ラスターカノン", "ジャイロボール", "オーバーヒート", "ニトロチャージ", "なみのり", "エナジーボール",                  "ソーラービーム", "くさむすび", "10まんボルト", "ワイルドボルト", "かみなり", "サイコショック",                  "サイコキネシス", "ふぶき", "れいとうビーム", "ドラゴンクロー", "あくのはどう", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
         "category": ["mythical"]
     },
     "152":               {"dex":  152,"name": "チコリータ", "nameEn": "Chikorita",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 92, "def": 122, "hp": 128 },
         "move1": ["たいあたり", "つるのムチ", "マジカルリーフ"],
@@ -2213,6 +2419,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "153":               {"dex":  153,"name": "ベイリーフ", "nameEn": "Bayleef",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 122, "def": 155, "hp": 155 },
         "move1": ["たいあたり", "はっぱカッター", "マジカルリーフ"],
@@ -2223,6 +2430,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "154":               {"dex":  154,"name": "メガニウム", "nameEn": "Meganium",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 168, "def": 202, "hp": 190 },
         "move1": ["はっぱカッター", "つるのムチ", "マジカルリーフ"],
@@ -2233,6 +2441,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "154-mega":          {"dex":  154,"name": "メガメガニウム", "nameEn": "Mega Meganium",
+        "color": "緑",
         "types": ["くさ", "フェアリー"],
         "stats": { "atk": 276, "def": 232, "hp": 190 },
         "move1": ["はっぱカッター", "つるのムチ", "マジカルリーフ"],
@@ -2243,6 +2452,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "155":               {"dex":  155,"name": "ヒノアラシ", "nameEn": "Cyndaquil",
+        "color": "黄",
         "types": ["ほのお"],
         "stats": { "atk": 116, "def": 93, "hp": 118 },
         "move1": ["たいあたり", "ひのこ"],
@@ -2253,6 +2463,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "156":               {"dex":  156,"name": "マグマラシ", "nameEn": "Quilava",
+        "color": "黄",
         "types": ["ほのお"],
         "stats": { "atk": 158, "def": 126, "hp": 151 },
         "move1": ["たいあたり", "ひのこ"],
@@ -2263,6 +2474,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "157":               {"dex":  157,"name": "バクフーン", "nameEn": "Typhlosion",
+        "color": "黄",
         "types": ["ほのお"],
         "stats": { "atk": 223, "def": 173, "hp": 186 },
         "move1": ["シャドークロー", "ひのこ", "やきつくす"],
@@ -2273,6 +2485,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "157-hisuian":       {"dex":  157,"name": "バクフーン(ヒスイ)", "nameEn": "Typhlosion (Hisuian)",
+        "color": "黄",
         "types": ["ほのお", "ゴースト"],
         "stats": { "atk": 238, "def": 172, "hp": 177 },
         "move1": ["たたりめ", "ひのこ"],
@@ -2283,6 +2496,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "158":               {"dex":  158,"name": "ワニノコ", "nameEn": "Totodile",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 117, "def": 109, "hp": 137 },
         "move1": ["ひっかく", "みずでっぽう"],
@@ -2293,6 +2507,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "159":               {"dex":  159,"name": "アリゲイツ", "nameEn": "Croconaw",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 150, "def": 142, "hp": 163 },
         "move1": ["ひっかく", "みずでっぽう"],
@@ -2303,6 +2518,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "160":               {"dex":  160,"name": "オーダイル", "nameEn": "Feraligatr",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 205, "def": 188, "hp": 198 },
         "move1": ["シャドークロー", "たきのぼり", "こおりのキバ", "かみつく"],
@@ -2313,6 +2529,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "160-mega":          {"dex":  160,"name": "メガオーダイル", "nameEn": "Mega Feraligatr",
+        "color": "青",
         "types": ["みず", "ドラゴン"],
         "stats": { "atk": 304, "def": 227, "hp": 198 },
         "move1": ["シャドークロー", "たきのぼり", "こおりのキバ", "かみつく"],
@@ -2323,6 +2540,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "161":               {"dex":  161,"name": "オタチ", "nameEn": "Sentret",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 79, "def": 73, "hp": 111 },
         "move1": ["ひっかく", "でんこうせっか"],
@@ -2333,6 +2551,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "162":               {"dex":  162,"name": "オオタチ", "nameEn": "Furret",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 148, "def": 125, "hp": 198 },
         "move1": ["でんこうせっか", "ふいうち"],
@@ -2343,6 +2562,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "163":               {"dex":  163,"name": "ホーホー", "nameEn": "Hoothoot",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 67, "def": 88, "hp": 155 },
         "move1": ["つつく", "だましうち"],
@@ -2353,6 +2573,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "164":               {"dex":  164,"name": "ヨルノズク", "nameEn": "Noctowl",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 145, "def": 156, "hp": 225 },
         "move1": ["つばさでうつ", "じんつうりき"],
@@ -2363,6 +2584,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "165":               {"dex":  165,"name": "レディバ", "nameEn": "Ledyba",
+        "color": "赤",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 72, "def": 118, "hp": 120 },
         "move1": ["たいあたり", "むしくい"],
@@ -2373,6 +2595,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "166":               {"dex":  166,"name": "レディアン", "nameEn": "Ledian",
+        "color": "赤",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 107, "def": 179, "hp": 146 },
         "move1": ["カウンター", "ころがる", "むしのていこう", "むしくい"],
@@ -2383,6 +2606,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "167":               {"dex":  167,"name": "イトマル", "nameEn": "Spinarak",
+        "color": "緑",
         "types": ["むし", "どく"],
         "stats": { "atk": 105, "def": 73, "hp": 120 },
         "move1": ["どくばり", "むしくい"],
@@ -2393,6 +2617,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "168":               {"dex":  168,"name": "アリアドス", "nameEn": "Ariados",
+        "color": "赤",
         "types": ["むし", "どく"],
         "stats": { "atk": 161, "def": 124, "hp": 172 },
         "move1": ["どくばり", "まとわりつく"],
@@ -2403,6 +2628,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "169":               {"dex":  169,"name": "クロバット", "nameEn": "Crobat",
+        "color": "紫",
         "types": ["どく", "ひこう"],
         "stats": { "atk": 194, "def": 178, "hp": 198 },
         "move1": ["エアスラッシュ", "かぜおこし", "かみつく"],
@@ -2413,6 +2639,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "170":               {"dex":  170,"name": "チョンチー", "nameEn": "Chinchou",
+        "color": "青",
         "types": ["みず", "でんき"],
         "stats": { "atk": 106, "def": 97, "hp": 181 },
         "move1": ["あわ", "スパーク"],
@@ -2423,6 +2650,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "171":               {"dex":  171,"name": "ランターン", "nameEn": "Lanturn",
+        "color": "青",
         "types": ["みず", "でんき"],
         "stats": { "atk": 146, "def": 137, "hp": 268 },
         "move1": ["みずでっぽう", "チャージビーム", "スパーク"],
@@ -2433,6 +2661,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "172":               {"dex":  172,"name": "ピチュー", "nameEn": "Pichu",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 77, "def": 53, "hp": 85 },
         "move1": ["でんきショック"],
@@ -2443,6 +2672,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "173":               {"dex":  173,"name": "ピィ", "nameEn": "Cleffa",
+        "color": "桃",
         "types": ["フェアリー"],
         "stats": { "atk": 75, "def": 79, "hp": 137 },
         "move1": ["はたく", "しねんのずつき"],
@@ -2453,6 +2683,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "174":               {"dex":  174,"name": "ププリン", "nameEn": "Igglybuff",
+        "color": "桃",
         "types": ["ノーマル", "フェアリー"],
         "stats": { "atk": 69, "def": 32, "hp": 207 },
         "move1": ["はたく", "だましうち"],
@@ -2463,6 +2694,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "175":               {"dex":  175,"name": "トゲピー", "nameEn": "Togepi",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 67, "def": 116, "hp": 111 },
         "move1": ["めざめるパワー", "つつく"],
@@ -2473,6 +2705,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "176":               {"dex":  176,"name": "トゲチック", "nameEn": "Togetic",
+        "color": "白",
         "types": ["フェアリー", "ひこう"],
         "stats": { "atk": 139, "def": 181, "hp": 146 },
         "move1": ["めざめるパワー", "じんつうりき", "ようせいのかぜ"],
@@ -2483,6 +2716,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "177":               {"dex":  177,"name": "ネイティ", "nameEn": "Natu",
+        "color": "緑",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 134, "def": 89, "hp": 120 },
         "move1": ["でんこうせっか", "つつく"],
@@ -2493,6 +2727,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "178":               {"dex":  178,"name": "ネイティオ", "nameEn": "Xatu",
+        "color": "緑",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 192, "def": 146, "hp": 163 },
         "move1": ["エアスラッシュ", "つつく", "だましうち"],
@@ -2503,6 +2738,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "179":               {"dex":  179,"name": "メリープ", "nameEn": "Mareep",
+        "color": "白",
         "types": ["でんき"],
         "stats": { "atk": 114, "def": 79, "hp": 146 },
         "move1": ["たいあたり", "でんきショック"],
@@ -2513,6 +2749,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "180":               {"dex":  180,"name": "モココ", "nameEn": "Flaaffy",
+        "color": "桃",
         "types": ["でんき"],
         "stats": { "atk": 145, "def": 109, "hp": 172 },
         "move1": ["たいあたり", "チャージビーム", "でんきショック"],
@@ -2523,6 +2760,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "181":               {"dex":  181,"name": "デンリュウ", "nameEn": "Ampharos",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 211, "def": 169, "hp": 207 },
         "move1": ["チャージビーム", "ボルトチェンジ"],
@@ -2533,6 +2771,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "181-mega":          {"dex":  181,"name": "メガデンリュウ", "nameEn": "Mega Ampharos",
+        "color": "黄",
         "types": ["でんき", "ドラゴン"],
         "stats": { "atk": 294, "def": 203, "hp": 207 },
         "move1": ["チャージビーム", "ボルトチェンジ"],
@@ -2543,6 +2782,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "182":               {"dex":  182,"name": "キレイハナ", "nameEn": "Bellossom",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 169, "def": 186, "hp": 181 },
         "move1": ["ようかいえき", "はっぱカッター", "タネマシンガン", "マジカルリーフ"],
@@ -2553,6 +2793,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "183":               {"dex":  183,"name": "マリル", "nameEn": "Marill",
+        "color": "青",
         "types": ["みず", "フェアリー"],
         "stats": { "atk": 37, "def": 93, "hp": 172 },
         "move1": ["たいあたり", "あわ"],
@@ -2563,6 +2804,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "184":               {"dex":  184,"name": "マリルリ", "nameEn": "Azumarill",
+        "color": "青",
         "types": ["みず", "フェアリー"],
         "stats": { "atk": 112, "def": 152, "hp": 225 },
         "move1": ["いわくだき", "あわ"],
@@ -2573,6 +2815,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "185":               {"dex":  185,"name": "ウソッキー", "nameEn": "Sudowoodo",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 167, "def": 176, "hp": 172 },
         "move1": ["カウンター", "けたぐり", "いわおとし"],
@@ -2583,6 +2826,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "186":               {"dex":  186,"name": "ニョロトノ", "nameEn": "Politoed",
+        "color": "緑",
         "types": ["みず"],
         "stats": { "atk": 174, "def": 179, "hp": 207 },
         "move1": ["マッドショット", "あわ"],
@@ -2593,6 +2837,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "187":               {"dex":  187,"name": "ハネッコ", "nameEn": "Hoppip",
+        "color": "桃",
         "types": ["くさ", "ひこう"],
         "stats": { "atk": 67, "def": 94, "hp": 111 },
         "move1": ["たいあたり", "タネマシンガン"],
@@ -2603,6 +2848,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "188":               {"dex":  188,"name": "ポポッコ", "nameEn": "Skiploom",
+        "color": "緑",
         "types": ["くさ", "ひこう"],
         "stats": { "atk": 91, "def": 120, "hp": 146 },
         "move1": ["たいあたり", "タネマシンガン"],
@@ -2613,6 +2859,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "189":               {"dex":  189,"name": "ワタッコ", "nameEn": "Jumpluff",
+        "color": "青",
         "types": ["くさ", "ひこう"],
         "stats": { "atk": 118, "def": 183, "hp": 181 },
         "move1": ["まとわりつく", "タネマシンガン", "ようせいのかぜ"],
@@ -2623,6 +2870,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "190":               {"dex":  190,"name": "エイパム", "nameEn": "Aipom",
+        "color": "紫",
         "types": ["ノーマル"],
         "stats": { "atk": 136, "def": 112, "hp": 146 },
         "move1": ["ひっかく", "おどろかす"],
@@ -2633,6 +2881,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "191":               {"dex":  191,"name": "ヒマナッツ", "nameEn": "Sunkern",
+        "color": "黄",
         "types": ["くさ"],
         "stats": { "atk": 55, "def": 55, "hp": 102 },
         "move1": ["いあいぎり", "はっぱカッター"],
@@ -2643,6 +2892,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "192":               {"dex":  192,"name": "キマワリ", "nameEn": "Sunflora",
+        "color": "黄",
         "types": ["くさ"],
         "stats": { "atk": 185, "def": 135, "hp": 181 },
         "move1": ["はっぱカッター", "タネマシンガン"],
@@ -2653,6 +2903,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "193":               {"dex":  193,"name": "ヤンヤンマ", "nameEn": "Yanma",
+        "color": "赤",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 154, "def": 94, "hp": 163 },
         "move1": ["でんこうせっか", "つばさでうつ"],
@@ -2663,6 +2914,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "194":               {"dex":  194,"name": "ウパー", "nameEn": "Wooper",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 75, "def": 66, "hp": 146 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -2673,6 +2925,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "194-paldean":       {"dex":  194,"name": "ウパー(パルデア)", "nameEn": "Wooper (Paldean)",
+        "color": "茶",
         "types": ["どく", "じめん"],
         "stats": { "atk": 75, "def": 66, "hp": 146 },
         "move1": ["どくづき", "マッドショット"],
@@ -2683,6 +2936,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "195":               {"dex":  195,"name": "ヌオー", "nameEn": "Quagsire",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 152, "def": 143, "hp": 216 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -2693,6 +2947,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "196":               {"dex":  196,"name": "エーフィ", "nameEn": "Espeon",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 261, "def": 175, "hp": 163 },
         "move1": ["ねんりき", "しねんのずつき"],
@@ -2703,6 +2958,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "197":               {"dex":  197,"name": "ブラッキー", "nameEn": "Umbreon",
+        "color": "黒",
         "types": ["あく"],
         "stats": { "atk": 126, "def": 240, "hp": 216 },
         "move1": ["だましうち", "バークアウト"],
@@ -2713,6 +2969,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "198":               {"dex":  198,"name": "ヤミカラス", "nameEn": "Murkrow",
+        "color": "黒",
         "types": ["あく", "ひこう"],
         "stats": { "atk": 175, "def": 87, "hp": 155 },
         "move1": ["つつく", "だましうち"],
@@ -2723,6 +2980,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "199":               {"dex":  199,"name": "ヤドキング", "nameEn": "Slowking",
+        "color": "桃",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 177, "def": 180, "hp": 216 },
         "move1": ["みずでっぽう", "ねんりき"],
@@ -2733,6 +2991,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "199-galarian":      {"dex":  199,"name": "ヤドキング(ガラル)", "nameEn": "Slowking (Galarian)",
+        "color": "桃",
         "types": ["どく", "エスパー"],
         "stats": { "atk": 190, "def": 180, "hp": 216 },
         "move1": ["たたりめ", "ようかいえき", "ねんりき"],
@@ -2743,6 +3002,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "200":               {"dex":  200,"name": "ムウマ", "nameEn": "Misdreavus",
+        "color": "灰",
         "types": ["ゴースト"],
         "stats": { "atk": 167, "def": 154, "hp": 155 },
         "move1": ["おどろかす", "たたりめ", "サイコウェーブ"],
@@ -2753,6 +3013,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "201":               {"dex":  201,"name": "アンノーン", "nameEn": "Unown",
+        "color": "黒",
         "types": ["エスパー"],
         "stats": { "atk": 136, "def": 91, "hp": 134 },
         "move1": ["めざめるパワー"],
@@ -2763,6 +3024,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "202":               {"dex":  202,"name": "ソーナンス", "nameEn": "Wobbuffet",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 60, "def": 106, "hp": 382 },
         "move1": ["カウンター", "はねる", "あまえる"],
@@ -2773,6 +3035,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "203":               {"dex":  203,"name": "キリンリキ", "nameEn": "Girafarig",
+        "color": "黄",
         "types": ["ノーマル", "エスパー"],
         "stats": { "atk": 182, "def": 133, "hp": 172 },
         "move1": ["たいあたり", "にどげり", "ねんりき"],
@@ -2783,6 +3046,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "204":               {"dex":  204,"name": "クヌギダマ", "nameEn": "Pineco",
+        "color": "灰",
         "types": ["むし"],
         "stats": { "atk": 108, "def": 122, "hp": 137 },
         "move1": ["たいあたり", "むしくい"],
@@ -2793,6 +3057,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "205":               {"dex":  205,"name": "フォレトス", "nameEn": "Forretress",
+        "color": "紫",
         "types": ["むし", "はがね"],
         "stats": { "atk": 161, "def": 205, "hp": 181 },
         "move1": ["むしくい", "むしのていこう", "ボルトチェンジ"],
@@ -2803,6 +3068,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "206":               {"dex":  206,"name": "ノコッチ", "nameEn": "Dunsparce",
+        "color": "黄",
         "types": ["ノーマル"],
         "stats": { "atk": 131, "def": 128, "hp": 225 },
         "move1": ["ころがる", "おどろかす", "かみつく"],
@@ -2813,6 +3079,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "207":               {"dex":  207,"name": "グライガー", "nameEn": "Gligar",
+        "color": "紫",
         "types": ["じめん", "ひこう"],
         "stats": { "atk": 143, "def": 184, "hp": 163 },
         "move1": ["つばさでうつ", "れんぞくぎり"],
@@ -2823,6 +3090,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "208":               {"dex":  208,"name": "ハガネール", "nameEn": "Steelix",
+        "color": "灰",
         "types": ["はがね", "じめん"],
         "stats": { "atk": 148, "def": 272, "hp": 181 },
         "move1": ["アイアンテール", "かみなりのキバ", "ドラゴンテール"],
@@ -2833,6 +3101,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "208-mega":          {"dex":  208,"name": "メガハガネール", "nameEn": "Mega Steelix",
+        "color": "灰",
         "types": ["はがね", "じめん"],
         "stats": { "atk": 212, "def": 327, "hp": 181 },
         "move1": ["アイアンテール", "かみなりのキバ", "ドラゴンテール"],
@@ -2843,6 +3112,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "209":               {"dex":  209,"name": "ブルー", "nameEn": "Snubbull",
+        "color": "桃",
         "types": ["フェアリー"],
         "stats": { "atk": 137, "def": 85, "hp": 155 },
         "move1": ["たいあたり", "かみつく"],
@@ -2853,6 +3123,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "210":               {"dex":  210,"name": "グランブル", "nameEn": "Granbull",
+        "color": "紫",
         "types": ["フェアリー"],
         "stats": { "atk": 212, "def": 131, "hp": 207 },
         "move1": ["かみつく", "バークアウト", "あまえる"],
@@ -2863,6 +3134,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "211":               {"dex":  211,"name": "ハリーセン", "nameEn": "Qwilfish",
+        "color": "灰",
         "types": ["みず", "どく"],
         "stats": { "atk": 184, "def": 138, "hp": 163 },
         "move1": ["どくばり", "みずでっぽう"],
@@ -2873,6 +3145,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "211-hisuian":       {"dex":  211,"name": "ハリーセン(ヒスイ)", "nameEn": "Qwilfish (Hisuian)",
+        "color": "黒",
         "types": ["あく", "どく"],
         "stats": { "atk": 184, "def": 151, "hp": 163 },
         "move1": ["どくばり", "どくづき"],
@@ -2883,6 +3156,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "212":               {"dex":  212,"name": "ハッサム", "nameEn": "Scizor",
+        "color": "赤",
         "types": ["むし", "はがね"],
         "stats": { "atk": 236, "def": 181, "hp": 172 },
         "move1": ["れんぞくぎり", "バレットパンチ"],
@@ -2893,6 +3167,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "212-mega":          {"dex":  212,"name": "メガハッサム", "nameEn": "Mega Scizor",
+        "color": "赤",
         "types": ["むし", "はがね"],
         "stats": { "atk": 279, "def": 250, "hp": 172 },
         "move1": ["れんぞくぎり", "バレットパンチ"],
@@ -2903,6 +3178,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "213":               {"dex":  213,"name": "ツボツボ", "nameEn": "Shuckle",
+        "color": "黄",
         "types": ["むし", "いわ"],
         "stats": { "atk": 17, "def": 396, "hp": 85 },
         "move1": ["いわおとし", "むしのていこう"],
@@ -2913,6 +3189,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "214":               {"dex":  214,"name": "ヘラクロス", "nameEn": "Heracross",
+        "color": "青",
         "types": ["むし", "かくとう"],
         "stats": { "atk": 234, "def": 179, "hp": 190 },
         "move1": ["カウンター", "むしのていこう", "れんぞくぎり"],
@@ -2923,6 +3200,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "214-mega":          {"dex":  214,"name": "メガヘラクロス", "nameEn": "Mega Heracross",
+        "color": "青",
         "types": ["むし", "かくとう"],
         "stats": { "atk": 334, "def": 223, "hp": 190 },
         "move1": ["カウンター", "むしのていこう", "れんぞくぎり"],
@@ -2933,6 +3211,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "215":               {"dex":  215,"name": "ニューラ", "nameEn": "Sneasel",
+        "color": "黒",
         "types": ["あく", "こおり"],
         "stats": { "atk": 189, "def": 146, "hp": 146 },
         "move1": ["こおりのつぶて", "だましうち"],
@@ -2943,6 +3222,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "215-hisuian":       {"dex":  215,"name": "ニューラ(ヒスイ)", "nameEn": "Sneasel (Hisuian)",
+        "color": "灰",
         "types": ["かくとう", "どく"],
         "stats": { "atk": 189, "def": 146, "hp": 146 },
         "move1": ["いわくだき", "どくづき"],
@@ -2953,6 +3233,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "216":               {"dex":  216,"name": "ヒメグマ", "nameEn": "Teddiursa",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 142, "def": 93, "hp": 155 },
         "move1": ["ひっかく", "したでなめる"],
@@ -2963,6 +3244,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "217":               {"dex":  217,"name": "リングマ", "nameEn": "Ursaring",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 236, "def": 144, "hp": 207 },
         "move1": ["カウンター", "シャドークロー", "メタルクロー"],
@@ -2973,6 +3255,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "218":               {"dex":  218,"name": "マグマッグ", "nameEn": "Slugma",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 118, "def": 71, "hp": 120 },
         "move1": ["いわおとし", "ひのこ"],
@@ -2983,6 +3266,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "219":               {"dex":  219,"name": "マグカルゴ", "nameEn": "Magcargo",
+        "color": "赤",
         "types": ["ほのお", "いわ"],
         "stats": { "atk": 139, "def": 191, "hp": 137 },
         "move1": ["いわおとし", "ひのこ", "やきつくす"],
@@ -2993,6 +3277,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "220":               {"dex":  220,"name": "ウリムー", "nameEn": "Swinub",
+        "color": "茶",
         "types": ["こおり", "じめん"],
         "stats": { "atk": 90, "def": 69, "hp": 137 },
         "move1": ["たいあたり", "こなゆき"],
@@ -3003,6 +3288,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "221":               {"dex":  221,"name": "イノムー", "nameEn": "Piloswine",
+        "color": "茶",
         "types": ["こおり", "じめん"],
         "stats": { "atk": 181, "def": 138, "hp": 225 },
         "move1": ["こおりのつぶて", "こなゆき"],
@@ -3013,6 +3299,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "222":               {"dex":  222,"name": "サニーゴ", "nameEn": "Corsola",
+        "color": "桃",
         "types": ["みず", "いわ"],
         "stats": { "atk": 118, "def": 156, "hp": 146 },
         "move1": ["たいあたり", "あわ"],
@@ -3023,6 +3310,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "222-galarian":      {"dex":  222,"name": "サニーゴ(ガラル)", "nameEn": "Corsola (Galarian)",
+        "color": "白",
         "types": ["ゴースト"],
         "stats": { "atk": 116, "def": 182, "hp": 155 },
         "move1": ["たいあたり", "おどろかす"],
@@ -3033,6 +3321,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "223":               {"dex":  223,"name": "テッポウオ", "nameEn": "Remoraid",
+        "color": "灰",
         "types": ["みず"],
         "stats": { "atk": 127, "def": 69, "hp": 111 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -3043,6 +3332,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "224":               {"dex":  224,"name": "オクタン", "nameEn": "Octillery",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 197, "def": 141, "hp": 181 },
         "move1": ["ロックオン", "マッドショット", "みずでっぽう"],
@@ -3053,6 +3343,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "225":               {"dex":  225,"name": "デリバード", "nameEn": "Delibird",
+        "color": "赤",
         "types": ["こおり", "ひこう"],
         "stats": { "atk": 128, "def": 90, "hp": 128 },
         "move1": ["プレゼント"],
@@ -3063,6 +3354,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "226":               {"dex":  226,"name": "マンタイン", "nameEn": "Mantine",
+        "color": "紫",
         "types": ["みず", "ひこう"],
         "stats": { "atk": 148, "def": 226, "hp": 163 },
         "move1": ["つばさでうつ", "あわ", "タネマシンガン"],
@@ -3073,6 +3365,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "227":               {"dex":  227,"name": "エアームド", "nameEn": "Skarmory",
+        "color": "灰",
         "types": ["はがね", "ひこう"],
         "stats": { "atk": 148, "def": 226, "hp": 163 },
         "move1": ["エアスラッシュ", "はがねのつばさ"],
@@ -3083,6 +3376,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "227-mega":          {"dex":  227,"name": "メガエアームド", "nameEn": "Mega Skarmory",
+        "color": "黄",
         "types": ["はがね", "ひこう"],
         "stats": { "atk": 273, "def": 228, "hp": 163 },
         "move1": ["エアスラッシュ", "はがねのつばさ"],
@@ -3093,6 +3387,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "228":               {"dex":  228,"name": "デルビル", "nameEn": "Houndour",
+        "color": "黒",
         "types": ["あく", "ほのお"],
         "stats": { "atk": 152, "def": 83, "hp": 128 },
         "move1": ["ひのこ", "だましうち"],
@@ -3103,6 +3398,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "229":               {"dex":  229,"name": "ヘルガー", "nameEn": "Houndoom",
+        "color": "黒",
         "types": ["あく", "ほのお"],
         "stats": { "atk": 224, "def": 144, "hp": 181 },
         "move1": ["ほのおのキバ", "やきつくす", "バークアウト"],
@@ -3113,6 +3409,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "229-mega":          {"dex":  229,"name": "メガヘルガー", "nameEn": "Mega Houndoom",
+        "color": "黒",
         "types": ["あく", "ほのお"],
         "stats": { "atk": 289, "def": 194, "hp": 181 },
         "move1": ["ほのおのキバ", "やきつくす", "バークアウト"],
@@ -3123,6 +3420,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "230":               {"dex":  230,"name": "キングドラ", "nameEn": "Kingdra",
+        "color": "青",
         "types": ["みず", "ドラゴン"],
         "stats": { "atk": 194, "def": 194, "hp": 181 },
         "move1": ["たきのぼり", "りゅうのいぶき"],
@@ -3133,6 +3431,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "231":               {"dex":  231,"name": "ゴマゾウ", "nameEn": "Phanpy",
+        "color": "青",
         "types": ["じめん"],
         "stats": { "atk": 107, "def": 98, "hp": 207 },
         "move1": ["たいあたり", "いわくだき"],
@@ -3143,6 +3442,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "232":               {"dex":  232,"name": "ドンファン", "nameEn": "Donphan",
+        "color": "灰",
         "types": ["じめん"],
         "stats": { "atk": 214, "def": 185, "hp": 207 },
         "move1": ["たいあたり", "カウンター", "どろかけ", "あまえる"],
@@ -3153,6 +3453,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "233":               {"dex":  233,"name": "ポリゴン2", "nameEn": "Porygon2",
+        "color": "赤",
         "types": ["ノーマル"],
         "stats": { "atk": 198, "def": 180, "hp": 198 },
         "move1": ["めざめるパワー", "ロックオン", "チャージビーム"],
@@ -3163,6 +3464,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "234":               {"dex":  234,"name": "オドシシ", "nameEn": "Stantler",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 192, "def": 131, "hp": 177 },
         "move1": ["たいあたり", "しねんのずつき"],
@@ -3173,6 +3475,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "235":               {"dex":  235,"name": "ドーブル", "nameEn": "Smeargle",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 40, "def": 83, "hp": 146 },
         "move1": [],
@@ -3183,6 +3486,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "236":               {"dex":  236,"name": "バルキー", "nameEn": "Tyrogue",
+        "color": "紫",
         "types": ["かくとう"],
         "stats": { "atk": 64, "def": 64, "hp": 111 },
         "move1": ["たいあたり", "いわくだき"],
@@ -3193,6 +3497,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "237":               {"dex":  237,"name": "カポエラー", "nameEn": "Hitmontop",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 173, "def": 207, "hp": 137 },
         "move1": ["いわくだき", "カウンター"],
@@ -3203,6 +3508,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "238":               {"dex":  238,"name": "ムチュール", "nameEn": "Smoochum",
+        "color": "桃",
         "types": ["こおり", "エスパー"],
         "stats": { "atk": 153, "def": 91, "hp": 128 },
         "move1": ["はたく", "こなゆき"],
@@ -3213,6 +3519,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "239":               {"dex":  239,"name": "エレキッド", "nameEn": "Elekid",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 135, "def": 101, "hp": 128 },
         "move1": ["けたぐり", "でんきショック"],
@@ -3223,6 +3530,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "240":               {"dex":  240,"name": "ブビィ", "nameEn": "Magby",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 151, "def": 99, "hp": 128 },
         "move1": ["からてチョップ", "ひのこ"],
@@ -3233,6 +3541,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "241":               {"dex":  241,"name": "ミルタンク", "nameEn": "Miltank",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 157, "def": 193, "hp": 216 },
         "move1": ["たいあたり", "ころがる", "しねんのずつき"],
@@ -3243,6 +3552,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "242":               {"dex":  242,"name": "ハピナス", "nameEn": "Blissey",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 129, "def": 169, "hp": 496 },
         "move1": ["はたく", "しねんのずつき"],
@@ -3253,6 +3563,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "243":               {"dex":  243,"name": "ライコウ", "nameEn": "Raikou",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 241, "def": 195, "hp": 207 },
         "move1": ["でんきショック", "ボルトチェンジ"],
@@ -3263,6 +3574,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "244":               {"dex":  244,"name": "エンテイ", "nameEn": "Entei",
+        "color": "茶",
         "types": ["ほのお"],
         "stats": { "atk": 235, "def": 171, "hp": 251 },
         "move1": ["ほのおのうず", "ほのおのキバ"],
@@ -3273,6 +3585,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "245":               {"dex":  245,"name": "スイクン", "nameEn": "Suicune",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 180, "def": 235, "hp": 225 },
         "move1": ["みずでっぽう", "じんつうりき", "こおりのキバ", "バークアウト"],
@@ -3283,6 +3596,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "246":               {"dex":  246,"name": "ヨーギラス", "nameEn": "Larvitar",
+        "color": "緑",
         "types": ["いわ", "じめん"],
         "stats": { "atk": 115, "def": 93, "hp": 137 },
         "move1": ["いわくだき", "かみつく"],
@@ -3293,6 +3607,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "247":               {"dex":  247,"name": "サナギラス", "nameEn": "Pupitar",
+        "color": "灰",
         "types": ["いわ", "じめん"],
         "stats": { "atk": 155, "def": 133, "hp": 172 },
         "move1": ["いわくだき", "かみつく"],
@@ -3303,6 +3618,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "248":               {"dex":  248,"name": "バンギラス", "nameEn": "Tyranitar",
+        "color": "緑",
         "types": ["いわ", "あく"],
         "stats": { "atk": 251, "def": 207, "hp": 225 },
         "move1": ["アイアンテール", "りゅうのいぶき", "かみつく"],
@@ -3313,6 +3629,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "248-mega":          {"dex":  248,"name": "メガバンギラス", "nameEn": "Mega Tyranitar",
+        "color": "緑",
         "types": ["いわ", "あく"],
         "stats": { "atk": 309, "def": 276, "hp": 225 },
         "move1": ["アイアンテール", "りゅうのいぶき", "かみつく"],
@@ -3323,6 +3640,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "249":               {"dex":  249,"name": "ルギア", "nameEn": "Lugia",
+        "color": "白",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 193, "def": 310, "hp": 235 },
         "move1": ["じんつうりき", "ドラゴンテール"],
@@ -3333,6 +3651,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "250":               {"dex":  250,"name": "ホウオウ", "nameEn": "Ho-Oh",
+        "color": "赤",
         "types": ["ほのお", "ひこう"],
         "stats": { "atk": 239, "def": 244, "hp": 214 },
         "move1": ["めざめるパワー", "はがねのつばさ", "やきつくす", "じんつうりき"],
@@ -3343,6 +3662,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "251":               {"dex":  251,"name": "セレビィ", "nameEn": "Celebi",
+        "color": "緑",
         "types": ["エスパー", "くさ"],
         "stats": { "atk": 210, "def": 210, "hp": 225 },
         "move1": ["チャージビーム", "ねんりき"],
@@ -3353,6 +3673,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "252":               {"dex":  252,"name": "キモリ", "nameEn": "Treecko",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 124, "def": 94, "hp": 120 },
         "move1": ["はたく", "タネマシンガン"],
@@ -3363,6 +3684,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "253":               {"dex":  253,"name": "ジュプトル", "nameEn": "Grovyle",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 172, "def": 120, "hp": 137 },
         "move1": ["でんこうせっか", "タネマシンガン"],
@@ -3373,6 +3695,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "254":               {"dex":  254,"name": "ジュカイン", "nameEn": "Sceptile",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 223, "def": 169, "hp": 172 },
         "move1": ["れんぞくぎり", "タネマシンガン"],
@@ -3383,6 +3706,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "254-mega":          {"dex":  254,"name": "メガジュカイン", "nameEn": "Mega Sceptile",
+        "color": "緑",
         "types": ["くさ", "ドラゴン"],
         "stats": { "atk": 320, "def": 186, "hp": 172 },
         "move1": ["れんぞくぎり", "タネマシンガン"],
@@ -3393,6 +3717,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "255":               {"dex":  255,"name": "アチャモ", "nameEn": "Torchic",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 130, "def": 87, "hp": 128 },
         "move1": ["ひっかく", "ひのこ"],
@@ -3403,6 +3728,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "256":               {"dex":  256,"name": "ワカシャモ", "nameEn": "Combusken",
+        "color": "赤",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 163, "def": 115, "hp": 155 },
         "move1": ["つつく", "ひのこ"],
@@ -3413,6 +3739,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "257":               {"dex":  257,"name": "バシャーモ", "nameEn": "Blaziken",
+        "color": "赤",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 240, "def": 141, "hp": 190 },
         "move1": ["カウンター", "ほのおのうず", "ひのこ"],
@@ -3423,6 +3750,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "257-mega":          {"dex":  257,"name": "メガバシャーモ", "nameEn": "Mega Blaziken",
+        "color": "赤",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 329, "def": 168, "hp": 190 },
         "move1": ["カウンター", "ほのおのうず", "ひのこ"],
@@ -3433,6 +3761,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "258":               {"dex":  258,"name": "ミズゴロウ", "nameEn": "Mudkip",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 126, "def": 93, "hp": 137 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -3443,6 +3772,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "259":               {"dex":  259,"name": "ヌマクロー", "nameEn": "Marshtomp",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 156, "def": 133, "hp": 172 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -3453,6 +3783,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "260":               {"dex":  260,"name": "ラグラージ", "nameEn": "Swampert",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 208, "def": 175, "hp": 225 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -3463,6 +3794,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "260-mega":          {"dex":  260,"name": "メガラグラージ", "nameEn": "Mega Swampert",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 283, "def": 218, "hp": 225 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -3473,6 +3805,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "261":               {"dex":  261,"name": "ポチエナ", "nameEn": "Poochyena",
+        "color": "灰",
         "types": ["あく"],
         "stats": { "atk": 96, "def": 61, "hp": 111 },
         "move1": ["たいあたり", "バークアウト"],
@@ -3483,6 +3816,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "262":               {"dex":  262,"name": "グラエナ", "nameEn": "Mightyena",
+        "color": "灰",
         "types": ["あく"],
         "stats": { "atk": 171, "def": 132, "hp": 172 },
         "move1": ["ほのおのキバ", "かみなりのキバ", "こおりのキバ", "かみつく", "ふいうち"],
@@ -3493,6 +3827,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "263":               {"dex":  263,"name": "ジグザグマ", "nameEn": "Zigzagoon",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 58, "def": 80, "hp": 116 },
         "move1": ["たいあたり", "いわくだき", "すなかけ"],
@@ -3503,6 +3838,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "263-galarian":      {"dex":  263,"name": "ジグザグマ(ガラル)", "nameEn": "Zigzagoon (Galarian)",
+        "color": "白",
         "types": ["あく", "ノーマル"],
         "stats": { "atk": 58, "def": 80, "hp": 116 },
         "move1": ["たいあたり", "とっしん"],
@@ -3513,6 +3849,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "264":               {"dex":  264,"name": "マッスグマ", "nameEn": "Linoone",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 142, "def": 128, "hp": 186 },
         "move1": ["たいあたり", "すなかけ", "シャドークロー"],
@@ -3523,6 +3860,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "264-galarian":      {"dex":  264,"name": "マッスグマ(ガラル)", "nameEn": "Linoone (Galarian)",
+        "color": "白",
         "types": ["あく", "ノーマル"],
         "stats": { "atk": 142, "def": 128, "hp": 186 },
         "move1": ["したでなめる", "バークアウト"],
@@ -3533,6 +3871,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "265":               {"dex":  265,"name": "ケムッソ", "nameEn": "Wurmple",
+        "color": "赤",
         "types": ["むし"],
         "stats": { "atk": 75, "def": 59, "hp": 128 },
         "move1": ["たいあたり", "むしくい"],
@@ -3543,6 +3882,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "266":               {"dex":  266,"name": "カラサリス", "nameEn": "Silcoon",
+        "color": "白",
         "types": ["むし"],
         "stats": { "atk": 60, "def": 77, "hp": 137 },
         "move1": ["どくばり", "むしくい"],
@@ -3553,6 +3893,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "267":               {"dex":  267,"name": "アゲハント", "nameEn": "Beautifly",
+        "color": "黄",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 189, "def": 98, "hp": 155 },
         "move1": ["むしのていこう", "まとわりつく"],
@@ -3563,6 +3904,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "268":               {"dex":  268,"name": "マユルド", "nameEn": "Cascoon",
+        "color": "紫",
         "types": ["むし"],
         "stats": { "atk": 60, "def": 77, "hp": 137 },
         "move1": ["どくばり", "むしくい"],
@@ -3573,6 +3915,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "269":               {"dex":  269,"name": "ドクケイル", "nameEn": "Dustox",
+        "color": "緑",
         "types": ["むし", "どく"],
         "stats": { "atk": 98, "def": 162, "hp": 155 },
         "move1": ["むしのていこう", "ねんりき"],
@@ -3583,6 +3926,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "270":               {"dex":  270,"name": "ハスボー", "nameEn": "Lotad",
+        "color": "緑",
         "types": ["みず", "くさ"],
         "stats": { "atk": 71, "def": 77, "hp": 120 },
         "move1": ["みずでっぽう", "はっぱカッター"],
@@ -3593,6 +3937,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "271":               {"dex":  271,"name": "ハスブレロ", "nameEn": "Lombre",
+        "color": "緑",
         "types": ["みず", "くさ"],
         "stats": { "atk": 112, "def": 119, "hp": 155 },
         "move1": ["あわ", "はっぱカッター"],
@@ -3603,6 +3948,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "272":               {"dex":  272,"name": "ルンパッパ", "nameEn": "Ludicolo",
+        "color": "緑",
         "types": ["みず", "くさ"],
         "stats": { "atk": 173, "def": 176, "hp": 190 },
         "move1": ["おどろかす", "あわ", "はっぱカッター"],
@@ -3613,6 +3959,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "273":               {"dex":  273,"name": "タネボー", "nameEn": "Seedot",
+        "color": "茶",
         "types": ["くさ"],
         "stats": { "atk": 71, "def": 77, "hp": 120 },
         "move1": ["でんこうせっか", "タネマシンガン"],
@@ -3623,6 +3970,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "274":               {"dex":  274,"name": "コノハナ", "nameEn": "Nuzleaf",
+        "color": "茶",
         "types": ["くさ", "あく"],
         "stats": { "atk": 134, "def": 78, "hp": 172 },
         "move1": ["はっぱカッター", "だましうち"],
@@ -3633,6 +3981,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "275":               {"dex":  275,"name": "ダーテング", "nameEn": "Shiftry",
+        "color": "茶",
         "types": ["くさ", "あく"],
         "stats": { "atk": 200, "def": 121, "hp": 207 },
         "move1": ["はっぱカッター", "だましうち", "バークアウト"],
@@ -3643,6 +3992,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "276":               {"dex":  276,"name": "スバメ", "nameEn": "Taillow",
+        "color": "青",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 106, "def": 61, "hp": 120 },
         "move1": ["でんこうせっか", "つつく"],
@@ -3653,6 +4003,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "277":               {"dex":  277,"name": "オオスバメ", "nameEn": "Swellow",
+        "color": "青",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 185, "def": 124, "hp": 155 },
         "move1": ["つばさでうつ", "はがねのつばさ"],
@@ -3663,6 +4014,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "278":               {"dex":  278,"name": "キャモメ", "nameEn": "Wingull",
+        "color": "白",
         "types": ["みず", "ひこう"],
         "stats": { "atk": 106, "def": 61, "hp": 120 },
         "move1": ["でんこうせっか", "みずでっぽう"],
@@ -3673,6 +4025,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "279":               {"dex":  279,"name": "ペリッパー", "nameEn": "Pelipper",
+        "color": "黄",
         "types": ["みず", "ひこう"],
         "stats": { "atk": 175, "def": 174, "hp": 155 },
         "move1": ["つばさでうつ", "みずでっぽう"],
@@ -3683,6 +4036,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "280":               {"dex":  280,"name": "ラルトス", "nameEn": "Ralts",
+        "color": "白",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 79, "def": 59, "hp": 99 },
         "move1": ["チャージビーム", "ねんりき"],
@@ -3693,6 +4047,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "281":               {"dex":  281,"name": "キルリア", "nameEn": "Kirlia",
+        "color": "白",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 117, "def": 90, "hp": 116 },
         "move1": ["マジカルリーフ", "チャージビーム", "ねんりき"],
@@ -3703,6 +4058,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "282":               {"dex":  282,"name": "サーナイト", "nameEn": "Gardevoir",
+        "color": "白",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 237, "def": 195, "hp": 169 },
         "move1": ["マジカルリーフ", "チャージビーム", "ねんりき", "あまえる"],
@@ -3713,6 +4069,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "282-mega":          {"dex":  282,"name": "メガサーナイト", "nameEn": "Mega Gardevoir",
+        "color": "白",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 326, "def": 229, "hp": 169 },
         "move1": ["マジカルリーフ", "チャージビーム", "ねんりき", "あまえる"],
@@ -3723,6 +4080,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "283":               {"dex":  283,"name": "アメタマ", "nameEn": "Surskit",
+        "color": "青",
         "types": ["むし", "みず"],
         "stats": { "atk": 93, "def": 87, "hp": 120 },
         "move1": ["むしくい", "あわ"],
@@ -3733,6 +4091,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "284":               {"dex":  284,"name": "アメモース", "nameEn": "Masquerain",
+        "color": "青",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 192, "def": 150, "hp": 172 },
         "move1": ["エアスラッシュ", "まとわりつく"],
@@ -3743,6 +4102,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "285":               {"dex":  285,"name": "キノココ", "nameEn": "Shroomish",
+        "color": "茶",
         "types": ["くさ"],
         "stats": { "atk": 74, "def": 110, "hp": 155 },
         "move1": ["たいあたり", "タネマシンガン"],
@@ -3753,6 +4113,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "286":               {"dex":  286,"name": "キノガッサ", "nameEn": "Breloom",
+        "color": "緑",
         "types": ["くさ", "かくとう"],
         "stats": { "atk": 241, "def": 144, "hp": 155 },
         "move1": ["カウンター", "はっけい", "タネマシンガン"],
@@ -3763,6 +4124,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "287":               {"dex":  287,"name": "ナマケロ", "nameEn": "Slakoth",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 104, "def": 92, "hp": 155 },
         "move1": ["あくび"],
@@ -3773,6 +4135,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "288":               {"dex":  288,"name": "ヤルキモノ", "nameEn": "Vigoroth",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 159, "def": 145, "hp": 190 },
         "move1": ["ひっかく", "カウンター"],
@@ -3783,6 +4146,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "289":               {"dex":  289,"name": "ケッキング", "nameEn": "Slaking",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 290, "def": 166, "hp": 284 },
         "move1": ["あくび"],
@@ -3793,6 +4157,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "290":               {"dex":  290,"name": "ツチニン", "nameEn": "Nincada",
+        "color": "灰",
         "types": ["むし", "じめん"],
         "stats": { "atk": 80, "def": 126, "hp": 104 },
         "move1": ["ひっかく", "むしくい"],
@@ -3803,6 +4168,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "291":               {"dex":  291,"name": "テッカニン", "nameEn": "Ninjask",
+        "color": "黄",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 199, "def": 112, "hp": 156 },
         "move1": ["れんぞくぎり", "メタルクロー"],
@@ -3813,6 +4179,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "292":               {"dex":  292,"name": "ヌケニン", "nameEn": "Shedinja",
+        "color": "茶",
         "types": ["むし", "ゴースト"],
         "stats": { "atk": 153, "def": 73, "hp": 1 },
         "move1": ["むしくい", "シャドークロー"],
@@ -3823,6 +4190,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "293":               {"dex":  293,"name": "ゴニョニョ", "nameEn": "Whismur",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 92, "def": 42, "hp": 162 },
         "move1": ["はたく", "おどろかす"],
@@ -3833,6 +4201,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "294":               {"dex":  294,"name": "ドゴーム", "nameEn": "Loudred",
+        "color": "青",
         "types": ["ノーマル"],
         "stats": { "atk": 134, "def": 81, "hp": 197 },
         "move1": ["いわくだき", "かみつく"],
@@ -3843,6 +4212,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "295":               {"dex":  295,"name": "バクオング", "nameEn": "Exploud",
+        "color": "青",
         "types": ["ノーマル"],
         "stats": { "atk": 179, "def": 137, "hp": 232 },
         "move1": ["おどろかす", "かみつく"],
@@ -3853,6 +4223,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "296":               {"dex":  296,"name": "マクノシタ", "nameEn": "Makuhita",
+        "color": "黄",
         "types": ["かくとう"],
         "stats": { "atk": 99, "def": 54, "hp": 176 },
         "move1": ["たいあたり", "いわくだき"],
@@ -3863,6 +4234,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "297":               {"dex":  297,"name": "ハリテヤマ", "nameEn": "Hariyama",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 209, "def": 114, "hp": 302 },
         "move1": ["カウンター", "はっけい", "バレットパンチ"],
@@ -3873,6 +4245,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "298":               {"dex":  298,"name": "ルリリ", "nameEn": "Azurill",
+        "color": "青",
         "types": ["ノーマル", "フェアリー"],
         "stats": { "atk": 36, "def": 71, "hp": 137 },
         "move1": ["はねる", "あわ"],
@@ -3883,6 +4256,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "299":               {"dex":  299,"name": "ノズパス", "nameEn": "Nosepass",
+        "color": "灰",
         "types": ["いわ"],
         "stats": { "atk": 82, "def": 215, "hp": 102 },
         "move1": ["いわおとし", "スパーク"],
@@ -3893,6 +4267,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "300":               {"dex":  300,"name": "エネコ", "nameEn": "Skitty",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 84, "def": 79, "hp": 137 },
         "move1": ["たいあたり", "だましうち"],
@@ -3903,6 +4278,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "301":               {"dex":  301,"name": "エネコロロ", "nameEn": "Delcatty",
+        "color": "紫",
         "types": ["ノーマル"],
         "stats": { "atk": 132, "def": 127, "hp": 172 },
         "move1": ["しねんのずつき", "だましうち", "あまえる"],
@@ -3913,6 +4289,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "302":               {"dex":  302,"name": "ヤミラミ", "nameEn": "Sableye",
+        "color": "紫",
         "types": ["あく", "ゴースト"],
         "stats": { "atk": 141, "def": 136, "hp": 137 },
         "move1": ["シャドークロー", "だましうち"],
@@ -3923,6 +4300,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "302-mega":          {"dex":  302,"name": "メガヤミラミ", "nameEn": "Mega Sableye",
+        "color": "紫",
         "types": ["あく", "ゴースト"],
         "stats": { "atk": 151, "def": 216, "hp": 137 },
         "move1": ["シャドークロー", "だましうち"],
@@ -3933,6 +4311,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "303":               {"dex":  303,"name": "クチート", "nameEn": "Mawile",
+        "color": "黒",
         "types": ["はがね", "フェアリー"],
         "stats": { "atk": 155, "def": 141, "hp": 137 },
         "move1": ["おどろかす", "ほのおのキバ", "こおりのキバ", "かみつく", "ようせいのかぜ"],
@@ -3943,6 +4322,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "303-mega":          {"dex":  303,"name": "メガクチート", "nameEn": "Mega Mawile",
+        "color": "黒",
         "types": ["はがね", "フェアリー"],
         "stats": { "atk": 188, "def": 217, "hp": 137 },
         "move1": ["おどろかす", "ほのおのキバ", "こおりのキバ", "かみつく", "ようせいのかぜ"],
@@ -3953,6 +4333,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "304":               {"dex":  304,"name": "ココドラ", "nameEn": "Aron",
+        "color": "灰",
         "types": ["はがね", "いわ"],
         "stats": { "atk": 121, "def": 141, "hp": 137 },
         "move1": ["たいあたり", "メタルクロー", "きんぞくおん"],
@@ -3963,6 +4344,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "305":               {"dex":  305,"name": "コドラ", "nameEn": "Lairon",
+        "color": "灰",
         "types": ["はがね", "いわ"],
         "stats": { "atk": 158, "def": 198, "hp": 155 },
         "move1": ["メタルクロー", "アイアンテール", "きんぞくおん"],
@@ -3973,6 +4355,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "306":               {"dex":  306,"name": "ボスゴドラ", "nameEn": "Aggron",
+        "color": "灰",
         "types": ["はがね", "いわ"],
         "stats": { "atk": 198, "def": 257, "hp": 172 },
         "move1": ["うちおとす", "アイアンテール", "きんぞくおん", "ドラゴンテール"],
@@ -3983,6 +4366,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "306-mega":          {"dex":  306,"name": "メガボスゴドラ", "nameEn": "Mega Aggron",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 247, "def": 331, "hp": 172 },
         "move1": ["うちおとす", "アイアンテール", "きんぞくおん", "ドラゴンテール"],
@@ -3993,6 +4377,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "307":               {"dex":  307,"name": "アサナン", "nameEn": "Meditite",
+        "color": "青",
         "types": ["かくとう", "エスパー"],
         "stats": { "atk": 78, "def": 107, "hp": 102 },
         "move1": ["いわくだき", "ねんりき"],
@@ -4003,6 +4388,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "308":               {"dex":  308,"name": "チャーレム", "nameEn": "Medicham",
+        "color": "赤",
         "types": ["かくとう", "エスパー"],
         "stats": { "atk": 121, "def": 152, "hp": 155 },
         "move1": ["カウンター", "サイコカッター"],
@@ -4013,6 +4399,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "308-mega":          {"dex":  308,"name": "メガチャーレム", "nameEn": "Mega Medicham",
+        "color": "緑",
         "types": ["かくとう", "エスパー"],
         "stats": { "atk": 205, "def": 179, "hp": 155 },
         "move1": ["カウンター", "サイコカッター"],
@@ -4023,6 +4410,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "309":               {"dex":  309,"name": "ラクライ", "nameEn": "Electrike",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 123, "def": 78, "hp": 120 },
         "move1": ["でんこうせっか", "スパーク"],
@@ -4033,6 +4421,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "310":               {"dex":  310,"name": "ライボルト", "nameEn": "Manectric",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 215, "def": 127, "hp": 172 },
         "move1": ["チャージビーム", "かみなりのキバ", "バークアウト"],
@@ -4043,6 +4432,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "310-mega":          {"dex":  310,"name": "メガライボルト", "nameEn": "Mega Manectric",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 286, "def": 179, "hp": 172 },
         "move1": ["チャージビーム", "かみなりのキバ", "バークアウト"],
@@ -4053,6 +4443,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "311":               {"dex":  311,"name": "プラスル", "nameEn": "Plusle",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 167, "def": 129, "hp": 155 },
         "move1": ["でんこうせっか", "スパーク"],
@@ -4063,6 +4454,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "312":               {"dex":  312,"name": "マイナン", "nameEn": "Minun",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 147, "def": 150, "hp": 155 },
         "move1": ["でんこうせっか", "スパーク"],
@@ -4073,6 +4465,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "313":               {"dex":  313,"name": "バルビート", "nameEn": "Volbeat",
+        "color": "灰",
         "types": ["むし"],
         "stats": { "atk": 143, "def": 166, "hp": 163 },
         "move1": ["たいあたり", "むしのていこう", "まとわりつく"],
@@ -4083,6 +4476,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "314":               {"dex":  314,"name": "イルミーゼ", "nameEn": "Illumise",
+        "color": "紫",
         "types": ["むし"],
         "stats": { "atk": 143, "def": 166, "hp": 163 },
         "move1": ["たいあたり", "むしのていこう", "まとわりつく"],
@@ -4093,6 +4487,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "315":               {"dex":  315,"name": "ロゼリア", "nameEn": "Roselia",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 186, "def": 131, "hp": 137 },
         "move1": ["どくづき", "はっぱカッター", "マジカルリーフ"],
@@ -4103,6 +4498,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "316":               {"dex":  316,"name": "ゴクリン", "nameEn": "Gulpin",
+        "color": "緑",
         "types": ["どく"],
         "stats": { "atk": 80, "def": 99, "hp": 172 },
         "move1": ["はたく", "いわくだき"],
@@ -4113,6 +4509,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "317":               {"dex":  317,"name": "マルノーム", "nameEn": "Swalot",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 140, "def": 159, "hp": 225 },
         "move1": ["いわくだき", "マッドショット", "まとわりつく"],
@@ -4123,6 +4520,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "318":               {"dex":  318,"name": "キバニア", "nameEn": "Carvanha",
+        "color": "赤",
         "types": ["みず", "あく"],
         "stats": { "atk": 171, "def": 39, "hp": 128 },
         "move1": ["かみつく", "バークアウト"],
@@ -4133,6 +4531,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "319":               {"dex":  319,"name": "サメハダー", "nameEn": "Sharpedo",
+        "color": "青",
         "types": ["みず", "あく"],
         "stats": { "atk": 243, "def": 83, "hp": 172 },
         "move1": ["たきのぼり", "かみつく"],
@@ -4143,6 +4542,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "319-mega":          {"dex":  319,"name": "メガサメハダー", "nameEn": "Mega Sharpedo",
+        "color": "青",
         "types": ["みず", "あく"],
         "stats": { "atk": 289, "def": 144, "hp": 172 },
         "move1": ["たきのぼり", "かみつく"],
@@ -4153,6 +4553,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "320":               {"dex":  320,"name": "ホエルコ", "nameEn": "Wailmer",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 136, "def": 68, "hp": 277 },
         "move1": ["ころがる", "みずでっぽう", "はねる"],
@@ -4163,6 +4564,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "321":               {"dex":  321,"name": "ホエルオー", "nameEn": "Wailord",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 175, "def": 87, "hp": 347 },
         "move1": ["ころがる", "みずでっぽう", "しねんのずつき"],
@@ -4173,6 +4575,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "322":               {"dex":  322,"name": "ドンメル", "nameEn": "Numel",
+        "color": "黄",
         "types": ["ほのお", "じめん"],
         "stats": { "atk": 119, "def": 79, "hp": 155 },
         "move1": ["たいあたり", "ひのこ"],
@@ -4183,6 +4586,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "323":               {"dex":  323,"name": "バクーダ", "nameEn": "Camerupt",
+        "color": "赤",
         "types": ["ほのお", "じめん"],
         "stats": { "atk": 194, "def": 136, "hp": 172 },
         "move1": ["いわくだき", "ひのこ", "やきつくす"],
@@ -4193,6 +4597,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "323-mega":          {"dex":  323,"name": "メガバクーダ", "nameEn": "Mega Camerupt",
+        "color": "赤",
         "types": ["ほのお", "じめん"],
         "stats": { "atk": 253, "def": 183, "hp": 172 },
         "move1": ["いわくだき", "ひのこ", "やきつくす"],
@@ -4203,6 +4608,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "324":               {"dex":  324,"name": "コータス", "nameEn": "Torkoal",
+        "color": "茶",
         "types": ["ほのお"],
         "stats": { "atk": 151, "def": 203, "hp": 172 },
         "move1": ["ほのおのうず", "ひのこ"],
@@ -4213,6 +4619,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "325":               {"dex":  325,"name": "バネブー", "nameEn": "Spoink",
+        "color": "黒",
         "types": ["エスパー"],
         "stats": { "atk": 125, "def": 122, "hp": 155 },
         "move1": ["はねる", "しねんのずつき"],
@@ -4223,6 +4630,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "326":               {"dex":  326,"name": "ブーピッグ", "nameEn": "Grumpig",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 171, "def": 188, "hp": 190 },
         "move1": ["チャージビーム", "じんつうりき", "サイコウェーブ"],
@@ -4233,6 +4641,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "327":               {"dex":  327,"name": "パッチール", "nameEn": "Spinda",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 116, "def": 116, "hp": 155 },
         "move1": ["サイコカッター", "ふいうち"],
@@ -4243,6 +4652,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "328":               {"dex":  328,"name": "ナックラー", "nameEn": "Trapinch",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 162, "def": 78, "hp": 128 },
         "move1": ["マッドショット", "すなかけ", "むしのていこう"],
@@ -4253,6 +4663,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "329":               {"dex":  329,"name": "ビブラーバ", "nameEn": "Vibrava",
+        "color": "緑",
         "types": ["じめん", "ドラゴン"],
         "stats": { "atk": 134, "def": 99, "hp": 137 },
         "move1": ["マッドショット", "すなかけ", "りゅうのいぶき"],
@@ -4263,6 +4674,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "330":               {"dex":  330,"name": "フライゴン", "nameEn": "Flygon",
+        "color": "緑",
         "types": ["じめん", "ドラゴン"],
         "stats": { "atk": 205, "def": 168, "hp": 190 },
         "move1": ["マッドショット", "すなかけ", "ドラゴンテール"],
@@ -4273,6 +4685,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "331":               {"dex":  331,"name": "サボネア", "nameEn": "Cacnea",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 156, "def": 74, "hp": 137 },
         "move1": ["どくばり", "すなかけ", "ふいうち"],
@@ -4283,6 +4696,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "332":               {"dex":  332,"name": "ノクタス", "nameEn": "Cacturne",
+        "color": "緑",
         "types": ["くさ", "あく"],
         "stats": { "atk": 221, "def": 115, "hp": 172 },
         "move1": ["どくづき", "すなかけ", "ふいうち"],
@@ -4293,6 +4707,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "333":               {"dex":  333,"name": "チルット", "nameEn": "Swablu",
+        "color": "青",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 76, "def": 132, "hp": 128 },
         "move1": ["つつく", "おどろかす"],
@@ -4303,6 +4718,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "334":               {"dex":  334,"name": "チルタリス", "nameEn": "Altaria",
+        "color": "青",
         "types": ["ドラゴン", "ひこう"],
         "stats": { "atk": 141, "def": 201, "hp": 181 },
         "move1": ["つつく", "りゅうのいぶき"],
@@ -4313,6 +4729,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "334-mega":          {"dex":  334,"name": "メガチルタリス", "nameEn": "Mega Altaria",
+        "color": "青",
         "types": ["ドラゴン", "フェアリー"],
         "stats": { "atk": 222, "def": 218, "hp": 181 },
         "move1": ["つつく", "りゅうのいぶき"],
@@ -4323,6 +4740,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "335":               {"dex":  335,"name": "ザングース", "nameEn": "Zangoose",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 222, "def": 124, "hp": 177 },
         "move1": ["れんぞくぎり", "シャドークロー"],
@@ -4333,6 +4751,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "336":               {"dex":  336,"name": "ハブネーク", "nameEn": "Seviper",
+        "color": "黒",
         "types": ["どく"],
         "stats": { "atk": 196, "def": 118, "hp": 177 },
         "move1": ["どくづき", "アイアンテール"],
@@ -4343,6 +4762,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "337":               {"dex":  337,"name": "ルナトーン", "nameEn": "Lunatone",
+        "color": "黄",
         "types": ["いわ", "エスパー"],
         "stats": { "atk": 178, "def": 153, "hp": 207 },
         "move1": ["いわおとし", "ねんりき", "サイコウェーブ"],
@@ -4353,6 +4773,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "338":               {"dex":  338,"name": "ソルロック", "nameEn": "Solrock",
+        "color": "赤",
         "types": ["いわ", "エスパー"],
         "stats": { "atk": 178, "def": 153, "hp": 207 },
         "move1": ["いわおとし", "ねんりき", "サイコウェーブ"],
@@ -4363,6 +4784,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "339":               {"dex":  339,"name": "ドジョッチ", "nameEn": "Barboach",
+        "color": "灰",
         "types": ["みず", "じめん"],
         "stats": { "atk": 93, "def": 82, "hp": 137 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -4373,6 +4795,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "340":               {"dex":  340,"name": "ナマズン", "nameEn": "Whiscash",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 151, "def": 141, "hp": 242 },
         "move1": ["マッドショット", "みずでっぽう"],
@@ -4383,6 +4806,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "341":               {"dex":  341,"name": "ヘイガニ", "nameEn": "Corphish",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 141, "def": 99, "hp": 125 },
         "move1": ["いわくだき", "あわ"],
@@ -4393,6 +4817,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "342":               {"dex":  342,"name": "シザリガー", "nameEn": "Crawdaunt",
+        "color": "赤",
         "types": ["みず", "あく"],
         "stats": { "atk": 224, "def": 142, "hp": 160 },
         "move1": ["たきのぼり", "バークアウト"],
@@ -4403,6 +4828,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "343":               {"dex":  343,"name": "ヤジロン", "nameEn": "Baltoy",
+        "color": "茶",
         "types": ["じめん", "エスパー"],
         "stats": { "atk": 77, "def": 124, "hp": 120 },
         "move1": ["ねんりき", "じんつうりき"],
@@ -4413,6 +4839,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "344":               {"dex":  344,"name": "ネンドール", "nameEn": "Claydol",
+        "color": "黒",
         "types": ["じめん", "エスパー"],
         "stats": { "atk": 140, "def": 229, "hp": 155 },
         "move1": ["どろかけ", "ねんりき", "じんつうりき"],
@@ -4423,6 +4850,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "345":               {"dex":  345,"name": "リリーラ", "nameEn": "Lileep",
+        "color": "紫",
         "types": ["いわ", "くさ"],
         "stats": { "atk": 105, "def": 150, "hp": 165 },
         "move1": ["ようかいえき", "まとわりつく", "タネマシンガン"],
@@ -4433,6 +4861,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "346":               {"dex":  346,"name": "ユレイドル", "nameEn": "Cradily",
+        "color": "緑",
         "types": ["いわ", "くさ"],
         "stats": { "atk": 152, "def": 194, "hp": 200 },
         "move1": ["ようかいえき", "まとわりつく", "タネマシンガン"],
@@ -4443,6 +4872,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "347":               {"dex":  347,"name": "アノプス", "nameEn": "Anorith",
+        "color": "灰",
         "types": ["いわ", "むし"],
         "stats": { "atk": 176, "def": 100, "hp": 128 },
         "move1": ["ひっかく", "むしのていこう"],
@@ -4453,6 +4883,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "348":               {"dex":  348,"name": "アーマルド", "nameEn": "Armaldo",
+        "color": "灰",
         "types": ["いわ", "むし"],
         "stats": { "atk": 222, "def": 174, "hp": 181 },
         "move1": ["れんぞくぎり", "むしのていこう"],
@@ -4463,6 +4894,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "349":               {"dex":  349,"name": "ヒンバス", "nameEn": "Feebas",
+        "color": "茶",
         "types": ["みず"],
         "stats": { "atk": 29, "def": 85, "hp": 85 },
         "move1": ["たいあたり", "はねる"],
@@ -4473,6 +4905,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "350":               {"dex":  350,"name": "ミロカロス", "nameEn": "Milotic",
+        "color": "桃",
         "types": ["みず"],
         "stats": { "atk": 192, "def": 219, "hp": 216 },
         "move1": ["たきのぼり", "ドラゴンテール"],
@@ -4483,6 +4916,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "351":               {"dex":  351,"name": "ポワルン", "nameEn": "Castform",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 139, "def": 139, "hp": 172 },
         "move1": ["たいあたり", "たたりめ"],
@@ -4493,6 +4927,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "351-sunny":         {"dex":  351,"name": "ポワルン(たいよう)", "nameEn": "Castform (Sunny)",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 139, "def": 139, "hp": 172 },
         "move1": ["たいあたり", "ひのこ"],
@@ -4503,6 +4938,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "351-rainy":         {"dex":  351,"name": "ポワルン(あまみず)", "nameEn": "Castform (Rainy)",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 139, "def": 139, "hp": 172 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -4513,6 +4949,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "351-snowy":         {"dex":  351,"name": "ポワルン(ゆきぐも)", "nameEn": "Castform (Snowy)",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 139, "def": 139, "hp": 172 },
         "move1": ["たいあたり", "こなゆき"],
@@ -4523,6 +4960,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "352":               {"dex":  352,"name": "カクレオン", "nameEn": "Kecleon",
+        "color": "緑",
         "types": ["ノーマル"],
         "stats": { "atk": 161, "def": 189, "hp": 155 },
         "move1": ["したでなめる", "ふいうち"],
@@ -4533,6 +4971,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "353":               {"dex":  353,"name": "カゲボウズ", "nameEn": "Shuppet",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 138, "def": 65, "hp": 127 },
         "move1": ["おどろかす", "だましうち"],
@@ -4543,6 +4982,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "354":               {"dex":  354,"name": "ジュペッタ", "nameEn": "Banette",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 218, "def": 126, "hp": 162 },
         "move1": ["たたりめ", "シャドークロー"],
@@ -4553,6 +4993,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "354-mega":          {"dex":  354,"name": "メガジュペッタ", "nameEn": "Mega Banette",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 312, "def": 160, "hp": 162 },
         "move1": ["たたりめ", "シャドークロー"],
@@ -4563,6 +5004,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "355":               {"dex":  355,"name": "ヨマワル", "nameEn": "Duskull",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 70, "def": 162, "hp": 85 },
         "move1": ["たたりめ", "おどろかす"],
@@ -4573,6 +5015,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "356":               {"dex":  356,"name": "サマヨール", "nameEn": "Dusclops",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 124, "def": 234, "hp": 120 },
         "move1": ["たたりめ", "だましうち"],
@@ -4583,6 +5026,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "357":               {"dex":  357,"name": "トロピウス", "nameEn": "Tropius",
+        "color": "緑",
         "types": ["くさ", "ひこう"],
         "stats": { "atk": 136, "def": 163, "hp": 223 },
         "move1": ["エアスラッシュ", "はっぱカッター"],
@@ -4593,6 +5037,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "358":               {"dex":  358,"name": "チリーン", "nameEn": "Chimecho",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 175, "def": 170, "hp": 181 },
         "move1": ["おどろかす", "じんつうりき"],
@@ -4603,6 +5048,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "358-mega":          {"dex":  358,"name": "メガチリーン", "nameEn": "Mega Chimecho",
+        "color": "青",
         "types": ["エスパー", "はがね"],
         "stats": { "atk": 244, "def": 228, "hp": 181 },
         "move1": ["おどろかす", "じんつうりき"],
@@ -4613,6 +5059,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "359":               {"dex":  359,"name": "アブソル", "nameEn": "Absol",
+        "color": "白",
         "types": ["あく"],
         "stats": { "atk": 246, "def": 120, "hp": 163 },
         "move1": ["サイコカッター", "バークアウト"],
@@ -4623,6 +5070,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "359-mega":          {"dex":  359,"name": "メガアブソル", "nameEn": "Mega Absol",
+        "color": "白",
         "types": ["あく"],
         "stats": { "atk": 314, "def": 130, "hp": 163 },
         "move1": ["サイコカッター", "バークアウト"],
@@ -4633,6 +5081,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "359-mega-z":        {"dex":  359,"name": "メガアブソルZ", "nameEn": "Mega Absol Z",
+        "color": "黒",
         "types": ["あく", "ゴースト"],
         "stats": { "atk": 332, "def": 138, "hp": 163 },
         "move1": ["サイコカッター", "バークアウト"],
@@ -4643,6 +5092,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "360":               {"dex":  360,"name": "ソーナノ", "nameEn": "Wynaut",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 41, "def": 86, "hp": 216 },
         "move1": ["はねる", "カウンター"],
@@ -4653,6 +5103,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "361":               {"dex":  361,"name": "ユキワラシ", "nameEn": "Snorunt",
+        "color": "灰",
         "types": ["こおり"],
         "stats": { "atk": 95, "def": 95, "hp": 137 },
         "move1": ["たたりめ", "こなゆき"],
@@ -4663,6 +5114,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "362":               {"dex":  362,"name": "オニゴーリ", "nameEn": "Glalie",
+        "color": "灰",
         "types": ["こおり"],
         "stats": { "atk": 162, "def": 162, "hp": 190 },
         "move1": ["ころがる", "こおりのいぶき", "こおりのつぶて", "こなゆき"],
@@ -4673,6 +5125,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "362-mega":          {"dex":  362,"name": "メガオニゴーリ", "nameEn": "Mega Glalie",
+        "color": "灰",
         "types": ["こおり"],
         "stats": { "atk": 252, "def": 168, "hp": 190 },
         "move1": ["ころがる", "こおりのいぶき", "こおりのつぶて", "こなゆき", "れいとうビーム+"],
@@ -4683,6 +5136,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "363":               {"dex":  363,"name": "タマザラシ", "nameEn": "Spheal",
+        "color": "青",
         "types": ["こおり", "みず"],
         "stats": { "atk": 95, "def": 90, "hp": 172 },
         "move1": ["いわくだき", "みずでっぽう"],
@@ -4693,6 +5147,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "364":               {"dex":  364,"name": "トドグラー", "nameEn": "Sealeo",
+        "color": "青",
         "types": ["こおり", "みず"],
         "stats": { "atk": 137, "def": 132, "hp": 207 },
         "move1": ["みずでっぽう", "こなゆき"],
@@ -4703,6 +5158,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "365":               {"dex":  365,"name": "トドゼルガ", "nameEn": "Walrein",
+        "color": "青",
         "types": ["こおり", "みず"],
         "stats": { "atk": 182, "def": 176, "hp": 242 },
         "move1": ["たきのぼり", "こおりのいぶき"],
@@ -4713,6 +5169,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "366":               {"dex":  366,"name": "パールル", "nameEn": "Clamperl",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 133, "def": 135, "hp": 111 },
         "move1": ["みずでっぽう"],
@@ -4723,6 +5180,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "367":               {"dex":  367,"name": "ハンテール", "nameEn": "Huntail",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 197, "def": 179, "hp": 146 },
         "move1": ["みずでっぽう", "かみつく"],
@@ -4733,6 +5191,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "368":               {"dex":  368,"name": "サクラビス", "nameEn": "Gorebyss",
+        "color": "桃",
         "types": ["みず"],
         "stats": { "atk": 211, "def": 179, "hp": 146 },
         "move1": ["みずでっぽう", "ねんりき"],
@@ -4743,6 +5202,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "369":               {"dex":  369,"name": "ジーランス", "nameEn": "Relicanth",
+        "color": "灰",
         "types": ["みず", "いわ"],
         "stats": { "atk": 162, "def": 203, "hp": 225 },
         "move1": ["みずでっぽう", "しねんのずつき"],
@@ -4753,6 +5213,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "370":               {"dex":  370,"name": "ラブカス", "nameEn": "Luvdisc",
+        "color": "桃",
         "types": ["みず"],
         "stats": { "atk": 81, "def": 128, "hp": 125 },
         "move1": ["みずでっぽう", "はねる"],
@@ -4763,6 +5224,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "371":               {"dex":  371,"name": "タツベイ", "nameEn": "Bagon",
+        "color": "青",
         "types": ["ドラゴン"],
         "stats": { "atk": 134, "def": 93, "hp": 128 },
         "move1": ["ひのこ", "かみつく"],
@@ -4773,6 +5235,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "372":               {"dex":  372,"name": "コモルー", "nameEn": "Shelgon",
+        "color": "白",
         "types": ["ドラゴン"],
         "stats": { "atk": 172, "def": 155, "hp": 163 },
         "move1": ["ひのこ", "りゅうのいぶき"],
@@ -4783,6 +5246,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "373":               {"dex":  373,"name": "ボーマンダ", "nameEn": "Salamence",
+        "color": "青",
         "types": ["ドラゴン", "ひこう"],
         "stats": { "atk": 277, "def": 168, "hp": 216 },
         "move1": ["ほのおのキバ", "ドラゴンテール", "かみつく"],
@@ -4793,6 +5257,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "373-mega":          {"dex":  373,"name": "メガボーマンダ", "nameEn": "Mega Salamence",
+        "color": "青",
         "types": ["ドラゴン", "ひこう"],
         "stats": { "atk": 310, "def": 251, "hp": 216 },
         "move1": ["ほのおのキバ", "ドラゴンテール", "かみつく"],
@@ -4803,6 +5268,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "374":               {"dex":  374,"name": "ダンバル", "nameEn": "Beldum",
+        "color": "青",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 96, "def": 132, "hp": 120 },
         "move1": ["とっしん"],
@@ -4813,6 +5279,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "375":               {"dex":  375,"name": "メタング", "nameEn": "Metang",
+        "color": "青",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 138, "def": 176, "hp": 155 },
         "move1": ["れんぞくぎり", "メタルクロー", "しねんのずつき"],
@@ -4823,6 +5290,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "376":               {"dex":  376,"name": "メタグロス", "nameEn": "Metagross",
+        "color": "青",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 257, "def": 228, "hp": 190 },
         "move1": ["れんぞくぎり", "バレットパンチ", "しねんのずつき"],
@@ -4833,6 +5301,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "376-mega":          {"dex":  376,"name": "メガメタグロス", "nameEn": "Mega Metagross",
+        "color": "青",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 300, "def": 289, "hp": 190 },
         "move1": ["れんぞくぎり", "バレットパンチ", "しねんのずつき"],
@@ -4843,6 +5312,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "377":               {"dex":  377,"name": "レジロック", "nameEn": "Regirock",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 179, "def": 309, "hp": 190 },
         "move1": ["ロックオン", "いわくだき", "いわおとし"],
@@ -4853,6 +5323,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "378":               {"dex":  378,"name": "レジアイス", "nameEn": "Regice",
+        "color": "青",
         "types": ["こおり"],
         "stats": { "atk": 179, "def": 309, "hp": 190 },
         "move1": ["ロックオン", "いわくだき", "こおりのいぶき"],
@@ -4863,6 +5334,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "379":               {"dex":  379,"name": "レジスチル", "nameEn": "Registeel",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 143, "def": 285, "hp": 190 },
         "move1": ["ロックオン", "いわくだき", "メタルクロー"],
@@ -4873,6 +5345,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "380":               {"dex":  380,"name": "ラティアス", "nameEn": "Latias",
+        "color": "赤",
         "types": ["ドラゴン", "エスパー"],
         "stats": { "atk": 228, "def": 246, "hp": 190 },
         "move1": ["しねんのずつき", "りゅうのいぶき", "あまえる"],
@@ -4883,6 +5356,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "380-mega":          {"dex":  380,"name": "メガラティアス", "nameEn": "Mega Latias",
+        "color": "紫",
         "types": ["ドラゴン", "エスパー"],
         "stats": { "atk": 289, "def": 297, "hp": 190 },
         "move1": ["しねんのずつき", "りゅうのいぶき", "あまえる"],
@@ -4893,6 +5367,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "381":               {"dex":  381,"name": "ラティオス", "nameEn": "Latios",
+        "color": "青",
         "types": ["ドラゴン", "エスパー"],
         "stats": { "atk": 268, "def": 212, "hp": 190 },
         "move1": ["しねんのずつき", "りゅうのいぶき"],
@@ -4903,6 +5378,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "381-mega":          {"dex":  381,"name": "メガラティオス", "nameEn": "Mega Latios",
+        "color": "紫",
         "types": ["ドラゴン", "エスパー"],
         "stats": { "atk": 335, "def": 241, "hp": 190 },
         "move1": ["しねんのずつき", "りゅうのいぶき"],
@@ -4913,6 +5389,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "382":               {"dex":  382,"name": "カイオーガ", "nameEn": "Kyogre",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 270, "def": 228, "hp": 205 },
         "move1": ["たきのぼり"],
@@ -4923,6 +5400,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "382-mega":          {"dex":  382,"name": "ゲンシカイオーガ", "nameEn": "Primal Kyogre",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 353, "def": 268, "hp": 218 },
         "move1": ["たきのぼり"],
@@ -4933,6 +5411,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "383":               {"dex":  383,"name": "グラードン", "nameEn": "Groudon",
+        "color": "赤",
         "types": ["じめん"],
         "stats": { "atk": 270, "def": 228, "hp": 205 },
         "move1": ["マッドショット", "ドラゴンテール"],
@@ -4943,6 +5422,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "383-mega":          {"dex":  383,"name": "ゲンシグラードン", "nameEn": "Primal Groudon",
+        "color": "赤",
         "types": ["じめん", "ほのお"],
         "stats": { "atk": 353, "def": 268, "hp": 218 },
         "move1": ["マッドショット", "ドラゴンテール"],
@@ -4953,6 +5433,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "384":               {"dex":  384,"name": "レックウザ", "nameEn": "Rayquaza",
+        "color": "緑",
         "types": ["ドラゴン", "ひこう"],
         "stats": { "atk": 284, "def": 170, "hp": 213 },
         "move1": ["エアスラッシュ", "ドラゴンテール"],
@@ -4963,6 +5444,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "384-mega":          {"dex":  384,"name": "メガレックウザ", "nameEn": "Mega Rayquaza",
+        "color": "緑",
         "types": ["ドラゴン", "ひこう"],
         "stats": { "atk": 377, "def": 210, "hp": 227 },
         "move1": ["エアスラッシュ", "ドラゴンテール"],
@@ -4973,6 +5455,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "385":               {"dex":  385,"name": "ジラーチ", "nameEn": "Jirachi",
+        "color": "黄",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 210, "def": 210, "hp": 225 },
         "move1": ["チャージビーム", "ねんりき"],
@@ -4983,6 +5466,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "386-normal":        {"dex":  386,"name": "デオキシス(ノーマル)", "nameEn": "Deoxys (Normal)",
+        "color": "赤",
         "types": ["エスパー"],
         "stats": { "atk": 345, "def": 115, "hp": 137 },
         "move1": ["チャージビーム", "しねんのずつき"],
@@ -4993,6 +5477,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "386-attack":        {"dex":  386,"name": "デオキシス(アタック)", "nameEn": "Deoxys (Attack)",
+        "color": "赤",
         "types": ["エスパー"],
         "stats": { "atk": 414, "def": 46, "hp": 137 },
         "move1": ["どくづき", "しねんのずつき"],
@@ -5003,6 +5488,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "386-defense":       {"dex":  386,"name": "デオキシス(ディフェンス)", "nameEn": "Deoxys (Defense)",
+        "color": "赤",
         "types": ["エスパー"],
         "stats": { "atk": 144, "def": 330, "hp": 137 },
         "move1": ["カウンター", "けたぐり", "しねんのずつき"],
@@ -5013,6 +5499,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "386-speed":         {"dex":  386,"name": "デオキシス(スピード)", "nameEn": "Deoxys (Speed)",
+        "color": "赤",
         "types": ["エスパー"],
         "stats": { "atk": 230, "def": 218, "hp": 137 },
         "move1": ["チャージビーム", "しねんのずつき"],
@@ -5023,6 +5510,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "387":               {"dex":  387,"name": "ナエトル", "nameEn": "Turtwig",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 119, "def": 110, "hp": 146 },
         "move1": ["たいあたり", "はっぱカッター"],
@@ -5033,6 +5521,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "388":               {"dex":  388,"name": "ハヤシガメ", "nameEn": "Grotle",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 157, "def": 143, "hp": 181 },
         "move1": ["はっぱカッター", "かみつく"],
@@ -5043,6 +5532,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "389":               {"dex":  389,"name": "ドダイトス", "nameEn": "Torterra",
+        "color": "緑",
         "types": ["くさ", "じめん"],
         "stats": { "atk": 202, "def": 188, "hp": 216 },
         "move1": ["どろかけ", "はっぱカッター", "かみつく"],
@@ -5053,6 +5543,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "390":               {"dex":  390,"name": "ヒコザル", "nameEn": "Chimchar",
+        "color": "茶",
         "types": ["ほのお"],
         "stats": { "atk": 113, "def": 86, "hp": 127 },
         "move1": ["ひっかく", "ひのこ"],
@@ -5063,6 +5554,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "391":               {"dex":  391,"name": "モウカザル", "nameEn": "Monferno",
+        "color": "茶",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 158, "def": 105, "hp": 162 },
         "move1": ["いわくだき", "ひのこ"],
@@ -5073,6 +5565,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "392":               {"dex":  392,"name": "ゴウカザル", "nameEn": "Infernape",
+        "color": "茶",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 222, "def": 151, "hp": 183 },
         "move1": ["いわくだき", "ほのおのうず"],
@@ -5083,6 +5576,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "393":               {"dex":  393,"name": "ポッチャマ", "nameEn": "Piplup",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 112, "def": 102, "hp": 142 },
         "move1": ["はたく", "あわ"],
@@ -5093,6 +5587,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "394":               {"dex":  394,"name": "ポッタイシ", "nameEn": "Prinplup",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 150, "def": 139, "hp": 162 },
         "move1": ["メタルクロー", "あわ"],
@@ -5103,6 +5598,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "395":               {"dex":  395,"name": "エンペルト", "nameEn": "Empoleon",
+        "color": "青",
         "types": ["みず", "はがね"],
         "stats": { "atk": 210, "def": 186, "hp": 197 },
         "move1": ["メタルクロー", "はがねのつばさ", "きんぞくおん", "たきのぼり"],
@@ -5113,6 +5609,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "396":               {"dex":  396,"name": "ムックル", "nameEn": "Starly",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 101, "def": 58, "hp": 120 },
         "move1": ["たいあたり", "でんこうせっか", "すなかけ"],
@@ -5123,6 +5620,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "397":               {"dex":  397,"name": "ムクバード", "nameEn": "Staravia",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 142, "def": 94, "hp": 146 },
         "move1": ["でんこうせっか", "つばさでうつ", "すなかけ"],
@@ -5133,6 +5631,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "398":               {"dex":  398,"name": "ムクホーク", "nameEn": "Staraptor",
+        "color": "茶",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 234, "def": 140, "hp": 198 },
         "move1": ["でんこうせっか", "つばさでうつ", "すなかけ"],
@@ -5143,6 +5642,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "398-mega":          {"dex":  398,"name": "メガムクホーク", "nameEn": "Mega Staraptor",
+        "color": "灰",
         "types": ["かくとう", "ひこう"],
         "stats": { "atk": 278, "def": 207, "hp": 198 },
         "move1": ["でんこうせっか", "つばさでうつ", "すなかけ"],
@@ -5153,6 +5653,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "399":               {"dex":  399,"name": "ビッパ", "nameEn": "Bidoof",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 80, "def": 73, "hp": 153 },
         "move1": ["たいあたり", "とっしん"],
@@ -5163,6 +5664,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "400":               {"dex":  400,"name": "ビーダル", "nameEn": "Bibarel",
+        "color": "茶",
         "types": ["ノーマル", "みず"],
         "stats": { "atk": 162, "def": 119, "hp": 188 },
         "move1": ["とっしん", "ころがる", "みずでっぽう"],
@@ -5173,6 +5675,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "401":               {"dex":  401,"name": "コロボーシ", "nameEn": "Kricketot",
+        "color": "赤",
         "types": ["むし"],
         "stats": { "atk": 45, "def": 74, "hp": 114 },
         "move1": ["むしのていこう", "むしくい"],
@@ -5183,6 +5686,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "402":               {"dex":  402,"name": "コロトック", "nameEn": "Kricketune",
+        "color": "赤",
         "types": ["むし"],
         "stats": { "atk": 160, "def": 100, "hp": 184 },
         "move1": ["むしのていこう", "れんぞくぎり"],
@@ -5193,6 +5697,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "403":               {"dex":  403,"name": "コリンク", "nameEn": "Shinx",
+        "color": "青",
         "types": ["でんき"],
         "stats": { "atk": 117, "def": 64, "hp": 128 },
         "move1": ["たいあたり", "スパーク"],
@@ -5203,6 +5708,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "404":               {"dex":  404,"name": "ルクシオ", "nameEn": "Luxio",
+        "color": "青",
         "types": ["でんき"],
         "stats": { "atk": 159, "def": 95, "hp": 155 },
         "move1": ["スパーク", "かみつく"],
@@ -5213,6 +5719,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "405":               {"dex":  405,"name": "レントラー", "nameEn": "Luxray",
+        "color": "青",
         "types": ["でんき"],
         "stats": { "atk": 232, "def": 156, "hp": 190 },
         "move1": ["めざめるパワー", "スパーク", "バークアウト"],
@@ -5223,6 +5730,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "406":               {"dex":  406,"name": "スボミー", "nameEn": "Budew",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 91, "def": 109, "hp": 120 },
         "move1": ["めざめるパワー", "はっぱカッター"],
@@ -5233,6 +5741,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "407":               {"dex":  407,"name": "ロズレイド", "nameEn": "Roserade",
+        "color": "緑",
         "types": ["くさ", "どく"],
         "stats": { "atk": 243, "def": 185, "hp": 155 },
         "move1": ["どくづき", "どくばり", "はっぱカッター", "マジカルリーフ"],
@@ -5243,6 +5752,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "408":               {"dex":  408,"name": "ズガイドス", "nameEn": "Cranidos",
+        "color": "青",
         "types": ["いわ"],
         "stats": { "atk": 218, "def": 71, "hp": 167 },
         "move1": ["とっしん", "しねんのずつき"],
@@ -5253,6 +5763,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "409":               {"dex":  409,"name": "ラムパルド", "nameEn": "Rampardos",
+        "color": "青",
         "types": ["いわ"],
         "stats": { "atk": 295, "def": 109, "hp": 219 },
         "move1": ["うちおとす", "しねんのずつき"],
@@ -5263,6 +5774,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "410":               {"dex":  410,"name": "タテトプス", "nameEn": "Shieldon",
+        "color": "灰",
         "types": ["いわ", "はがね"],
         "stats": { "atk": 76, "def": 195, "hp": 102 },
         "move1": ["たいあたり", "アイアンテール"],
@@ -5273,6 +5785,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "411":               {"dex":  411,"name": "トリデプス", "nameEn": "Bastiodon",
+        "color": "灰",
         "types": ["いわ", "はがね"],
         "stats": { "atk": 94, "def": 286, "hp": 155 },
         "move1": ["うちおとす", "アイアンテール"],
@@ -5283,6 +5796,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "412-plant":         {"dex":  412,"name": "ミノムッチ(くさき)", "nameEn": "Burmy (Plant)",
+        "color": "緑",
         "types": ["むし"],
         "stats": { "atk": 53, "def": 83, "hp": 120 },
         "move1": ["たいあたり", "むしくい"],
@@ -5293,6 +5807,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "412-sandy":         {"dex":  412,"name": "ミノムッチ(すなち)", "nameEn": "Burmy (Sandy)",
+        "color": "茶",
         "types": ["むし"],
         "stats": { "atk": 53, "def": 83, "hp": 120 },
         "move1": ["たいあたり", "むしくい"],
@@ -5303,6 +5818,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "412-trash":         {"dex":  412,"name": "ミノムッチ(ゴミ)", "nameEn": "Burmy (Trash)",
+        "color": "赤",
         "types": ["むし"],
         "stats": { "atk": 53, "def": 83, "hp": 120 },
         "move1": ["たいあたり", "むしくい"],
@@ -5313,6 +5829,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "413-plant":         {"dex":  413,"name": "ミノマダム(くさき)", "nameEn": "Wormadam (Plant)",
+        "color": "緑",
         "types": ["むし", "くさ"],
         "stats": { "atk": 141, "def": 180, "hp": 155 },
         "move1": ["むしくい", "ねんりき", "ふいうち"],
@@ -5323,6 +5840,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "413-sandy":         {"dex":  413,"name": "ミノマダム(すなち)", "nameEn": "Wormadam (Sandy)",
+        "color": "茶",
         "types": ["むし", "じめん"],
         "stats": { "atk": 141, "def": 180, "hp": 155 },
         "move1": ["むしくい", "ねんりき", "ふいうち"],
@@ -5333,6 +5851,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "413-trash":         {"dex":  413,"name": "ミノマダム(ゴミ)", "nameEn": "Wormadam (Trash)",
+        "color": "赤",
         "types": ["むし", "はがね"],
         "stats": { "atk": 127, "def": 175, "hp": 155 },
         "move1": ["むしくい", "きんぞくおん", "ねんりき", "ふいうち"],
@@ -5343,6 +5862,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "414":               {"dex":  414,"name": "ガーメイル", "nameEn": "Mothim",
+        "color": "黄",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 185, "def": 98, "hp": 172 },
         "move1": ["エアスラッシュ", "むしくい"],
@@ -5353,6 +5873,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "415":               {"dex":  415,"name": "ミツハニー", "nameEn": "Combee",
+        "color": "黄",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 59, "def": 83, "hp": 102 },
         "move1": ["むしくい"],
@@ -5363,6 +5884,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "416":               {"dex":  416,"name": "ビークイン", "nameEn": "Vespiquen",
+        "color": "黄",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 149, "def": 190, "hp": 172 },
         "move1": ["エアスラッシュ", "どくばり", "むしくい", "れんぞくぎり"],
@@ -5373,6 +5895,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "417":               {"dex":  417,"name": "パチリス", "nameEn": "Pachirisu",
+        "color": "白",
         "types": ["でんき"],
         "stats": { "atk": 94, "def": 172, "hp": 155 },
         "move1": ["スパーク", "ボルトチェンジ"],
@@ -5383,6 +5906,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "418":               {"dex":  418,"name": "ブイゼル", "nameEn": "Buizel",
+        "color": "茶",
         "types": ["みず"],
         "stats": { "atk": 132, "def": 67, "hp": 146 },
         "move1": ["でんこうせっか", "みずでっぽう"],
@@ -5393,6 +5917,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "419":               {"dex":  419,"name": "フローゼル", "nameEn": "Floatzel",
+        "color": "茶",
         "types": ["みず"],
         "stats": { "atk": 221, "def": 114, "hp": 198 },
         "move1": ["みずでっぽう", "たきのぼり"],
@@ -5403,6 +5928,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "420":               {"dex":  420,"name": "チェリンボ", "nameEn": "Cherubi",
+        "color": "桃",
         "types": ["くさ"],
         "stats": { "atk": 108, "def": 92, "hp": 128 },
         "move1": ["たいあたり", "タネマシンガン"],
@@ -5413,6 +5939,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "421-nega":          {"dex":  421,"name": "チェリム(ネガ)", "nameEn": "Cherrim (Overcast)",
+        "color": "紫",
         "types": ["くさ"],
         "stats": { "atk": 170, "def": 153, "hp": 172 },
         "move1": ["はっぱカッター", "タネマシンガン"],
@@ -5423,6 +5950,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "421-posi":          {"dex":  421,"name": "チェリム(ポジ)", "nameEn": "Cherrim (Sunny)",
+        "color": "桃",
         "types": ["くさ"],
         "stats": { "atk": 170, "def": 153, "hp": 172 },
         "move1": ["はっぱカッター", "タネマシンガン"],
@@ -5433,6 +5961,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "422-east":          {"dex":  422,"name": "カラナクシ(ひがし)", "nameEn": "Shellos (East Sea)",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 103, "def": 105, "hp": 183 },
         "move1": ["めざめるパワー", "どろかけ"],
@@ -5443,6 +5972,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "422-west":          {"dex":  422,"name": "カラナクシ(にし)", "nameEn": "Shellos (West Sea)",
+        "color": "紫",
         "types": ["みず"],
         "stats": { "atk": 103, "def": 105, "hp": 183 },
         "move1": ["めざめるパワー", "どろかけ"],
@@ -5453,6 +5983,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "423-east":          {"dex":  423,"name": "トリトドン(ひがし)", "nameEn": "Gastrodon (East Sea)",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 169, "def": 143, "hp": 244 },
         "move1": ["めざめるパワー", "どろかけ"],
@@ -5463,6 +5994,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "423-west":          {"dex":  423,"name": "トリトドン(にし)", "nameEn": "Gastrodon (West Sea)",
+        "color": "紫",
         "types": ["みず", "じめん"],
         "stats": { "atk": 169, "def": 143, "hp": 244 },
         "move1": ["めざめるパワー", "どろかけ"],
@@ -5473,6 +6005,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "424":               {"dex":  424,"name": "エテボース", "nameEn": "Ambipom",
+        "color": "紫",
         "types": ["ノーマル"],
         "stats": { "atk": 205, "def": 143, "hp": 181 },
         "move1": ["ひっかく", "おどろかす"],
@@ -5483,6 +6016,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "425":               {"dex":  425,"name": "フワンテ", "nameEn": "Drifloon",
+        "color": "紫",
         "types": ["ゴースト", "ひこう"],
         "stats": { "atk": 117, "def": 80, "hp": 207 },
         "move1": ["たたりめ", "おどろかす"],
@@ -5493,6 +6027,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "426":               {"dex":  426,"name": "フワライド", "nameEn": "Drifblim",
+        "color": "紫",
         "types": ["ゴースト", "ひこう"],
         "stats": { "atk": 180, "def": 102, "hp": 312 },
         "move1": ["たたりめ", "おどろかす"],
@@ -5503,6 +6038,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "427":               {"dex":  427,"name": "ミミロル", "nameEn": "Buneary",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 130, "def": 105, "hp": 146 },
         "move1": ["はたく", "でんこうせっか"],
@@ -5513,6 +6049,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "428":               {"dex":  428,"name": "ミミロップ", "nameEn": "Lopunny",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 156, "def": 194, "hp": 163 },
         "move1": ["はたく", "けたぐり", "にどげり"],
@@ -5523,6 +6060,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "428-mega":          {"dex":  428,"name": "メガミミロップ", "nameEn": "Mega Lopunny",
+        "color": "茶",
         "types": ["ノーマル", "かくとう"],
         "stats": { "atk": 282, "def": 214, "hp": 163 },
         "move1": ["はたく", "けたぐり", "にどげり"],
@@ -5533,6 +6071,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "429":               {"dex":  429,"name": "ムウマージ", "nameEn": "Mismagius",
+        "color": "紫",
         "types": ["ゴースト"],
         "stats": { "atk": 211, "def": 187, "hp": 155 },
         "move1": ["たたりめ", "マジカルリーフ", "サイコウェーブ", "ふいうち"],
@@ -5543,6 +6082,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "430":               {"dex":  430,"name": "ドンカラス", "nameEn": "Honchkrow",
+        "color": "黒",
         "types": ["あく", "ひこう"],
         "stats": { "atk": 243, "def": 103, "hp": 225 },
         "move1": ["つつく", "バークアウト"],
@@ -5553,6 +6093,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "431":               {"dex":  431,"name": "ニャルマー", "nameEn": "Glameow",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 109, "def": 82, "hp": 135 },
         "move1": ["ひっかく", "でんこうせっか"],
@@ -5563,6 +6104,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "432":               {"dex":  432,"name": "ブニャット", "nameEn": "Purugly",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 172, "def": 133, "hp": 174 },
         "move1": ["ひっかく", "シャドークロー"],
@@ -5573,6 +6115,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "433":               {"dex":  433,"name": "リーシャン", "nameEn": "Chingling",
+        "color": "黄",
         "types": ["エスパー"],
         "stats": { "atk": 114, "def": 94, "hp": 128 },
         "move1": ["おどろかす", "しねんのずつき"],
@@ -5583,6 +6126,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "434":               {"dex":  434,"name": "スカンプー", "nameEn": "Stunky",
+        "color": "紫",
         "types": ["どく", "あく"],
         "stats": { "atk": 121, "def": 90, "hp": 160 },
         "move1": ["ひっかく", "かみつく"],
@@ -5593,6 +6137,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "435":               {"dex":  435,"name": "スカタンク", "nameEn": "Skuntank",
+        "color": "紫",
         "types": ["どく", "あく"],
         "stats": { "atk": 184, "def": 132, "hp": 230 },
         "move1": ["どくづき", "かみつく"],
@@ -5603,6 +6148,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "436":               {"dex":  436,"name": "ドーミラー", "nameEn": "Bronzor",
+        "color": "緑",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 43, "def": 154, "hp": 149 },
         "move1": ["たいあたり", "ねんりき"],
@@ -5613,6 +6159,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "437":               {"dex":  437,"name": "ドータクン", "nameEn": "Bronzong",
+        "color": "緑",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 161, "def": 213, "hp": 167 },
         "move1": ["きんぞくおん", "ねんりき", "だましうち"],
@@ -5623,6 +6170,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "438":               {"dex":  438,"name": "ウソハチ", "nameEn": "Bonsly",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 124, "def": 133, "hp": 137 },
         "move1": ["カウンター", "いわおとし"],
@@ -5633,6 +6181,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "439":               {"dex":  439,"name": "マネネ", "nameEn": "Mime Jr.",
+        "color": "桃",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 125, "def": 142, "hp": 85 },
         "move1": ["はたく", "ねんりき"],
@@ -5643,6 +6192,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "440":               {"dex":  440,"name": "ピンプク", "nameEn": "Happiny",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 25, "def": 77, "hp": 225 },
         "move1": ["はたく", "しねんのずつき"],
@@ -5653,6 +6203,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "441":               {"dex":  441,"name": "ペラップ", "nameEn": "Chatot",
+        "color": "黒",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 183, "def": 91, "hp": 183 },
         "move1": ["つつく", "はがねのつばさ"],
@@ -5663,6 +6214,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "442":               {"dex":  442,"name": "ミカルゲ", "nameEn": "Spiritomb",
+        "color": "紫",
         "types": ["ゴースト", "あく"],
         "stats": { "atk": 169, "def": 199, "hp": 137 },
         "move1": ["だましうち", "ふいうち"],
@@ -5673,6 +6225,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "443":               {"dex":  443,"name": "フカマル", "nameEn": "Gible",
+        "color": "青",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 124, "def": 84, "hp": 151 },
         "move1": ["とっしん", "マッドショット"],
@@ -5683,6 +6236,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "444":               {"dex":  444,"name": "ガバイト", "nameEn": "Gabite",
+        "color": "青",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 172, "def": 125, "hp": 169 },
         "move1": ["とっしん", "マッドショット"],
@@ -5693,6 +6247,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "445":               {"dex":  445,"name": "ガブリアス", "nameEn": "Garchomp",
+        "color": "青",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 261, "def": 193, "hp": 239 },
         "move1": ["マッドショット", "ドラゴンテール"],
@@ -5703,6 +6258,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "445-mega":          {"dex":  445,"name": "メガガブリアス", "nameEn": "Mega Garchomp",
+        "color": "青",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 339, "def": 222, "hp": 239 },
         "move1": ["マッドショット", "ドラゴンテール"],
@@ -5713,6 +6269,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "445-mega-z":        {"dex":  445,"name": "メガガブリアスZ", "nameEn": "Mega Garchomp Z",
+        "color": "青",
         "types": ["ドラゴン"],
         "stats": { "atk": 321, "def": 196, "hp": 239 },
         "move1": ["マッドショット", "ドラゴンテール"],
@@ -5723,6 +6280,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "446":               {"dex":  446,"name": "ゴンベ", "nameEn": "Munchlax",
+        "color": "黒",
         "types": ["ノーマル"],
         "stats": { "atk": 137, "def": 117, "hp": 286 },
         "move1": ["たいあたり", "したでなめる"],
@@ -5733,6 +6291,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "447":               {"dex":  447,"name": "リオル", "nameEn": "Riolu",
+        "color": "青",
         "types": ["かくとう"],
         "stats": { "atk": 127, "def": 78, "hp": 120 },
         "move1": ["でんこうせっか", "カウンター"],
@@ -5743,6 +6302,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "448":               {"dex":  448,"name": "ルカリオ", "nameEn": "Lucario",
+        "color": "青",
         "types": ["かくとう", "はがね"],
         "stats": { "atk": 236, "def": 144, "hp": 172 },
         "move1": ["カウンター", "バレットパンチ"],
@@ -5753,6 +6313,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "448-mega":          {"dex":  448,"name": "メガルカリオ", "nameEn": "Mega Lucario",
+        "color": "青",
         "types": ["かくとう", "はがね"],
         "stats": { "atk": 310, "def": 175, "hp": 172 },
         "move1": ["カウンター", "バレットパンチ"],
@@ -5763,6 +6324,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "448-mega-z":        {"dex":  448,"name": "メガルカリオZ", "nameEn": "Mega Lucario Z",
+        "color": "灰",
         "types": ["かくとう", "はがね"],
         "stats": { "atk": 359, "def": 161, "hp": 172 },
         "move1": ["カウンター", "バレットパンチ"],
@@ -5773,6 +6335,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "449":               {"dex":  449,"name": "ヒポポタス", "nameEn": "Hippopotas",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 124, "def": 118, "hp": 169 },
         "move1": ["たいあたり", "すなかけ", "かみつく"],
@@ -5783,6 +6346,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "450":               {"dex":  450,"name": "カバルドン", "nameEn": "Hippowdon",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 201, "def": 191, "hp": 239 },
         "move1": ["すなかけ", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "かみつく"],
@@ -5793,6 +6357,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "451":               {"dex":  451,"name": "スコルピ", "nameEn": "Skorupi",
+        "color": "紫",
         "types": ["どく", "むし"],
         "stats": { "atk": 93, "def": 151, "hp": 120 },
         "move1": ["どくばり", "まとわりつく"],
@@ -5803,6 +6368,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "452":               {"dex":  452,"name": "ドラピオン", "nameEn": "Drapion",
+        "color": "紫",
         "types": ["どく", "あく"],
         "stats": { "atk": 180, "def": 202, "hp": 172 },
         "move1": ["どくばり", "まとわりつく", "こおりのキバ", "かみつく"],
@@ -5813,6 +6379,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "453":               {"dex":  453,"name": "グレッグル", "nameEn": "Croagunk",
+        "color": "青",
         "types": ["どく", "かくとう"],
         "stats": { "atk": 116, "def": 76, "hp": 134 },
         "move1": ["どくばり", "どくづき", "マッドショット"],
@@ -5823,6 +6390,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "454":               {"dex":  454,"name": "ドクロッグ", "nameEn": "Toxicroak",
+        "color": "青",
         "types": ["どく", "かくとう"],
         "stats": { "atk": 211, "def": 133, "hp": 195 },
         "move1": ["カウンター", "どくづき", "どくばり", "マッドショット"],
@@ -5833,6 +6401,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "455":               {"dex":  455,"name": "マスキッパ", "nameEn": "Carnivine",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 187, "def": 136, "hp": 179 },
         "move1": ["つるのムチ", "かみつく"],
@@ -5843,6 +6412,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "456":               {"dex":  456,"name": "ケイコウオ", "nameEn": "Finneon",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 96, "def": 116, "hp": 135 },
         "move1": ["はたく", "みずでっぽう"],
@@ -5853,6 +6423,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "457":               {"dex":  457,"name": "ネオラント", "nameEn": "Lumineon",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 142, "def": 170, "hp": 170 },
         "move1": ["かぜおこし", "みずでっぽう", "たきのぼり"],
@@ -5863,6 +6434,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "458":               {"dex":  458,"name": "タマンタ", "nameEn": "Mantyke",
+        "color": "青",
         "types": ["みず", "ひこう"],
         "stats": { "atk": 105, "def": 179, "hp": 128 },
         "move1": ["たいあたり", "あわ"],
@@ -5873,6 +6445,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "459":               {"dex":  459,"name": "ユキカブリ", "nameEn": "Snover",
+        "color": "白",
         "types": ["くさ", "こおり"],
         "stats": { "atk": 115, "def": 105, "hp": 155 },
         "move1": ["このは", "こおりのつぶて", "こなゆき"],
@@ -5883,6 +6456,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "460":               {"dex":  460,"name": "ユキノオー", "nameEn": "Abomasnow",
+        "color": "白",
         "types": ["くさ", "こおり"],
         "stats": { "atk": 178, "def": 158, "hp": 207 },
         "move1": ["はっぱカッター", "このは", "こなゆき"],
@@ -5893,6 +6467,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "460-mega":          {"dex":  460,"name": "メガユキノオー", "nameEn": "Mega Abomasnow",
+        "color": "白",
         "types": ["くさ", "こおり"],
         "stats": { "atk": 240, "def": 191, "hp": 207 },
         "move1": ["はっぱカッター", "このは", "こなゆき"],
@@ -5903,6 +6478,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "461":               {"dex":  461,"name": "マニューラ", "nameEn": "Weavile",
+        "color": "黒",
         "types": ["あく", "こおり"],
         "stats": { "atk": 243, "def": 171, "hp": 172 },
         "move1": ["こおりのつぶて", "だましうち", "バークアウト"],
@@ -5913,6 +6489,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "462":               {"dex":  462,"name": "ジバコイル", "nameEn": "Magnezone",
+        "color": "灰",
         "types": ["でんき", "はがね"],
         "stats": { "atk": 238, "def": 205, "hp": 172 },
         "move1": ["きんぞくおん", "スパーク", "チャージビーム", "ボルトチェンジ"],
@@ -5923,6 +6500,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "463":               {"dex":  463,"name": "ベロベルト", "nameEn": "Lickilicky",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 161, "def": 181, "hp": 242 },
         "move1": ["ころがる", "したでなめる", "しねんのずつき"],
@@ -5933,6 +6511,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "464":               {"dex":  464,"name": "ドサイドン", "nameEn": "Rhyperior",
+        "color": "灰",
         "types": ["じめん", "いわ"],
         "stats": { "atk": 241, "def": 190, "hp": 251 },
         "move1": ["どろかけ", "うちおとす"],
@@ -5943,6 +6522,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "465":               {"dex":  465,"name": "モジャンボ", "nameEn": "Tangrowth",
+        "color": "青",
         "types": ["くさ"],
         "stats": { "atk": 207, "def": 184, "hp": 225 },
         "move1": ["まとわりつく", "つるのムチ"],
@@ -5953,6 +6533,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "466":               {"dex":  466,"name": "エレキブル", "nameEn": "Electivire",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 249, "def": 163, "hp": 181 },
         "move1": ["けたぐり", "でんきショック"],
@@ -5963,6 +6544,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "467":               {"dex":  467,"name": "ブーバーン", "nameEn": "Magmortar",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 247, "def": 172, "hp": 181 },
         "move1": ["からてチョップ", "ほのおのうず"],
@@ -5973,6 +6555,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "468":               {"dex":  468,"name": "トゲキッス", "nameEn": "Togekiss",
+        "color": "白",
         "types": ["フェアリー", "ひこう"],
         "stats": { "atk": 225, "def": 217, "hp": 198 },
         "move1": ["めざめるパワー", "エアスラッシュ", "つつく", "あまえる"],
@@ -5983,6 +6566,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "469":               {"dex":  469,"name": "メガヤンマ", "nameEn": "Yanmega",
+        "color": "緑",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 231, "def": 156, "hp": 200 },
         "move1": ["つばさでうつ", "むしくい"],
@@ -5993,6 +6577,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "470":               {"dex":  470,"name": "リーフィア", "nameEn": "Leafeon",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 216, "def": 219, "hp": 163 },
         "move1": ["でんこうせっか", "はっぱカッター"],
@@ -6003,6 +6588,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "471":               {"dex":  471,"name": "グレイシア", "nameEn": "Glaceon",
+        "color": "青",
         "types": ["こおり"],
         "stats": { "atk": 238, "def": 205, "hp": 163 },
         "move1": ["こおりのいぶき", "こおりのつぶて"],
@@ -6013,6 +6599,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "472":               {"dex":  472,"name": "グライオン", "nameEn": "Gliscor",
+        "color": "紫",
         "types": ["じめん", "ひこう"],
         "stats": { "atk": 185, "def": 222, "hp": 181 },
         "move1": ["つばさでうつ", "れんぞくぎり", "すなかけ"],
@@ -6023,6 +6610,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "473":               {"dex":  473,"name": "マンムー", "nameEn": "Mamoswine",
+        "color": "茶",
         "types": ["こおり", "じめん"],
         "stats": { "atk": 247, "def": 146, "hp": 242 },
         "move1": ["どろかけ", "こなゆき"],
@@ -6033,6 +6621,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "474":               {"dex":  474,"name": "ポリゴンZ", "nameEn": "Porygon-Z",
+        "color": "赤",
         "types": ["ノーマル"],
         "stats": { "atk": 264, "def": 150, "hp": 198 },
         "move1": ["めざめるパワー", "ロックオン", "チャージビーム"],
@@ -6043,6 +6632,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "475":               {"dex":  475,"name": "エルレイド", "nameEn": "Gallade",
+        "color": "白",
         "types": ["エスパー", "かくとう"],
         "stats": { "atk": 237, "def": 195, "hp": 169 },
         "move1": ["けたぐり", "ねんりき", "サイコカッター", "あまえる"],
@@ -6053,6 +6643,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "475-mega":          {"dex":  475,"name": "メガエルレイド", "nameEn": "Mega Gallade",
+        "color": "白",
         "types": ["エスパー", "かくとう"],
         "stats": { "atk": 326, "def": 230, "hp": 169 },
         "move1": ["けたぐり", "ねんりき", "サイコカッター", "あまえる"],
@@ -6063,6 +6654,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "476":               {"dex":  476,"name": "ダイノーズ", "nameEn": "Probopass",
+        "color": "灰",
         "types": ["いわ", "はがね"],
         "stats": { "atk": 135, "def": 275, "hp": 155 },
         "move1": ["いわおとし", "スパーク"],
@@ -6073,6 +6665,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "477":               {"dex":  477,"name": "ヨノワール", "nameEn": "Dusknoir",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 180, "def": 254, "hp": 128 },
         "move1": ["たたりめ", "おどろかす"],
@@ -6083,6 +6676,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "478":               {"dex":  478,"name": "ユキメノコ", "nameEn": "Froslass",
+        "color": "白",
         "types": ["こおり", "ゴースト"],
         "stats": { "atk": 171, "def": 150, "hp": 172 },
         "move1": ["たたりめ", "こなゆき"],
@@ -6093,6 +6687,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "478-mega":          {"dex":  478,"name": "メガユキメノコ", "nameEn": "Mega Froslass",
+        "color": "白",
         "types": ["こおり", "ゴースト"],
         "stats": { "atk": 289, "def": 194, "hp": 172 },
         "move1": ["たたりめ", "こなゆき"],
@@ -6103,6 +6698,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "479":               {"dex":  479,"name": "ロトム", "nameEn": "Rotom",
+        "color": "赤",
         "types": ["でんき", "ゴースト"],
         "stats": { "atk": 185, "def": 159, "hp": 137 },
         "move1": ["おどろかす", "でんきショック"],
@@ -6113,6 +6709,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "479-heat":          {"dex":  479,"name": "ロトム(ヒート)", "nameEn": "Rotom (Heat)",
+        "color": "赤",
         "types": ["でんき", "ほのお"],
         "stats": { "atk": 204, "def": 219, "hp": 137 },
         "move1": ["おどろかす", "でんきショック"],
@@ -6123,6 +6720,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "479-wash":          {"dex":  479,"name": "ロトム(ウォッシュ)", "nameEn": "Rotom (Wash)",
+        "color": "赤",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 204, "def": 219, "hp": 137 },
         "move1": ["おどろかす", "でんきショック"],
@@ -6133,6 +6731,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "479-frost":         {"dex":  479,"name": "ロトム(フロスト)", "nameEn": "Rotom (Frost)",
+        "color": "赤",
         "types": ["でんき", "こおり"],
         "stats": { "atk": 204, "def": 219, "hp": 137 },
         "move1": ["おどろかす", "でんきショック"],
@@ -6143,6 +6742,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "479-fan":           {"dex":  479,"name": "ロトム(スピン)", "nameEn": "Rotom (Fan)",
+        "color": "赤",
         "types": ["でんき", "みず"],
         "stats": { "atk": 204, "def": 219, "hp": 137 },
         "move1": ["でんきショック", "エアスラッシュ"],
@@ -6153,6 +6753,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "479-mow":           {"dex":  479,"name": "ロトム(カット)", "nameEn": "Rotom (Mow)",
+        "color": "赤",
         "types": ["でんき", "くさ"],
         "stats": { "atk": 204, "def": 219, "hp": 137 },
         "move1": ["おどろかす", "でんきショック"],
@@ -6163,6 +6764,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "480":               {"dex":  480,"name": "ユクシー", "nameEn": "Uxie",
+        "color": "黄",
         "types": ["エスパー"],
         "stats": { "atk": 156, "def": 270, "hp": 181 },
         "move1": ["ねんりき", "じんつうりき"],
@@ -6173,6 +6775,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "481":               {"dex":  481,"name": "エムリット", "nameEn": "Mesprit",
+        "color": "桃",
         "types": ["エスパー"],
         "stats": { "atk": 212, "def": 212, "hp": 190 },
         "move1": ["ねんりき", "じんつうりき"],
@@ -6183,6 +6786,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "482":               {"dex":  482,"name": "アグノム", "nameEn": "Azelf",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 270, "def": 151, "hp": 181 },
         "move1": ["ねんりき", "じんつうりき"],
@@ -6193,6 +6797,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "483":               {"dex":  483,"name": "ディアルガ", "nameEn": "Dialga",
+        "color": "白",
         "types": ["はがね", "ドラゴン"],
         "stats": { "atk": 275, "def": 211, "hp": 205 },
         "move1": ["メタルクロー", "りゅうのいぶき"],
@@ -6203,6 +6808,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "483-origin":        {"dex":  483,"name": "ディアルガ(オリジン)", "nameEn": "Dialga (Origin)",
+        "color": "青",
         "types": ["はがね", "ドラゴン"],
         "stats": { "atk": 270, "def": 225, "hp": 205 },
         "move1": ["メタルクロー", "りゅうのいぶき"],
@@ -6213,6 +6819,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "484":               {"dex":  484,"name": "パルキア", "nameEn": "Palkia",
+        "color": "紫",
         "types": ["みず", "ドラゴン"],
         "stats": { "atk": 280, "def": 215, "hp": 189 },
         "move1": ["りゅうのいぶき", "ドラゴンテール"],
@@ -6223,6 +6830,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "484-origin":        {"dex":  484,"name": "パルキア(オリジン)", "nameEn": "Palkia (Origin)",
+        "color": "紫",
         "types": ["みず", "ドラゴン"],
         "stats": { "atk": 286, "def": 223, "hp": 189 },
         "move1": ["りゅうのいぶき", "ドラゴンテール"],
@@ -6233,6 +6841,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "485":               {"dex":  485,"name": "ヒードラン", "nameEn": "Heatran",
+        "color": "茶",
         "types": ["ほのお", "はがね"],
         "stats": { "atk": 251, "def": 213, "hp": 209 },
         "move1": ["むしくい", "ほのおのうず"],
@@ -6243,6 +6852,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "485-mega":          {"dex":  485,"name": "メガヒードラン", "nameEn": "Mega Heatran",
+        "color": "茶",
         "types": ["ほのお", "はがね"],
         "stats": { "atk": 331, "def": 252, "hp": 209 },
         "move1": ["むしくい", "ほのおのうず"],
@@ -6253,6 +6863,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "486":               {"dex":  486,"name": "レジギガス", "nameEn": "Regigigas",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 287, "def": 210, "hp": 221 },
         "move1": ["めざめるパワー", "しねんのずつき"],
@@ -6263,6 +6874,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "487-altered":       {"dex":  487,"name": "ギラティナ(アナザー)", "nameEn": "Giratina (Altered)",
+        "color": "黒",
         "types": ["ゴースト", "ドラゴン"],
         "stats": { "atk": 187, "def": 225, "hp": 284 },
         "move1": ["シャドークロー", "りゅうのいぶき"],
@@ -6273,6 +6885,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "487-origin":        {"dex":  487,"name": "ギラティナ(オリジン)", "nameEn": "Giratina (Origin)",
+        "color": "黒",
         "types": ["ゴースト", "ドラゴン"],
         "stats": { "atk": 225, "def": 187, "hp": 284 },
         "move1": ["シャドークロー", "ドラゴンテール"],
@@ -6283,6 +6896,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "488":               {"dex":  488,"name": "クレセリア", "nameEn": "Cresselia",
+        "color": "黄",
         "types": ["エスパー"],
         "stats": { "atk": 152, "def": 258, "hp": 260 },
         "move1": ["サイコカッター", "ねんりき"],
@@ -6293,6 +6907,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "489":               {"dex":  489,"name": "フィオネ", "nameEn": "Phione",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 162, "def": 162, "hp": 190 },
         "move1": [],
@@ -6303,6 +6918,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "490":               {"dex":  490,"name": "マナフィ", "nameEn": "Manaphy",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 210, "def": 210, "hp": 225 },
         "move1": [],
@@ -6313,6 +6929,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "491":               {"dex":  491,"name": "ダークライ", "nameEn": "Darkrai",
+        "color": "黒",
         "types": ["あく"],
         "stats": { "atk": 285, "def": 198, "hp": 172 },
         "move1": ["バークアウト", "だましうち", "ふいうち"],
@@ -6323,6 +6940,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "491-mega":          {"dex":  491,"name": "メガダークライ", "nameEn": "Mega Darkrai",
+        "color": "黒",
         "types": ["あく"],
         "stats": { "atk": 325, "def": 265, "hp": 172 },
         "move1": ["バークアウト", "だましうち", "ふいうち"],
@@ -6333,6 +6951,7 @@ const POKEMON_DATA = {
         "category": ["mythical", "mega"]
     },
     "492-land":          {"dex":  492,"name": "シェイミ(ランド)", "nameEn": "Shaymin (Land)",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 210, "def": 210, "hp": 225 },
         "move1": ["めざめるパワー", "マジカルリーフ", "しねんのずつき"],
@@ -6343,6 +6962,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "492-sky":           {"dex":  492,"name": "シェイミ(スカイ)", "nameEn": "Shaymin (Sky)",
+        "color": "緑",
         "types": ["くさ", "ひこう"],
         "stats": { "atk": 261, "def": 166, "hp": 225 },
         "move1": ["めざめるパワー", "マジカルリーフ", "しねんのずつき"],
@@ -6353,6 +6973,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-normal":        {"dex":  493,"name": "アルセウス(ノーマル)", "nameEn": "Arceus (Normal)",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6363,6 +6984,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-fire":          {"dex":  493,"name": "アルセウス(ほのお)", "nameEn": "Arceus (Fire)",
+        "color": "白",
         "types": ["ほのお"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6373,6 +6995,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-water":         {"dex":  493,"name": "アルセウス(みず)", "nameEn": "Arceus (Water)",
+        "color": "白",
         "types": ["みず"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6383,6 +7006,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-grass":         {"dex":  493,"name": "アルセウス(くさ)", "nameEn": "Arceus (Grass)",
+        "color": "白",
         "types": ["くさ"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6393,6 +7017,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-electric":      {"dex":  493,"name": "アルセウス(でんき)", "nameEn": "Arceus (Electric)",
+        "color": "白",
         "types": ["でんき"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6403,6 +7028,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-ice":           {"dex":  493,"name": "アルセウス(こおり)", "nameEn": "Arceus (Ice)",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6413,6 +7039,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-fighting":      {"dex":  493,"name": "アルセウス(かくとう)", "nameEn": "Arceus (Fighting)",
+        "color": "白",
         "types": ["かくとう"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6423,6 +7050,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-poison":        {"dex":  493,"name": "アルセウス(どく)", "nameEn": "Arceus (Poison)",
+        "color": "白",
         "types": ["どく"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6433,6 +7061,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-ground":        {"dex":  493,"name": "アルセウス(じめん)", "nameEn": "Arceus (Ground)",
+        "color": "白",
         "types": ["じめん"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6443,6 +7072,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-flying":        {"dex":  493,"name": "アルセウス(ひこう)", "nameEn": "Arceus (Flying)",
+        "color": "白",
         "types": ["ひこう"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6453,6 +7083,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-psychic":       {"dex":  493,"name": "アルセウス(エスパー)", "nameEn": "Arceus (Psychic)",
+        "color": "白",
         "types": ["エスパー"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6463,6 +7094,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-bug":           {"dex":  493,"name": "アルセウス(むし)", "nameEn": "Arceus (Bug)",
+        "color": "白",
         "types": ["むし"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6473,6 +7105,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-rock":          {"dex":  493,"name": "アルセウス(いわ)", "nameEn": "Arceus (Rock)",
+        "color": "白",
         "types": ["いわ"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6483,6 +7116,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-ghost":         {"dex":  493,"name": "アルセウス(ゴースト)", "nameEn": "Arceus (Ghost)",
+        "color": "白",
         "types": ["ゴースト"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6493,6 +7127,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-dragon":        {"dex":  493,"name": "アルセウス(ドラゴン)", "nameEn": "Arceus (Dragon)",
+        "color": "白",
         "types": ["ドラゴン"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6503,6 +7138,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-dark":          {"dex":  493,"name": "アルセウス(あく)", "nameEn": "Arceus (Dark)",
+        "color": "白",
         "types": ["あく"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6513,6 +7149,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-steel":         {"dex":  493,"name": "アルセウス(はがね)", "nameEn": "Arceus (Steel)",
+        "color": "白",
         "types": ["はがね"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6523,6 +7160,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "493-fairy":         {"dex":  493,"name": "アルセウス(フェアリー)", "nameEn": "Arceus (Fairy)",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 238, "def": 238, "hp": 237 },
         "move1": [],
@@ -6533,6 +7171,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "494":               {"dex":  494,"name": "ビクティニ", "nameEn": "Victini",
+        "color": "黄",
         "types": ["エスパー", "ほのお"],
         "stats": { "atk": 210, "def": 210, "hp": 225 },
         "move1": ["でんこうせっか", "ねんりき"],
@@ -6543,6 +7182,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "495":               {"dex":  495,"name": "ツタージャ", "nameEn": "Snivy",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 88, "def": 107, "hp": 128 },
         "move1": ["たいあたり", "つるのムチ"],
@@ -6553,6 +7193,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "496":               {"dex":  496,"name": "ジャノビー", "nameEn": "Servine",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 122, "def": 152, "hp": 155 },
         "move1": ["アイアンテール", "つるのムチ"],
@@ -6563,6 +7204,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "497":               {"dex":  497,"name": "ジャローダ", "nameEn": "Serperior",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 161, "def": 204, "hp": 181 },
         "move1": ["アイアンテール", "つるのムチ"],
@@ -6573,6 +7215,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "498":               {"dex":  498,"name": "ポカブ", "nameEn": "Tepig",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 115, "def": 85, "hp": 163 },
         "move1": ["たいあたり", "ひのこ"],
@@ -6583,6 +7226,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "499":               {"dex":  499,"name": "チャオブー", "nameEn": "Pignite",
+        "color": "赤",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 173, "def": 106, "hp": 207 },
         "move1": ["たいあたり", "ひのこ"],
@@ -6593,6 +7237,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "500":               {"dex":  500,"name": "エンブオー", "nameEn": "Emboar",
+        "color": "赤",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 235, "def": 127, "hp": 242 },
         "move1": ["けたぐり", "ひのこ"],
@@ -6603,6 +7248,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "500-mega":          {"dex":  500,"name": "メガエンブオー", "nameEn": "Mega Emboar",
+        "color": "赤",
         "types": ["ほのお", "かくとう"],
         "stats": { "atk": 287, "def": 194, "hp": 242 },
         "move1": ["けたぐり", "ひのこ"],
@@ -6613,6 +7259,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "501":               {"dex":  501,"name": "ミジュマル", "nameEn": "Oshawott",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 117, "def": 85, "hp": 146 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -6623,6 +7270,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "502":               {"dex":  502,"name": "フタチマル", "nameEn": "Dewott",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 159, "def": 116, "hp": 181 },
         "move1": ["れんぞくぎり", "みずでっぽう"],
@@ -6633,6 +7281,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "503":               {"dex":  503,"name": "ダイケンキ", "nameEn": "Samurott",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 212, "def": 157, "hp": 216 },
         "move1": ["れんぞくぎり", "たきのぼり"],
@@ -6643,6 +7292,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "503-hisuian":       {"dex":  503,"name": "ダイケンキ(ヒスイ)", "nameEn": "Samurott (Hisuian)",
+        "color": "青",
         "types": ["みず", "あく"],
         "stats": { "atk": 218, "def": 152, "hp": 207 },
         "move1": ["れんぞくぎり", "たきのぼり", "バークアウト"],
@@ -6653,6 +7303,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "504":               {"dex":  504,"name": "ミネズミ", "nameEn": "Patrat",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 98, "def": 73, "hp": 128 },
         "move1": ["たいあたり", "かみつく"],
@@ -6663,6 +7314,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "505":               {"dex":  505,"name": "ミルホッグ", "nameEn": "Watchog",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 165, "def": 139, "hp": 155 },
         "move1": ["けたぐり", "かみつく"],
@@ -6673,6 +7325,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "506":               {"dex":  506,"name": "ヨーテリー", "nameEn": "Lillipup",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 107, "def": 86, "hp": 128 },
         "move1": ["たいあたり", "とっしん", "すなかけ"],
@@ -6683,6 +7336,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "507":               {"dex":  507,"name": "ハーデリア", "nameEn": "Herdier",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 145, "def": 126, "hp": 163 },
         "move1": ["とっしん", "すなかけ", "したでなめる"],
@@ -6693,6 +7347,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "508":               {"dex":  508,"name": "ムーランド", "nameEn": "Stoutland",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 206, "def": 182, "hp": 198 },
         "move1": ["とっしん", "すなかけ", "したでなめる", "こおりのキバ"],
@@ -6703,6 +7358,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "509":               {"dex":  509,"name": "チョロネコ", "nameEn": "Purrloin",
+        "color": "紫",
         "types": ["あく"],
         "stats": { "atk": 98, "def": 73, "hp": 121 },
         "move1": ["ひっかく", "ふいうち"],
@@ -6713,6 +7369,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "510":               {"dex":  510,"name": "レパルダス", "nameEn": "Liepard",
+        "color": "紫",
         "types": ["あく"],
         "stats": { "atk": 187, "def": 106, "hp": 162 },
         "move1": ["バークアウト", "あまえる"],
@@ -6723,6 +7380,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "511":               {"dex":  511,"name": "ヤナップ", "nameEn": "Pansage",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 104, "def": 94, "hp": 137 },
         "move1": ["ひっかく", "つるのムチ"],
@@ -6733,6 +7391,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "512":               {"dex":  512,"name": "ヤナッキー", "nameEn": "Simisage",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 206, "def": 133, "hp": 181 },
         "move1": ["つるのムチ", "かみつく"],
@@ -6743,6 +7402,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "513":               {"dex":  513,"name": "バオップ", "nameEn": "Pansear",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 104, "def": 94, "hp": 137 },
         "move1": ["ひっかく", "ほのおのうず"],
@@ -6753,6 +7413,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "514":               {"dex":  514,"name": "バオッキー", "nameEn": "Simisear",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 206, "def": 133, "hp": 181 },
         "move1": ["ほのおのうず", "かみつく"],
@@ -6763,6 +7424,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "515":               {"dex":  515,"name": "ヒヤップ", "nameEn": "Panpour",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 104, "def": 94, "hp": 137 },
         "move1": ["ひっかく", "みずでっぽう"],
@@ -6773,6 +7435,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "516":               {"dex":  516,"name": "ヒヤッキー", "nameEn": "Simipour",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 206, "def": 133, "hp": 181 },
         "move1": ["かみつく", "みずでっぽう"],
@@ -6783,6 +7446,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "517":               {"dex":  517,"name": "ムンナ", "nameEn": "Munna",
+        "color": "桃",
         "types": ["エスパー"],
         "stats": { "atk": 111, "def": 92, "hp": 183 },
         "move1": ["チャージビーム", "しねんのずつき"],
@@ -6793,6 +7457,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "518":               {"dex":  518,"name": "ムシャーナ", "nameEn": "Musharna",
+        "color": "桃",
         "types": ["エスパー"],
         "stats": { "atk": 183, "def": 166, "hp": 253 },
         "move1": ["チャージビーム", "しねんのずつき"],
@@ -6803,6 +7468,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "519":               {"dex":  519,"name": "マメパト", "nameEn": "Pidove",
+        "color": "灰",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 98, "def": 80, "hp": 137 },
         "move1": ["でんこうせっか", "エアスラッシュ"],
@@ -6813,6 +7479,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "520":               {"dex":  520,"name": "ハトーボー", "nameEn": "Tranquill",
+        "color": "灰",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 144, "def": 107, "hp": 158 },
         "move1": ["エアスラッシュ", "はがねのつばさ"],
@@ -6823,6 +7490,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "521":               {"dex":  521,"name": "ケンホロウ", "nameEn": "Unfezant",
+        "color": "灰",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 226, "def": 146, "hp": 190 },
         "move1": ["エアスラッシュ", "はがねのつばさ"],
@@ -6833,6 +7501,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "522":               {"dex":  522,"name": "シママ", "nameEn": "Blitzle",
+        "color": "黒",
         "types": ["でんき"],
         "stats": { "atk": 118, "def": 64, "hp": 128 },
         "move1": ["でんこうせっか", "スパーク"],
@@ -6843,6 +7512,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "523":               {"dex":  523,"name": "ゼブライカ", "nameEn": "Zebstrika",
+        "color": "黒",
         "types": ["でんき"],
         "stats": { "atk": 211, "def": 136, "hp": 181 },
         "move1": ["けたぐり", "スパーク"],
@@ -6853,6 +7523,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "524":               {"dex":  524,"name": "ダンゴロ", "nameEn": "Roggenrola",
+        "color": "青",
         "types": ["いわ"],
         "stats": { "atk": 121, "def": 110, "hp": 146 },
         "move1": ["たいあたり", "うちおとす"],
@@ -6863,6 +7534,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "525":               {"dex":  525,"name": "ガントル", "nameEn": "Boldore",
+        "color": "青",
         "types": ["いわ"],
         "stats": { "atk": 174, "def": 143, "hp": 172 },
         "move1": ["どろかけ", "うちおとす"],
@@ -6873,6 +7545,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "526":               {"dex":  526,"name": "ギガイアス", "nameEn": "Gigalith",
+        "color": "青",
         "types": ["いわ"],
         "stats": { "atk": 226, "def": 201, "hp": 198 },
         "move1": ["ロックオン", "どろかけ", "うちおとす"],
@@ -6883,6 +7556,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "527":               {"dex":  527,"name": "コロモリ", "nameEn": "Woobat",
+        "color": "青",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 107, "def": 85, "hp": 163 },
         "move1": ["エアスラッシュ", "ねんりき"],
@@ -6893,6 +7567,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "528":               {"dex":  528,"name": "ココロモリ", "nameEn": "Swoobat",
+        "color": "青",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 161, "def": 119, "hp": 167 },
         "move1": ["エアスラッシュ", "ねんりき"],
@@ -6903,6 +7578,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "529":               {"dex":  529,"name": "モグリュー", "nameEn": "Drilbur",
+        "color": "灰",
         "types": ["じめん"],
         "stats": { "atk": 154, "def": 85, "hp": 155 },
         "move1": ["ひっかく", "どろかけ"],
@@ -6913,6 +7589,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "530":               {"dex":  530,"name": "ドリュウズ", "nameEn": "Excadrill",
+        "color": "灰",
         "types": ["じめん", "はがね"],
         "stats": { "atk": 255, "def": 129, "hp": 242 },
         "move1": ["どろかけ", "マッドショット", "メタルクロー"],
@@ -6923,6 +7600,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "530-mega":          {"dex":  530,"name": "メガドリュウズ", "nameEn": "Mega Excadrill",
+        "color": "灰",
         "types": ["じめん", "はがね"],
         "stats": { "atk": 322, "def": 184, "hp": 242 },
         "move1": ["どろかけ", "マッドショット", "メタルクロー"],
@@ -6933,6 +7611,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "531":               {"dex":  531,"name": "タブンネ", "nameEn": "Audino",
+        "color": "桃",
         "types": ["ノーマル"],
         "stats": { "atk": 114, "def": 163, "hp": 230 },
         "move1": ["はたく", "チャージビーム", "しねんのずつき"],
@@ -6943,6 +7622,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "531-mega":          {"dex":  531,"name": "メガタブンネ", "nameEn": "Mega Audino",
+        "color": "白",
         "types": ["ノーマル", "フェアリー"],
         "stats": { "atk": 147, "def": 239, "hp": 230 },
         "move1": ["はたく", "チャージビーム", "しねんのずつき"],
@@ -6953,6 +7633,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "532":               {"dex":  532,"name": "ドッコラー", "nameEn": "Timburr",
+        "color": "灰",
         "types": ["かくとう"],
         "stats": { "atk": 134, "def": 87, "hp": 181 },
         "move1": ["はたく", "けたぐり"],
@@ -6963,6 +7644,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "533":               {"dex":  533,"name": "ドテッコツ", "nameEn": "Gurdurr",
+        "color": "灰",
         "types": ["かくとう"],
         "stats": { "atk": 180, "def": 134, "hp": 198 },
         "move1": ["けたぐり", "どくづき"],
@@ -6973,6 +7655,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "534":               {"dex":  534,"name": "ローブシン", "nameEn": "Conkeldurr",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 243, "def": 158, "hp": 233 },
         "move1": ["カウンター", "はっけい", "どくづき"],
@@ -6983,6 +7666,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "535":               {"dex":  535,"name": "オタマロ", "nameEn": "Tympole",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 98, "def": 78, "hp": 137 },
         "move1": ["マッドショット", "あわ"],
@@ -6993,6 +7677,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "536":               {"dex":  536,"name": "ガマガル", "nameEn": "Palpitoad",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 128, "def": 109, "hp": 181 },
         "move1": ["マッドショット", "あわ"],
@@ -7003,6 +7688,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "537":               {"dex":  537,"name": "ガマゲロゲ", "nameEn": "Seismitoad",
+        "color": "青",
         "types": ["みず", "じめん"],
         "stats": { "atk": 188, "def": 150, "hp": 233 },
         "move1": ["マッドショット", "あわ"],
@@ -7013,6 +7699,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "538":               {"dex":  538,"name": "ナゲキ", "nameEn": "Throh",
+        "color": "赤",
         "types": ["かくとう"],
         "stats": { "atk": 172, "def": 160, "hp": 260 },
         "move1": ["けたぐり", "しねんのずつき"],
@@ -7023,6 +7710,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "539":               {"dex":  539,"name": "ダゲキ", "nameEn": "Sawk",
+        "color": "青",
         "types": ["かくとう"],
         "stats": { "atk": 231, "def": 153, "hp": 181 },
         "move1": ["けたぐり", "どくづき"],
@@ -7033,6 +7721,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "540":               {"dex":  540,"name": "クルミル", "nameEn": "Sewaddle",
+        "color": "黄",
         "types": ["むし", "くさ"],
         "stats": { "atk": 96, "def": 124, "hp": 128 },
         "move1": ["むしのていこう", "むしくい"],
@@ -7043,6 +7732,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "541":               {"dex":  541,"name": "クルマユ", "nameEn": "Swadloon",
+        "color": "緑",
         "types": ["むし", "くさ"],
         "stats": { "atk": 115, "def": 162, "hp": 146 },
         "move1": ["むしのていこう", "むしくい"],
@@ -7053,6 +7743,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "542":               {"dex":  542,"name": "ハハコモリ", "nameEn": "Leavanny",
+        "color": "黄",
         "types": ["むし", "くさ"],
         "stats": { "atk": 205, "def": 165, "hp": 181 },
         "move1": ["むしくい", "はっぱカッター"],
@@ -7063,6 +7754,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "543":               {"dex":  543,"name": "フシデ", "nameEn": "Venipede",
+        "color": "赤",
         "types": ["むし", "どく"],
         "stats": { "atk": 83, "def": 99, "hp": 102 },
         "move1": ["どくばり", "むしくい"],
@@ -7073,6 +7765,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "544":               {"dex":  544,"name": "ホイーガ", "nameEn": "Whirlipede",
+        "color": "灰",
         "types": ["むし", "どく"],
         "stats": { "atk": 100, "def": 173, "hp": 120 },
         "move1": ["どくばり", "むしくい"],
@@ -7083,6 +7776,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "545":               {"dex":  545,"name": "ペンドラー", "nameEn": "Scolipede",
+        "color": "赤",
         "types": ["むし", "どく"],
         "stats": { "atk": 203, "def": 175, "hp": 155 },
         "move1": ["どくづき", "どくばり", "むしくい"],
@@ -7093,6 +7787,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "545-mega":          {"dex":  545,"name": "メガペンドラー", "nameEn": "Mega Scolipede",
+        "color": "紫",
         "types": ["むし", "どく"],
         "stats": { "atk": 257, "def": 254, "hp": 155 },
         "move1": ["どくづき", "どくばり", "むしくい"],
@@ -7103,6 +7798,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "546":               {"dex":  546,"name": "モンメン", "nameEn": "Cottonee",
+        "color": "緑",
         "types": ["くさ", "フェアリー"],
         "stats": { "atk": 71, "def": 111, "hp": 120 },
         "move1": ["はっぱカッター", "あまえる"],
@@ -7113,6 +7809,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "547":               {"dex":  547,"name": "エルフーン", "nameEn": "Whimsicott",
+        "color": "緑",
         "types": ["くさ", "フェアリー"],
         "stats": { "atk": 164, "def": 176, "hp": 155 },
         "move1": ["はっぱカッター", "あまえる", "ようせいのかぜ"],
@@ -7123,6 +7820,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "548":               {"dex":  548,"name": "チュリネ", "nameEn": "Petilil",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 119, "def": 91, "hp": 128 },
         "move1": ["めざめるパワー", "あまえる"],
@@ -7133,6 +7831,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "549":               {"dex":  549,"name": "ドレディア", "nameEn": "Lilligant",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 214, "def": 155, "hp": 172 },
         "move1": ["めざめるパワー", "マジカルリーフ", "あまえる"],
@@ -7143,6 +7842,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "549-hisuian":       {"dex":  549,"name": "ドレディア(ヒスイ)", "nameEn": "Lilligant (Hisuian)",
+        "color": "緑",
         "types": ["くさ", "かくとう"],
         "stats": { "atk": 208, "def": 159, "hp": 172 },
         "move1": ["マジカルリーフ", "タネマシンガン"],
@@ -7153,6 +7853,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "550-red":           {"dex":  550,"name": "バスラオ(あかすじ)", "nameEn": "Basculin (Red Striped)",
+        "color": "緑",
         "types": ["みず"],
         "stats": { "atk": 189, "def": 129, "hp": 172 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -7163,6 +7864,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "550-blue":          {"dex":  550,"name": "バスラオ(あおすじ)", "nameEn": "Basculin (Blue Striped)",
+        "color": "緑",
         "types": ["みず"],
         "stats": { "atk": 189, "def": 129, "hp": 172 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -7173,6 +7875,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "550-white":         {"dex":  550,"name": "バスラオ(しろすじ)", "nameEn": "Basculin (White Striped)",
+        "color": "緑",
         "types": ["みず"],
         "stats": { "atk": 189, "def": 129, "hp": 172 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -7183,6 +7886,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "551":               {"dex":  551,"name": "メグロコ", "nameEn": "Sandile",
+        "color": "茶",
         "types": ["じめん", "あく"],
         "stats": { "atk": 132, "def": 69, "hp": 137 },
         "move1": ["どろかけ", "かみつく"],
@@ -7193,6 +7897,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "552":               {"dex":  552,"name": "ワルビル", "nameEn": "Krokorok",
+        "color": "茶",
         "types": ["じめん", "あく"],
         "stats": { "atk": 155, "def": 90, "hp": 155 },
         "move1": ["どろかけ", "かみつく"],
@@ -7203,6 +7908,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "553":               {"dex":  553,"name": "ワルビアル", "nameEn": "Krookodile",
+        "color": "赤",
         "types": ["じめん", "あく"],
         "stats": { "atk": 229, "def": 158, "hp": 216 },
         "move1": ["どろかけ", "バークアウト"],
@@ -7213,6 +7919,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "554":               {"dex":  554,"name": "ダルマッカ", "nameEn": "Darumaka",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 153, "def": 86, "hp": 172 },
         "move1": ["たいあたり", "ほのおのキバ"],
@@ -7223,6 +7930,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "554-galarian":      {"dex":  554,"name": "ダルマッカ(ガラル)", "nameEn": "Darumaka (Galarian)",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 153, "def": 86, "hp": 172 },
         "move1": ["たいあたり", "こおりのキバ"],
@@ -7233,6 +7941,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "555":               {"dex":  555,"name": "ヒヒダルマ", "nameEn": "Darmanitan",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 263, "def": 114, "hp": 233 },
         "move1": ["たいあたり", "ほのおのキバ", "やきつくす"],
@@ -7243,6 +7952,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "555-zen":           {"dex":  555,"name": "ヒヒダルマ(ダルマ)", "nameEn": "Darmanitan (Zen)",
+        "color": "青",
         "types": ["ほのお", "エスパー"],
         "stats": { "atk": 243, "def": 202, "hp": 233 },
         "move1": [],
@@ -7253,6 +7963,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "555-galarian":      {"dex":  555,"name": "ヒヒダルマ(ガラル)", "nameEn": "Darmanitan (Galarian)",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 263, "def": 114, "hp": 233 },
         "move1": ["たいあたり", "こおりのキバ"],
@@ -7263,6 +7974,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "555-galarian-zen":  {"dex":  555,"name": "ヒヒダルマ(ガラル・ダルマ)", "nameEn": "Darmanitan (Galarian Zen)",
+        "color": "白",
         "types": ["こおり", "ほのお"],
         "stats": { "atk": 323, "def": 123, "hp": 233 },
         "move1": [],
@@ -7273,6 +7985,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "556":               {"dex":  556,"name": "マラカッチ", "nameEn": "Maractus",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 201, "def": 130, "hp": 181 },
         "move1": ["どくづき", "タネマシンガン"],
@@ -7283,6 +7996,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "557":               {"dex":  557,"name": "イシズマイ", "nameEn": "Dwebble",
+        "color": "赤",
         "types": ["むし", "いわ"],
         "stats": { "atk": 118, "def": 128, "hp": 137 },
         "move1": ["いあいぎり", "うちおとす"],
@@ -7293,6 +8007,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "558":               {"dex":  558,"name": "イワパレス", "nameEn": "Crustle",
+        "color": "赤",
         "types": ["むし", "いわ"],
         "stats": { "atk": 188, "def": 200, "hp": 172 },
         "move1": ["うちおとす", "れんぞくぎり"],
@@ -7303,6 +8018,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "559":               {"dex":  559,"name": "ズルッグ", "nameEn": "Scraggy",
+        "color": "黄",
         "types": ["あく", "かくとう"],
         "stats": { "atk": 132, "def": 132, "hp": 137 },
         "move1": ["いわくだき", "だましうち"],
@@ -7313,6 +8029,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "560":               {"dex":  560,"name": "ズルズキン", "nameEn": "Scrafty",
+        "color": "赤",
         "types": ["あく", "かくとう"],
         "stats": { "atk": 163, "def": 222, "hp": 163 },
         "move1": ["カウンター", "バークアウト"],
@@ -7323,6 +8040,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "560-mega":          {"dex":  560,"name": "メガズルズキン", "nameEn": "Mega Scrafty",
+        "color": "茶",
         "types": ["あく", "かくとう"],
         "stats": { "atk": 238, "def": 266, "hp": 163 },
         "move1": ["カウンター", "バークアウト"],
@@ -7333,6 +8051,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "561":               {"dex":  561,"name": "シンボラー", "nameEn": "Sigilyph",
+        "color": "黒",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 204, "def": 167, "hp": 176 },
         "move1": ["エアスラッシュ", "しねんのずつき"],
@@ -7343,6 +8062,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "562":               {"dex":  562,"name": "デスマス", "nameEn": "Yamask",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 95, "def": 141, "hp": 116 },
         "move1": ["おどろかす", "しねんのずつき"],
@@ -7353,6 +8073,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "562-galarian":      {"dex":  562,"name": "デスマス(ガラル)", "nameEn": "Yamask (Galarian)",
+        "color": "黒",
         "types": ["じめん", "ゴースト"],
         "stats": { "atk": 95, "def": 141, "hp": 116 },
         "move1": ["おどろかす"],
@@ -7363,6 +8084,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "563":               {"dex":  563,"name": "デスカーン", "nameEn": "Cofagrigus",
+        "color": "黄",
         "types": ["ゴースト"],
         "stats": { "atk": 163, "def": 237, "hp": 151 },
         "move1": ["おどろかす", "シャドークロー", "しねんのずつき"],
@@ -7373,6 +8095,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "564":               {"dex":  564,"name": "プロトーガ", "nameEn": "Tirtouga",
+        "color": "青",
         "types": ["みず", "いわ"],
         "stats": { "atk": 134, "def": 146, "hp": 144 },
         "move1": ["みずでっぽう", "かみつく"],
@@ -7383,6 +8106,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "565":               {"dex":  565,"name": "アバゴーラ", "nameEn": "Carracosta",
+        "color": "青",
         "types": ["みず", "いわ"],
         "stats": { "atk": 192, "def": 197, "hp": 179 },
         "move1": ["けたぐり", "いわおとし", "みずでっぽう"],
@@ -7393,6 +8117,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "566":               {"dex":  566,"name": "アーケン", "nameEn": "Archen",
+        "color": "黄",
         "types": ["いわ", "ひこう"],
         "stats": { "atk": 213, "def": 89, "hp": 146 },
         "move1": ["でんこうせっか", "つばさでうつ"],
@@ -7403,6 +8128,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "567":               {"dex":  567,"name": "アーケオス", "nameEn": "Archeops",
+        "color": "黄",
         "types": ["いわ", "ひこう"],
         "stats": { "atk": 292, "def": 139, "hp": 181 },
         "move1": ["つばさでうつ", "はがねのつばさ"],
@@ -7413,6 +8139,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "568":               {"dex":  568,"name": "ヤブクロン", "nameEn": "Trubbish",
+        "color": "緑",
         "types": ["どく"],
         "stats": { "atk": 96, "def": 122, "hp": 137 },
         "move1": ["はたく", "とっしん"],
@@ -7423,6 +8150,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "569":               {"dex":  569,"name": "ダストダス", "nameEn": "Garbodor",
+        "color": "緑",
         "types": ["どく"],
         "stats": { "atk": 181, "def": 164, "hp": 190 },
         "move1": ["とっしん", "まとわりつく"],
@@ -7433,6 +8161,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "570":               {"dex":  570,"name": "ゾロア", "nameEn": "Zorua",
+        "color": "灰",
         "types": ["あく"],
         "stats": { "atk": 153, "def": 78, "hp": 120 },
         "move1": ["ひっかく", "だましうち"],
@@ -7443,6 +8172,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "570-hisuian":       {"dex":  570,"name": "ゾロア(ヒスイ)", "nameEn": "Zorua (Hisuian)",
+        "color": "灰",
         "types": ["ノーマル", "ゴースト"],
         "stats": { "atk": 162, "def": 79, "hp": 111 },
         "move1": ["ひっかく", "バークアウト"],
@@ -7453,6 +8183,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "571":               {"dex":  571,"name": "ゾロアーク", "nameEn": "Zoroark",
+        "color": "灰",
         "types": ["あく"],
         "stats": { "atk": 250, "def": 127, "hp": 155 },
         "move1": ["シャドークロー", "バークアウト"],
@@ -7463,6 +8194,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "571-hisuian":       {"dex":  571,"name": "ゾロアーク(ヒスイ)", "nameEn": "Zoroark (Hisuian)",
+        "color": "灰",
         "types": ["ノーマル", "ゴースト"],
         "stats": { "atk": 261, "def": 128, "hp": 146 },
         "move1": ["シャドークロー", "バークアウト"],
@@ -7473,6 +8205,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "572":               {"dex":  572,"name": "チラーミィ", "nameEn": "Minccino",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 98, "def": 80, "hp": 146 },
         "move1": ["はたく", "あまえる"],
@@ -7483,6 +8216,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "573":               {"dex":  573,"name": "チラチーノ", "nameEn": "Cinccino",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 198, "def": 130, "hp": 181 },
         "move1": ["はたく", "あまえる"],
@@ -7493,6 +8227,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "574":               {"dex":  574,"name": "ゴチム", "nameEn": "Gothita",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 98, "def": 112, "hp": 128 },
         "move1": ["はたく", "ねんりき"],
@@ -7503,6 +8238,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "575":               {"dex":  575,"name": "ゴチミル", "nameEn": "Gothorita",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 137, "def": 153, "hp": 155 },
         "move1": ["はたく", "ねんりき"],
@@ -7513,6 +8249,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "576":               {"dex":  576,"name": "ゴチルゼル", "nameEn": "Gothitelle",
+        "color": "紫",
         "types": ["エスパー"],
         "stats": { "atk": 176, "def": 205, "hp": 172 },
         "move1": ["ねんりき", "あまえる"],
@@ -7523,6 +8260,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "577":               {"dex":  577,"name": "ユニラン", "nameEn": "Solosis",
+        "color": "緑",
         "types": ["エスパー"],
         "stats": { "atk": 170, "def": 83, "hp": 128 },
         "move1": ["めざめるパワー", "しねんのずつき"],
@@ -7533,6 +8271,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "578":               {"dex":  578,"name": "ダブラン", "nameEn": "Duosion",
+        "color": "緑",
         "types": ["エスパー"],
         "stats": { "atk": 208, "def": 103, "hp": 163 },
         "move1": ["めざめるパワー", "しねんのずつき"],
@@ -7543,6 +8282,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "579":               {"dex":  579,"name": "ランクルス", "nameEn": "Reuniclus",
+        "color": "緑",
         "types": ["エスパー"],
         "stats": { "atk": 214, "def": 148, "hp": 242 },
         "move1": ["めざめるパワー", "しねんのずつき"],
@@ -7553,6 +8293,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "580":               {"dex":  580,"name": "コアルヒー", "nameEn": "Ducklett",
+        "color": "青",
         "types": ["みず", "ひこう"],
         "stats": { "atk": 84, "def": 96, "hp": 158 },
         "move1": ["つばさでうつ", "みずでっぽう"],
@@ -7563,6 +8304,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "581":               {"dex":  581,"name": "スワンナ", "nameEn": "Swanna",
+        "color": "白",
         "types": ["みず", "ひこう"],
         "stats": { "atk": 182, "def": 132, "hp": 181 },
         "move1": ["エアスラッシュ", "かぜおこし", "みずでっぽう"],
@@ -7573,6 +8315,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "582":               {"dex":  582,"name": "バニプッチ", "nameEn": "Vanillite",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 118, "def": 106, "hp": 113 },
         "move1": ["おどろかす", "こなゆき"],
@@ -7583,6 +8326,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "583":               {"dex":  583,"name": "バニリッチ", "nameEn": "Vanillish",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 151, "def": 138, "hp": 139 },
         "move1": ["おどろかす", "こおりのいぶき"],
@@ -7593,6 +8337,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "584":               {"dex":  584,"name": "バイバニラ", "nameEn": "Vanilluxe",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 218, "def": 184, "hp": 174 },
         "move1": ["おどろかす", "こおりのいぶき"],
@@ -7603,6 +8348,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "585-spring":        {"dex":  585,"name": "シキジカ(春)", "nameEn": "Deerling (Spring)",
+        "color": "桃",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 115, "def": 100, "hp": 155 },
         "move1": ["たいあたり", "とっしん"],
@@ -7613,6 +8359,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "585-summer":        {"dex":  585,"name": "シキジカ(夏)", "nameEn": "Deerling (Summer)",
+        "color": "緑",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 115, "def": 100, "hp": 155 },
         "move1": ["たいあたり", "とっしん"],
@@ -7623,6 +8370,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "585-autumn":        {"dex":  585,"name": "シキジカ(秋)", "nameEn": "Deerling (Autumn)",
+        "color": "赤",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 115, "def": 100, "hp": 155 },
         "move1": ["たいあたり", "とっしん"],
@@ -7633,6 +8381,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "585-winter":        {"dex":  585,"name": "シキジカ(冬)", "nameEn": "Deerling (Winter)",
+        "color": "茶",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 115, "def": 100, "hp": 155 },
         "move1": ["たいあたり", "とっしん"],
@@ -7643,6 +8392,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "586-spring":        {"dex":  586,"name": "メブキジカ(春)", "nameEn": "Sawsbuck (Spring)",
+        "color": "茶",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 198, "def": 146, "hp": 190 },
         "move1": ["とっしん", "だましうち"],
@@ -7653,6 +8403,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "586-summer":        {"dex":  586,"name": "メブキジカ(夏)", "nameEn": "Sawsbuck (Summer)",
+        "color": "茶",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 198, "def": 146, "hp": 190 },
         "move1": ["とっしん", "だましうち"],
@@ -7663,6 +8414,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "586-autumn":        {"dex":  586,"name": "メブキジカ(秋)", "nameEn": "Sawsbuck (Autumn)",
+        "color": "茶",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 198, "def": 146, "hp": 190 },
         "move1": ["とっしん", "だましうち"],
@@ -7673,6 +8425,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "586-winter":        {"dex":  586,"name": "メブキジカ(冬)", "nameEn": "Sawsbuck (Winter)",
+        "color": "茶",
         "types": ["ノーマル", "くさ"],
         "stats": { "atk": 198, "def": 146, "hp": 190 },
         "move1": ["とっしん", "だましうち"],
@@ -7683,6 +8436,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "587":               {"dex":  587,"name": "エモンガ", "nameEn": "Emolga",
+        "color": "白",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 158, "def": 127, "hp": 146 },
         "move1": ["でんこうせっか", "でんきショック"],
@@ -7693,6 +8447,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "588":               {"dex":  588,"name": "カブルモ", "nameEn": "Karrablast",
+        "color": "青",
         "types": ["むし"],
         "stats": { "atk": 137, "def": 87, "hp": 137 },
         "move1": ["つつく", "れんぞくぎり"],
@@ -7703,6 +8458,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "589":               {"dex":  589,"name": "シュバルゴ", "nameEn": "Escavalier",
+        "color": "灰",
         "types": ["むし", "はがね"],
         "stats": { "atk": 223, "def": 187, "hp": 172 },
         "move1": ["カウンター", "むしくい"],
@@ -7713,6 +8469,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "590":               {"dex":  590,"name": "タマゲタケ", "nameEn": "Foongus",
+        "color": "白",
         "types": ["くさ", "どく"],
         "stats": { "atk": 97, "def": 91, "hp": 170 },
         "move1": ["おどろかす", "だましうち"],
@@ -7723,6 +8480,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "591":               {"dex":  591,"name": "モロバレル", "nameEn": "Amoonguss",
+        "color": "白",
         "types": ["くさ", "どく"],
         "stats": { "atk": 155, "def": 139, "hp": 249 },
         "move1": ["おどろかす", "だましうち"],
@@ -7733,6 +8491,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "592-male":          {"dex":  592,"name": "プルリル(オス)", "nameEn": "Frillish (Male)",
+        "color": "白",
         "types": ["みず", "ゴースト"],
         "stats": { "atk": 115, "def": 134, "hp": 146 },
         "move1": ["たたりめ", "あわ"],
@@ -7743,6 +8502,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "592-female":        {"dex":  592,"name": "プルリル(メス)", "nameEn": "Frillish (Female)",
+        "color": "白",
         "types": ["みず", "ゴースト"],
         "stats": { "atk": 115, "def": 134, "hp": 146 },
         "move1": ["たたりめ", "あわ"],
@@ -7753,6 +8513,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "593-male":          {"dex":  593,"name": "ブルンゲル(オス)", "nameEn": "Jellicent (Male)",
+        "color": "白",
         "types": ["みず", "ゴースト"],
         "stats": { "atk": 159, "def": 178, "hp": 225 },
         "move1": ["たたりめ", "あわ"],
@@ -7763,6 +8524,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "593-female":        {"dex":  593,"name": "ブルンゲル(メス)", "nameEn": "Jellicent (Female)",
+        "color": "白",
         "types": ["みず", "ゴースト"],
         "stats": { "atk": 159, "def": 178, "hp": 225 },
         "move1": ["たたりめ", "あわ"],
@@ -7773,6 +8535,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "594":               {"dex":  594,"name": "ママンボウ", "nameEn": "Alomomola",
+        "color": "桃",
         "types": ["みず"],
         "stats": { "atk": 138, "def": 131, "hp": 338 },
         "move1": ["めざめるパワー", "たきのぼり"],
@@ -7783,6 +8546,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "595":               {"dex":  595,"name": "バチュル", "nameEn": "Joltik",
+        "color": "黄",
         "types": ["むし", "でんき"],
         "stats": { "atk": 110, "def": 98, "hp": 137 },
         "move1": ["チャージビーム", "ふいうち"],
@@ -7793,6 +8557,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "596":               {"dex":  596,"name": "デンチュラ", "nameEn": "Galvantula",
+        "color": "黄",
         "types": ["むし", "でんき"],
         "stats": { "atk": 201, "def": 128, "hp": 172 },
         "move1": ["れんぞくぎり", "ボルトチェンジ"],
@@ -7803,6 +8568,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "597":               {"dex":  597,"name": "テッシード", "nameEn": "Ferroseed",
+        "color": "灰",
         "types": ["くさ", "はがね"],
         "stats": { "atk": 82, "def": 155, "hp": 127 },
         "move1": ["たいあたり", "メタルクロー"],
@@ -7813,6 +8579,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "598":               {"dex":  598,"name": "ナットレイ", "nameEn": "Ferrothorn",
+        "color": "灰",
         "types": ["くさ", "はがね"],
         "stats": { "atk": 158, "def": 223, "hp": 179 },
         "move1": ["メタルクロー", "タネマシンガン"],
@@ -7823,6 +8590,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "599":               {"dex":  599,"name": "ギアル", "nameEn": "Klink",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 98, "def": 121, "hp": 120 },
         "move1": ["きんぞくおん", "チャージビーム", "ボルトチェンジ"],
@@ -7833,6 +8601,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "600":               {"dex":  600,"name": "ギギアル", "nameEn": "Klang",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 150, "def": 174, "hp": 155 },
         "move1": ["きんぞくおん", "チャージビーム", "でんきショック"],
@@ -7843,6 +8612,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "601":               {"dex":  601,"name": "ギギギアル", "nameEn": "Klinklang",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 199, "def": 214, "hp": 155 },
         "move1": ["きんぞくおん", "チャージビーム", "でんきショック"],
@@ -7853,6 +8623,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "602":               {"dex":  602,"name": "シビシラス", "nameEn": "Tynamo",
+        "color": "白",
         "types": ["でんき"],
         "stats": { "atk": 105, "def": 78, "hp": 111 },
         "move1": ["たいあたり", "スパーク"],
@@ -7863,6 +8634,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "603":               {"dex":  603,"name": "シビビール", "nameEn": "Eelektrik",
+        "color": "青",
         "types": ["でんき"],
         "stats": { "atk": 156, "def": 130, "hp": 163 },
         "move1": ["ようかいえき", "スパーク", "ボルトチェンジ"],
@@ -7873,6 +8645,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "604":               {"dex":  604,"name": "シビルドン", "nameEn": "Eelektross",
+        "color": "青",
         "types": ["でんき"],
         "stats": { "atk": 217, "def": 152, "hp": 198 },
         "move1": ["ようかいえき", "スパーク"],
@@ -7883,6 +8656,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "604-mega":          {"dex":  604,"name": "メガシビルドン", "nameEn": "Mega Eelektross",
+        "color": "青",
         "types": ["でんき"],
         "stats": { "atk": 291, "def": 175, "hp": 198 },
         "move1": ["ようかいえき", "スパーク"],
@@ -7893,6 +8667,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "605":               {"dex":  605,"name": "リグレー", "nameEn": "Elgyem",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 148, "def": 100, "hp": 146 },
         "move1": ["おどろかす", "ねんりき"],
@@ -7903,6 +8678,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "606":               {"dex":  606,"name": "オーベム", "nameEn": "Beheeyem",
+        "color": "茶",
         "types": ["エスパー"],
         "stats": { "atk": 221, "def": 163, "hp": 181 },
         "move1": ["おどろかす", "ねんりき"],
@@ -7913,6 +8689,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "607":               {"dex":  607,"name": "ヒトモシ", "nameEn": "Litwick",
+        "color": "白",
         "types": ["ゴースト", "ほのお"],
         "stats": { "atk": 108, "def": 98, "hp": 137 },
         "move1": ["おどろかす", "ひのこ"],
@@ -7923,6 +8700,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "608":               {"dex":  608,"name": "ランプラー", "nameEn": "Lampent",
+        "color": "黒",
         "types": ["ゴースト", "ほのお"],
         "stats": { "atk": 169, "def": 115, "hp": 155 },
         "move1": ["おどろかす", "ひのこ"],
@@ -7933,6 +8711,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "609":               {"dex":  609,"name": "シャンデラ", "nameEn": "Chandelure",
+        "color": "黒",
         "types": ["ゴースト", "ほのお"],
         "stats": { "atk": 271, "def": 182, "hp": 155 },
         "move1": ["たたりめ", "おどろかす", "ほのおのうず", "やきつくす"],
@@ -7943,6 +8722,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "609-mega":          {"dex":  609,"name": "メガシャンデラ", "nameEn": "Mega Chandelure",
+        "color": "黒",
         "types": ["ゴースト", "ほのお"],
         "stats": { "atk": 335, "def": 227, "hp": 155 },
         "move1": ["たたりめ", "おどろかす", "ほのおのうず", "やきつくす"],
@@ -7953,6 +8733,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "610":               {"dex":  610,"name": "キバゴ", "nameEn": "Axew",
+        "color": "緑",
         "types": ["ドラゴン"],
         "stats": { "atk": 154, "def": 101, "hp": 130 },
         "move1": ["ひっかく", "アイアンテール"],
@@ -7963,6 +8744,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "611":               {"dex":  611,"name": "オノンド", "nameEn": "Fraxure",
+        "color": "緑",
         "types": ["ドラゴン"],
         "stats": { "atk": 212, "def": 123, "hp": 165 },
         "move1": ["アイアンテール", "ドラゴンテール"],
@@ -7973,6 +8755,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "612":               {"dex":  612,"name": "オノノクス", "nameEn": "Haxorus",
+        "color": "黄",
         "types": ["ドラゴン"],
         "stats": { "atk": 284, "def": 172, "hp": 183 },
         "move1": ["カウンター", "ドラゴンテール"],
@@ -7983,6 +8766,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "613":               {"dex":  613,"name": "クマシュン", "nameEn": "Cubchoo",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 128, "def": 74, "hp": 146 },
         "move1": ["こなゆき", "あまえる"],
@@ -7993,6 +8777,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "614":               {"dex":  614,"name": "ツンベアー", "nameEn": "Beartic",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 233, "def": 152, "hp": 216 },
         "move1": ["こなゆき", "あまえる"],
@@ -8003,6 +8788,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "615":               {"dex":  615,"name": "フリージオ", "nameEn": "Cryogonal",
+        "color": "青",
         "types": ["こおり"],
         "stats": { "atk": 190, "def": 218, "hp": 190 },
         "move1": ["こおりのつぶて", "こおりのいぶき"],
@@ -8013,6 +8799,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "616":               {"dex":  616,"name": "チョボマキ", "nameEn": "Shelmet",
+        "color": "赤",
         "types": ["むし"],
         "stats": { "atk": 72, "def": 140, "hp": 137 },
         "move1": ["ようかいえき", "まとわりつく"],
@@ -8023,6 +8810,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "617":               {"dex":  617,"name": "アギルダー", "nameEn": "Accelgor",
+        "color": "赤",
         "types": ["むし"],
         "stats": { "atk": 220, "def": 120, "hp": 190 },
         "move1": ["ようかいえき", "まとわりつく", "みずしゅりけん"],
@@ -8033,6 +8821,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "618":               {"dex":  618,"name": "マッギョ", "nameEn": "Stunfisk",
+        "color": "茶",
         "types": ["じめん", "でんき"],
         "stats": { "atk": 144, "def": 171, "hp": 240 },
         "move1": ["マッドショット", "でんきショック"],
@@ -8043,6 +8832,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "618-galarian":      {"dex":  618,"name": "マッギョ(ガラル)", "nameEn": "Stunfisk (Galarian)",
+        "color": "緑",
         "types": ["じめん", "はがね"],
         "stats": { "atk": 144, "def": 171, "hp": 240 },
         "move1": ["マッドショット", "メタルクロー"],
@@ -8053,6 +8843,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "619":               {"dex":  619,"name": "コジョフー", "nameEn": "Mienfoo",
+        "color": "黄",
         "types": ["かくとう"],
         "stats": { "atk": 160, "def": 98, "hp": 128 },
         "move1": ["はたく", "けたぐり"],
@@ -8063,6 +8854,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "620":               {"dex":  620,"name": "コジョンド", "nameEn": "Mienshao",
+        "color": "紫",
         "types": ["かくとう"],
         "stats": { "atk": 258, "def": 127, "hp": 163 },
         "move1": ["けたぐり", "はっけい", "どくづき"],
@@ -8073,6 +8865,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "621":               {"dex":  621,"name": "クリムガン", "nameEn": "Druddigon",
+        "color": "赤",
         "types": ["ドラゴン"],
         "stats": { "atk": 213, "def": 170, "hp": 184 },
         "move1": ["ドラゴンテール", "かみつく"],
@@ -8083,6 +8876,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "622":               {"dex":  622,"name": "ゴビット", "nameEn": "Golett",
+        "color": "緑",
         "types": ["じめん", "ゴースト"],
         "stats": { "atk": 127, "def": 92, "hp": 153 },
         "move1": ["どろかけ", "おどろかす"],
@@ -8093,6 +8887,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "623":               {"dex":  623,"name": "ゴルーグ", "nameEn": "Golurk",
+        "color": "緑",
         "types": ["じめん", "ゴースト"],
         "stats": { "atk": 222, "def": 154, "hp": 205 },
         "move1": ["どろかけ", "おどろかす"],
@@ -8103,6 +8898,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "623-mega":          {"dex":  623,"name": "メガゴルーグ", "nameEn": "Mega Golurk",
+        "color": "緑",
         "types": ["じめん", "ゴースト"],
         "stats": { "atk": 284, "def": 202, "hp": 205 },
         "move1": ["どろかけ", "おどろかす"],
@@ -8113,6 +8909,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "624":               {"dex":  624,"name": "コマタナ", "nameEn": "Pawniard",
+        "color": "赤",
         "types": ["あく", "はがね"],
         "stats": { "atk": 154, "def": 114, "hp": 128 },
         "move1": ["ひっかく", "れんぞくぎり"],
@@ -8123,6 +8920,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "625":               {"dex":  625,"name": "キリキザン", "nameEn": "Bisharp",
+        "color": "赤",
         "types": ["あく", "はがね"],
         "stats": { "atk": 232, "def": 176, "hp": 163 },
         "move1": ["メタルクロー", "バークアウト"],
@@ -8133,6 +8931,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "626":               {"dex":  626,"name": "バッフロン", "nameEn": "Bouffalant",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 195, "def": 182, "hp": 216 },
         "move1": ["マッドショット", "しねんのずつき"],
@@ -8143,6 +8942,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "627":               {"dex":  627,"name": "ワシボン", "nameEn": "Rufflet",
+        "color": "白",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 150, "def": 97, "hp": 172 },
         "move1": ["つつく", "つばさでうつ"],
@@ -8153,6 +8953,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "628":               {"dex":  628,"name": "ウォーグル", "nameEn": "Braviary",
+        "color": "赤",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 232, "def": 152, "hp": 225 },
         "move1": ["エアスラッシュ", "はがねのつばさ"],
@@ -8163,6 +8964,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "628-hisuian":       {"dex":  628,"name": "ウォーグル(ヒスイ)", "nameEn": "Braviary (Hisuian)",
+        "color": "白",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 213, "def": 137, "hp": 242 },
         "move1": ["エアスラッシュ", "しねんのずつき"],
@@ -8173,6 +8975,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "629":               {"dex":  629,"name": "バルチャイ", "nameEn": "Vullaby",
+        "color": "茶",
         "types": ["あく", "ひこう"],
         "stats": { "atk": 105, "def": 139, "hp": 172 },
         "move1": ["エアスラッシュ", "だましうち"],
@@ -8183,6 +8986,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "630":               {"dex":  630,"name": "バルジーナ", "nameEn": "Mandibuzz",
+        "color": "茶",
         "types": ["あく", "ひこう"],
         "stats": { "atk": 129, "def": 205, "hp": 242 },
         "move1": ["エアスラッシュ", "バークアウト"],
@@ -8193,6 +8997,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "631":               {"dex":  631,"name": "クイタラン", "nameEn": "Heatmor",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 204, "def": 129, "hp": 198 },
         "move1": ["したでなめる", "ほのおのうず"],
@@ -8203,6 +9008,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "632":               {"dex":  632,"name": "アイアント", "nameEn": "Durant",
+        "color": "灰",
         "types": ["むし", "はがね"],
         "stats": { "atk": 217, "def": 188, "hp": 151 },
         "move1": ["むしくい", "メタルクロー"],
@@ -8213,6 +9019,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "633":               {"dex":  633,"name": "モノズ", "nameEn": "Deino",
+        "color": "青",
         "types": ["あく", "ドラゴン"],
         "stats": { "atk": 116, "def": 93, "hp": 141 },
         "move1": ["たいあたり", "りゅうのいぶき"],
@@ -8223,6 +9030,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "634":               {"dex":  634,"name": "ジヘッド", "nameEn": "Zweilous",
+        "color": "青",
         "types": ["あく", "ドラゴン"],
         "stats": { "atk": 159, "def": 135, "hp": 176 },
         "move1": ["りゅうのいぶき", "かみつく"],
@@ -8233,6 +9041,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "635":               {"dex":  635,"name": "サザンドラ", "nameEn": "Hydreigon",
+        "color": "青",
         "types": ["あく", "ドラゴン"],
         "stats": { "atk": 256, "def": 188, "hp": 211 },
         "move1": ["りゅうのいぶき", "かみつく"],
@@ -8243,6 +9052,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "636":               {"dex":  636,"name": "メラルバ", "nameEn": "Larvesta",
+        "color": "白",
         "types": ["むし", "ほのお"],
         "stats": { "atk": 156, "def": 107, "hp": 146 },
         "move1": ["むしくい", "ひのこ"],
@@ -8253,6 +9063,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "637":               {"dex":  637,"name": "ウルガモス", "nameEn": "Volcarona",
+        "color": "白",
         "types": ["むし", "ほのお"],
         "stats": { "atk": 264, "def": 189, "hp": 198 },
         "move1": ["むしくい", "ほのおのうず"],
@@ -8263,6 +9074,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "638":               {"dex":  638,"name": "コバルオン", "nameEn": "Cobalion",
+        "color": "青",
         "types": ["はがね", "かくとう"],
         "stats": { "atk": 192, "def": 229, "hp": 209 },
         "move1": ["にどげり", "メタルクロー", "しねんのずつき"],
@@ -8273,6 +9085,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "639":               {"dex":  639,"name": "テラキオン", "nameEn": "Terrakion",
+        "color": "灰",
         "types": ["いわ", "かくとう"],
         "stats": { "atk": 260, "def": 192, "hp": 209 },
         "move1": ["にどげり", "うちおとす", "しねんのずつき"],
@@ -8283,6 +9096,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "640":               {"dex":  640,"name": "ビリジオン", "nameEn": "Virizion",
+        "color": "緑",
         "types": ["くさ", "かくとう"],
         "stats": { "atk": 192, "def": 229, "hp": 209 },
         "move1": ["でんこうせっか", "にどげり", "しねんのずつき"],
@@ -8293,6 +9107,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "641-incarnate":     {"dex":  641,"name": "トルネロス(けしん)", "nameEn": "Tornadus (Incarnate)",
+        "color": "緑",
         "types": ["ひこう"],
         "stats": { "atk": 266, "def": 164, "hp": 188 },
         "move1": ["エアスラッシュ", "かみつく"],
@@ -8303,6 +9118,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "641-therian":       {"dex":  641,"name": "トルネロス(れいじゅう)", "nameEn": "Tornadus (Therian)",
+        "color": "緑",
         "types": ["ひこう"],
         "stats": { "atk": 238, "def": 189, "hp": 188 },
         "move1": ["かぜおこし", "おどろかす"],
@@ -8313,6 +9129,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "642-incarnate":     {"dex":  642,"name": "ボルトロス(けしん)", "nameEn": "Thundurus (Incarnate)",
+        "color": "青",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 266, "def": 164, "hp": 188 },
         "move1": ["おどろかす", "でんきショック"],
@@ -8323,6 +9140,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "642-therian":       {"dex":  642,"name": "ボルトロス(れいじゅう)", "nameEn": "Thundurus (Therian)",
+        "color": "青",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 295, "def": 161, "hp": 188 },
         "move1": ["ボルトチェンジ", "かみつく"],
@@ -8333,6 +9151,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "643":               {"dex":  643,"name": "レシラム", "nameEn": "Reshiram",
+        "color": "白",
         "types": ["ドラゴン", "ほのお"],
         "stats": { "atk": 275, "def": 211, "hp": 205 },
         "move1": ["ほのおのキバ", "りゅうのいぶき"],
@@ -8343,6 +9162,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "644":               {"dex":  644,"name": "ゼクロム", "nameEn": "Zekrom",
+        "color": "黒",
         "types": ["ドラゴン", "でんき"],
         "stats": { "atk": 275, "def": 211, "hp": 205 },
         "move1": ["チャージビーム", "りゅうのいぶき"],
@@ -8353,6 +9173,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "645-incarnate":     {"dex":  645,"name": "ランドロス(けしん)", "nameEn": "Landorus (Incarnate)",
+        "color": "茶",
         "types": ["じめん", "ひこう"],
         "stats": { "atk": 261, "def": 182, "hp": 205 },
         "move1": ["マッドショット", "いわおとし"],
@@ -8363,6 +9184,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "645-therian":       {"dex":  645,"name": "ランドロス(れいじゅう)", "nameEn": "Landorus (Therian)",
+        "color": "茶",
         "types": ["じめん", "ひこう"],
         "stats": { "atk": 289, "def": 179, "hp": 205 },
         "move1": ["マッドショット", "じんつうりき"],
@@ -8373,6 +9195,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "646":               {"dex":  646,"name": "キュレム", "nameEn": "Kyurem",
+        "color": "灰",
         "types": ["ドラゴン", "こおり"],
         "stats": { "atk": 246, "def": 170, "hp": 245 },
         "move1": ["はがねのつばさ", "りゅうのいぶき"],
@@ -8383,6 +9206,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "646-white":         {"dex":  646,"name": "ホワイトキュレム", "nameEn": "Kyurem (White)",
+        "color": "灰",
         "types": ["ドラゴン", "こおり"],
         "stats": { "atk": 310, "def": 183, "hp": 245 },
         "move1": ["はがねのつばさ", "こおりのキバ", "りゅうのいぶき"],
@@ -8393,6 +9217,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "646-black":         {"dex":  646,"name": "ブラックキュレム", "nameEn": "Kyurem (Black)",
+        "color": "灰",
         "types": ["ドラゴン", "こおり"],
         "stats": { "atk": 310, "def": 183, "hp": 245 },
         "move1": ["シャドークロー", "ドラゴンテール"],
@@ -8403,6 +9228,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "647-ordinary":      {"dex":  647,"name": "ケルディオ(いつも)", "nameEn": "Keldeo (Ordinary)",
+        "color": "黄",
         "types": ["みず", "かくとう"],
         "stats": { "atk": 260, "def": 192, "hp": 209 },
         "move1": ["けたぐり", "どくづき"],
@@ -8413,6 +9239,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "647-resolute":      {"dex":  647,"name": "ケルディオ(かくご)", "nameEn": "Keldeo (Resolute)",
+        "color": "黄",
         "types": ["みず", "かくとう"],
         "stats": { "atk": 260, "def": 192, "hp": 209 },
         "move1": ["けたぐり", "どくづき"],
@@ -8423,6 +9250,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "648-aria":          {"dex":  648,"name": "メロエッタ(ボイス)", "nameEn": "Meloetta (Aria)",
+        "color": "白",
         "types": ["ノーマル", "エスパー"],
         "stats": { "atk": 250, "def": 225, "hp": 225 },
         "move1": ["でんこうせっか", "ねんりき"],
@@ -8433,6 +9261,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "648-pirouette":     {"dex":  648,"name": "メロエッタ(ステップ)", "nameEn": "Meloetta (Pirouette)",
+        "color": "白",
         "types": ["ノーマル", "かくとう"],
         "stats": { "atk": 269, "def": 188, "hp": 225 },
         "move1": [],
@@ -8443,6 +9272,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "649":               {"dex":  649,"name": "ゲノセクト", "nameEn": "Genesect",
+        "color": "紫",
         "types": ["むし", "はがね"],
         "stats": { "atk": 252, "def": 199, "hp": 174 },
         "move1": ["れんぞくぎり", "メタルクロー"],
@@ -8453,6 +9283,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "649-shock":         {"dex":  649,"name": "ゲノセクト(イナズマ)", "nameEn": "Genesect (Shock)",
+        "color": "紫",
         "types": ["むし", "はがね"],
         "stats": { "atk": 252, "def": 199, "hp": 174 },
         "move1": ["れんぞくぎり", "メタルクロー"],
@@ -8463,6 +9294,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "649-burn":          {"dex":  649,"name": "ゲノセクト(ブレイズ)", "nameEn": "Genesect (Burn)",
+        "color": "紫",
         "types": ["むし", "はがね"],
         "stats": { "atk": 252, "def": 199, "hp": 174 },
         "move1": ["れんぞくぎり", "メタルクロー"],
@@ -8473,6 +9305,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "649-chill":         {"dex":  649,"name": "ゲノセクト(フリーズ)", "nameEn": "Genesect (Chill)",
+        "color": "紫",
         "types": ["むし", "はがね"],
         "stats": { "atk": 252, "def": 199, "hp": 174 },
         "move1": ["れんぞくぎり", "メタルクロー"],
@@ -8483,6 +9316,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "649-douse":         {"dex":  649,"name": "ゲノセクト(アクア)", "nameEn": "Genesect (Douse)",
+        "color": "紫",
         "types": ["むし", "はがね"],
         "stats": { "atk": 252, "def": 199, "hp": 174 },
         "move1": ["れんぞくぎり", "メタルクロー"],
@@ -8493,6 +9327,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "650":               {"dex":  650,"name": "ハリマロン", "nameEn": "Chespin",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 110, "def": 106, "hp": 148 },
         "move1": ["とっしん", "つるのムチ"],
@@ -8503,6 +9338,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "651":               {"dex":  651,"name": "ハリボーグ", "nameEn": "Quilladin",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 146, "def": 156, "hp": 156 },
         "move1": ["けたぐり", "つるのムチ"],
@@ -8513,6 +9349,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "652":               {"dex":  652,"name": "ブリガロン", "nameEn": "Chesnaught",
+        "color": "緑",
         "types": ["くさ", "かくとう"],
         "stats": { "atk": 201, "def": 204, "hp": 204 },
         "move1": ["けたぐり", "うちおとす", "つるのムチ"],
@@ -8523,6 +9360,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "652-mega":          {"dex":  652,"name": "メガブリガロン", "nameEn": "Mega Chesnaught",
+        "color": "白",
         "types": ["くさ", "かくとう"],
         "stats": { "atk": 242, "def": 282, "hp": 204 },
         "move1": ["けたぐり", "うちおとす", "つるのムチ"],
@@ -8533,6 +9371,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "653":               {"dex":  653,"name": "フォッコ", "nameEn": "Fennekin",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 116, "def": 102, "hp": 120 },
         "move1": ["ひっかく", "ひのこ"],
@@ -8543,6 +9382,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "654":               {"dex":  654,"name": "テールナー", "nameEn": "Braixen",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 171, "def": 130, "hp": 153 },
         "move1": ["ひっかく", "ひのこ"],
@@ -8553,6 +9393,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "655":               {"dex":  655,"name": "マフォクシー", "nameEn": "Delphox",
+        "color": "赤",
         "types": ["ほのお", "エスパー"],
         "stats": { "atk": 230, "def": 189, "hp": 181 },
         "move1": ["ひっかく", "ほのおのうず", "しねんのずつき"],
@@ -8563,6 +9404,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "655-mega":          {"dex":  655,"name": "メガマフォクシー", "nameEn": "Mega Delphox",
+        "color": "赤",
         "types": ["ほのお", "エスパー"],
         "stats": { "atk": 331, "def": 235, "hp": 181 },
         "move1": ["ひっかく", "ほのおのうず", "しねんのずつき"],
@@ -8573,6 +9415,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "656":               {"dex":  656,"name": "ケロマツ", "nameEn": "Froakie",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 122, "def": 84, "hp": 121 },
         "move1": ["はたく", "あわ"],
@@ -8583,6 +9426,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "657":               {"dex":  657,"name": "ゲコガシラ", "nameEn": "Frogadier",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 168, "def": 114, "hp": 144 },
         "move1": ["はたく", "あわ"],
@@ -8593,6 +9437,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "658":               {"dex":  658,"name": "ゲッコウガ", "nameEn": "Greninja",
+        "color": "青",
         "types": ["みず", "あく"],
         "stats": { "atk": 223, "def": 152, "hp": 176 },
         "move1": ["あわ", "みずしゅりけん", "だましうち"],
@@ -8603,6 +9448,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "658-mega":          {"dex":  658,"name": "メガゲッコウガ", "nameEn": "Mega Greninja",
+        "color": "黒",
         "types": ["みず", "あく"],
         "stats": { "atk": 299, "def": 180, "hp": 176 },
         "move1": ["あわ", "みずしゅりけん", "だましうち"],
@@ -8613,6 +9459,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "659":               {"dex":  659,"name": "ホルビー", "nameEn": "Bunnelby",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 68, "def": 72, "hp": 116 },
         "move1": ["でんこうせっか", "どろかけ"],
@@ -8623,6 +9470,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "660":               {"dex":  660,"name": "ホルード", "nameEn": "Diggersby",
+        "color": "茶",
         "types": ["ノーマル", "じめん"],
         "stats": { "atk": 112, "def": 155, "hp": 198 },
         "move1": ["でんこうせっか", "マッドショット"],
@@ -8633,6 +9481,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "661":               {"dex":  661,"name": "ヤヤコマ", "nameEn": "Fletchling",
+        "color": "赤",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 95, "def": 80, "hp": 128 },
         "move1": ["でんこうせっか", "つつく"],
@@ -8643,6 +9492,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "662":               {"dex":  662,"name": "ヒノヤコマ", "nameEn": "Fletchinder",
+        "color": "赤",
         "types": ["ほのお", "ひこう"],
         "stats": { "atk": 145, "def": 110, "hp": 158 },
         "move1": ["つつく", "はがねのつばさ", "ひのこ"],
@@ -8653,6 +9503,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "663":               {"dex":  663,"name": "ファイアロー", "nameEn": "Talonflame",
+        "color": "赤",
         "types": ["ほのお", "ひこう"],
         "stats": { "atk": 176, "def": 155, "hp": 186 },
         "move1": ["つつく", "はがねのつばさ", "ほのおのうず"],
@@ -8663,6 +9514,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "664":               {"dex":  664,"name": "コフキムシ", "nameEn": "Scatterbug",
+        "color": "黒",
         "types": ["むし"],
         "stats": { "atk": 63, "def": 63, "hp": 116 },
         "move1": ["たいあたり", "むしくい"],
@@ -8673,6 +9525,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "665":               {"dex":  665,"name": "コフーライ", "nameEn": "Spewpa",
+        "color": "黒",
         "types": ["むし"],
         "stats": { "atk": 48, "def": 89, "hp": 128 },
         "move1": ["むしのていこう"],
@@ -8682,7 +9535,217 @@ const POKEMON_DATA = {
         "released": true,
         "category": ["normal"]
     },
-    "666":               {"dex":  666,"name": "ビビヨン", "nameEn": "Vivillon",
+    "666-Icy":               {"dex":  666,"name": "ビビヨン(ひょうせつ)", "nameEn": "Vivillon (Icy Snow)",
+        "color": "白",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Polar":               {"dex":  666,"name": "ビビヨン(ゆきぐに)", "nameEn": "Vivillon (Polar)",
+        "color": "青",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Tundra":               {"dex":  666,"name": "ビビヨン(せつげん)", "nameEn": "Vivillon (Tundra)",
+        "color": "青",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Continental":               {"dex":  666,"name": "ビビヨン(たいりく)", "nameEn": "Vivillon (Continental)",
+        "color": "黄",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Garden":               {"dex":  666,"name": "ビビヨン(ていえん)", "nameEn": "Vivillon (Garden)",
+        "color": "緑",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Elegant":               {"dex":  666,"name": "ビビヨン(みやび)", "nameEn": "Vivillon (Elegant)",
+        "color": "紫",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Meadow":               {"dex":  666,"name": "ビビヨン(はなぞの)", "nameEn": "Vivillon (Meadow)",
+        "color": "桃",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Modern":               {"dex":  666,"name": "ビビヨン(モダン)", "nameEn": "Vivillon (Modern)",
+        "color": "赤",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Marine":               {"dex":  666,"name": "ビビヨン(マリン)", "nameEn": "Vivillon (Marine)",
+        "color": "青",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Archipelago":               {"dex":  666,"name": "ビビヨン(ぐんとう)", "nameEn": "Vivillon (Archipelago)",
+        "color": "茶",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Plains":               {"dex":  666,"name": "ビビヨン(こうや)", "nameEn": "Vivillon (High Plains)",
+        "color": "茶",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Sandstorm":               {"dex":  666,"name": "ビビヨン(さじん)", "nameEn": "Vivillon (Sandstorm)",
+        "color": "茶",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-River":               {"dex":  666,"name": "ビビヨン(たいが)", "nameEn": "Vivillon (River)",
+        "color": "茶",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Monsoon":               {"dex":  666,"name": "ビビヨン(スコール)", "nameEn": "Vivillon (Monsoon)",
+        "color": "灰",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Savanna":               {"dex":  666,"name": "ビビヨン(サバンナ)", "nameEn": "Vivillon (Savanna)",
+        "color": "緑",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Sun":               {"dex":  666,"name": "ビビヨン(たいよう)", "nameEn": "Vivillon (Sun)",
+        "color": "赤",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Ocean":               {"dex":  666,"name": "ビビヨン(オーシャン)", "nameEn": "Vivillon (Ocean)",
+        "color": "赤",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Jungle":               {"dex":  666,"name": "ビビヨン(ジャングル)", "nameEn": "Vivillon (Jungle)",
+        "color": "緑",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Fancy":               {"dex":  666,"name": "ビビヨン(ファンシー)", "nameEn": "Vivillon (Fancy)",
+        "color": "桃",
+        "types": ["むし", "ひこう"],
+        "stats": { "atk": 176, "def": 103, "hp": 190 },
+        "move1": ["かぜおこし", "むしのていこう"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "666-Ball":               {"dex":  666,"name": "ビビヨン(ボール)", "nameEn": "Vivillon (Poké Ball)",
+        "color": "赤",
         "types": ["むし", "ひこう"],
         "stats": { "atk": 176, "def": 103, "hp": 190 },
         "move1": ["かぜおこし", "むしのていこう"],
@@ -8693,6 +9756,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "667":               {"dex":  667,"name": "シシコ", "nameEn": "Litleo",
+        "color": "茶",
         "types": ["ほのお", "ノーマル"],
         "stats": { "atk": 139, "def": 112, "hp": 158 },
         "move1": ["たいあたり", "ほのおのキバ", "ひのこ", "やきつくす"],
@@ -8703,6 +9767,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "668":               {"dex":  668,"name": "カエンジシ", "nameEn": "Pyroar",
+        "color": "茶",
         "types": ["ほのお", "ノーマル"],
         "stats": { "atk": 221, "def": 149, "hp": 200 },
         "move1": ["とっしん", "ほのおのキバ", "ひのこ", "やきつくす"],
@@ -8713,6 +9778,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "668-mega":          {"dex":  668,"name": "メガカエンジシ", "nameEn": "Mega Pyroar",
+        "color": "茶",
         "types": ["ほのお", "ノーマル"],
         "stats": { "atk": 273, "def": 198, "hp": 200 },
         "move1": ["とっしん", "ほのおのキバ", "ひのこ", "やきつくす"],
@@ -8723,6 +9789,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "669":               {"dex":  669,"name": "フラベベ", "nameEn": "Flabébé",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 108, "def": 120, "hp": 127 },
         "move1": ["たいあたり", "つるのムチ"],
@@ -8733,6 +9800,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "670":               {"dex":  670,"name": "フラエッテ", "nameEn": "Floette",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 136, "def": 151, "hp": 144 },
         "move1": ["たいあたり", "つるのムチ"],
@@ -8743,6 +9811,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "670-eternal":       {"dex":  670,"name": "フラエッテ(えいえん)", "nameEn": "Floette (Eternal)",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 243, "def": 217, "hp": 179 },
         "move1": [],
@@ -8753,6 +9822,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "670-mega":          {"dex":  670,"name": "メガフラエッテ", "nameEn": "Mega Floette",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 309, "def": 264, "hp": 179 },
         "move1": [],
@@ -8763,6 +9833,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "671":               {"dex":  671,"name": "フラージェス", "nameEn": "Florges",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 212, "def": 244, "hp": 186 },
         "move1": ["たいあたり", "つるのムチ", "はっぱカッター", "ようせいのかぜ"],
@@ -8773,6 +9844,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "672":               {"dex":  672,"name": "メェークル", "nameEn": "Skiddo",
+        "color": "茶",
         "types": ["くさ"],
         "stats": { "atk": 123, "def": 102, "hp": 165 },
         "move1": ["いわくだき", "しねんのずつき"],
@@ -8783,6 +9855,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "673":               {"dex":  673,"name": "ゴーゴート", "nameEn": "Gogoat",
+        "color": "茶",
         "types": ["くさ"],
         "stats": { "atk": 196, "def": 146, "hp": 265 },
         "move1": ["いわくだき", "つるのムチ", "しねんのずつき"],
@@ -8793,6 +9866,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "674":               {"dex":  674,"name": "ヤンチャム", "nameEn": "Pancham",
+        "color": "白",
         "types": ["かくとう"],
         "stats": { "atk": 145, "def": 107, "hp": 167 },
         "move1": ["たいあたり", "けたぐり"],
@@ -8803,6 +9877,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "675":               {"dex":  675,"name": "ゴロンダ", "nameEn": "Pangoro",
+        "color": "白",
         "types": ["かくとう", "あく"],
         "stats": { "atk": 226, "def": 146, "hp": 216 },
         "move1": ["けたぐり", "からてチョップ", "バレットパンチ", "バークアウト"],
@@ -8813,6 +9888,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "676":               {"dex":  676,"name": "トリミアン", "nameEn": "Furfrou",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 164, "def": 167, "hp": 181 },
         "move1": ["とっしん", "すなかけ", "かみつく", "ふいうち"],
@@ -8823,6 +9899,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "677":               {"dex":  677,"name": "ニャスパー", "nameEn": "Espurr",
+        "color": "灰",
         "types": ["エスパー"],
         "stats": { "atk": 120, "def": 114, "hp": 158 },
         "move1": ["ひっかく", "ねんりき"],
@@ -8833,6 +9910,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "678-male":          {"dex":  678,"name": "ニャオニクス(オス)", "nameEn": "Meowstic (Male)",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 166, "def": 167, "hp": 179 },
         "move1": ["ねんりき", "ふいうち"],
@@ -8843,6 +9921,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "678-female":        {"dex":  678,"name": "ニャオニクス(メス)", "nameEn": "Meowstic (Female)",
+        "color": "白",
         "types": ["エスパー"],
         "stats": { "atk": 166, "def": 167, "hp": 179 },
         "move1": ["マジカルリーフ", "ねんりき", "あまえる"],
@@ -8853,6 +9932,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "678-mega-male":     {"dex":  678,"name": "メガニャオニクス(オス)", "nameEn": "Mega Meowstic (Male)",
+        "color": "白",
         "types": ["エスパー"],
         "stats": { "atk": 288, "def": 201, "hp": 179 },
         "move1": ["ねんりき", "ふいうち"],
@@ -8863,6 +9943,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "678-mega-female":   {"dex":  678,"name": "メガニャオニクス(メス)", "nameEn": "Mega Meowstic (Female)",
+        "color": "白",
         "types": ["エスパー"],
         "stats": { "atk": 288, "def": 201, "hp": 179 },
         "move1": ["マジカルリーフ", "ねんりき", "あまえる"],
@@ -8873,6 +9954,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "679":               {"dex":  679,"name": "ヒトツキ", "nameEn": "Honedge",
+        "color": "茶",
         "types": ["はがね", "ゴースト"],
         "stats": { "atk": 135, "def": 139, "hp": 128 },
         "move1": ["たいあたり", "サイコカッター"],
@@ -8883,6 +9965,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "680":               {"dex":  680,"name": "ニダンギル", "nameEn": "Doublade",
+        "color": "茶",
         "types": ["はがね", "ゴースト"],
         "stats": { "atk": 188, "def": 206, "hp": 153 },
         "move1": ["たいあたり", "シャドークロー", "サイコカッター"],
@@ -8893,6 +9976,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "681-shield":        {"dex":  681,"name": "ギルガルド(シールド)", "nameEn": "Aegislash (Shield)",
+        "color": "茶",
         "types": ["はがね", "ゴースト"],
         "stats": { "atk": 97, "def": 272, "hp": 155 },
         "move1": ["エアスラッシュ", "サイコカッター"],
@@ -8903,6 +9987,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "681-blade":         {"dex":  681,"name": "ギルガルド(ブレード)", "nameEn": "Aegislash (Blade)",
+        "color": "茶",
         "types": ["はがね", "ゴースト"],
         "stats": { "atk": 272, "def": 97, "hp": 155 },
         "move1": ["エアスラッシュ", "サイコカッター"],
@@ -8913,6 +9998,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "682":               {"dex":  682,"name": "シュシュプ", "nameEn": "Spritzee",
+        "color": "桃",
         "types": ["フェアリー"],
         "stats": { "atk": 110, "def": 113, "hp": 186 },
         "move1": ["チャージビーム", "あまえる"],
@@ -8923,6 +10009,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "683":               {"dex":  683,"name": "フレフワン", "nameEn": "Aromatisse",
+        "color": "桃",
         "types": ["フェアリー"],
         "stats": { "atk": 173, "def": 150, "hp": 226 },
         "move1": ["チャージビーム", "あまえる"],
@@ -8933,6 +10020,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "684":               {"dex":  684,"name": "ペロッパフ", "nameEn": "Swirlix",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 109, "def": 119, "hp": 158 },
         "move1": ["たいあたり"],
@@ -8943,6 +10031,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "685":               {"dex":  685,"name": "ペロリーム", "nameEn": "Slurpuff",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 168, "def": 163, "hp": 193 },
         "move1": ["たいあたり", "あまえる", "ようせいのかぜ"],
@@ -8953,6 +10042,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "686":               {"dex":  686,"name": "マーイーカ", "nameEn": "Inkay",
+        "color": "青",
         "types": ["あく", "エスパー"],
         "stats": { "atk": 98, "def": 95, "hp": 142 },
         "move1": ["たいあたり", "つつく", "サイコウェーブ"],
@@ -8963,6 +10053,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "687":               {"dex":  687,"name": "カラマネロ", "nameEn": "Malamar",
+        "color": "青",
         "types": ["あく", "エスパー"],
         "stats": { "atk": 177, "def": 165, "hp": 200 },
         "move1": ["つつく", "サイコカッター", "サイコウェーブ"],
@@ -8973,6 +10064,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "687-mega":          {"dex":  687,"name": "メガカラマネロ", "nameEn": "Mega Malamar",
+        "color": "青",
         "types": ["あく", "エスパー"],
         "stats": { "atk": 208, "def": 222, "hp": 200 },
         "move1": ["つつく", "サイコカッター", "サイコウェーブ"],
@@ -8983,6 +10075,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "688":               {"dex":  688,"name": "カメテテ", "nameEn": "Binacle",
+        "color": "茶",
         "types": ["いわ", "みず"],
         "stats": { "atk": 96, "def": 120, "hp": 123 },
         "move1": ["ひっかく", "どろかけ"],
@@ -8993,6 +10086,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "689":               {"dex":  689,"name": "ガメノデス", "nameEn": "Barbaracle",
+        "color": "茶",
         "types": ["いわ", "みず"],
         "stats": { "atk": 194, "def": 205, "hp": 176 },
         "move1": ["どろかけ", "れんぞくぎり", "みずでっぽう"],
@@ -9003,6 +10097,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "689-mega":          {"dex":  689,"name": "メガガメノデス", "nameEn": "Mega Barbaracle",
+        "color": "茶",
         "types": ["いわ", "かくとう"],
         "stats": { "atk": 268, "def": 248, "hp": 176 },
         "move1": ["どろかけ", "れんぞくぎり", "みずでっぽう"],
@@ -9013,6 +10108,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "690":               {"dex":  690,"name": "クズモー", "nameEn": "Skrelp",
+        "color": "茶",
         "types": ["どく", "みず"],
         "stats": { "atk": 109, "def": 109, "hp": 137 },
         "move1": ["ようかいえき", "みずでっぽう"],
@@ -9023,6 +10119,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "691":               {"dex":  691,"name": "ドラミドロ", "nameEn": "Dragalge",
+        "color": "茶",
         "types": ["どく", "ドラゴン"],
         "stats": { "atk": 177, "def": 207, "hp": 163 },
         "move1": ["ようかいえき", "みずでっぽう", "ドラゴンテール"],
@@ -9033,6 +10130,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "691-mega":          {"dex":  691,"name": "メガドラミドロ", "nameEn": "Mega Dragalge",
+        "color": "茶",
         "types": ["どく", "ドラゴン"],
         "stats": { "atk": 236, "def": 265, "hp": 163 },
         "move1": ["ようかいえき", "みずでっぽう", "ドラゴンテール"],
@@ -9043,6 +10141,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "692":               {"dex":  692,"name": "ウデッポウ", "nameEn": "Clauncher",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 108, "def": 117, "hp": 137 },
         "move1": ["うちおとす", "みずでっぽう"],
@@ -9053,6 +10152,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "693":               {"dex":  693,"name": "ブロスター", "nameEn": "Clawitzer",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 221, "def": 171, "hp": 174 },
         "move1": ["うちおとす", "みずでっぽう"],
@@ -9063,6 +10163,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "694":               {"dex":  694,"name": "エリキテル", "nameEn": "Helioptile",
+        "color": "黄",
         "types": ["でんき", "ノーマル"],
         "stats": { "atk": 115, "def": 78, "hp": 127 },
         "move1": ["でんこうせっか", "でんきショック"],
@@ -9073,6 +10174,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "695":               {"dex":  695,"name": "エレザード", "nameEn": "Heliolisk",
+        "color": "黄",
         "types": ["でんき", "ノーマル"],
         "stats": { "atk": 219, "def": 168, "hp": 158 },
         "move1": ["でんこうせっか", "どろかけ", "ボルトチェンジ"],
@@ -9083,6 +10185,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "696":               {"dex":  696,"name": "チゴラス", "nameEn": "Tyrunt",
+        "color": "茶",
         "types": ["いわ", "ドラゴン"],
         "stats": { "atk": 158, "def": 123, "hp": 151 },
         "move1": ["たいあたり", "ドラゴンテール"],
@@ -9093,6 +10196,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "697":               {"dex":  697,"name": "ガチゴラス", "nameEn": "Tyrantrum",
+        "color": "赤",
         "types": ["いわ", "ドラゴン"],
         "stats": { "atk": 227, "def": 191, "hp": 193 },
         "move1": ["いわおとし", "ドラゴンテール", "あまえる"],
@@ -9103,6 +10207,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "698":               {"dex":  698,"name": "アマルス", "nameEn": "Amaura",
+        "color": "青",
         "types": ["いわ", "こおり"],
         "stats": { "atk": 124, "def": 109, "hp": 184 },
         "move1": ["こなゆき", "こおりのいぶき"],
@@ -9113,6 +10218,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "699":               {"dex":  699,"name": "アマルルガ", "nameEn": "Aurorus",
+        "color": "青",
         "types": ["いわ", "こおり"],
         "stats": { "atk": 186, "def": 163, "hp": 265 },
         "move1": ["いわおとし", "こおりのいぶき", "こなゆき"],
@@ -9123,6 +10229,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "700":               {"dex":  700,"name": "ニンフィア", "nameEn": "Sylveon",
+        "color": "桃",
         "types": ["フェアリー"],
         "stats": { "atk": 203, "def": 205, "hp": 216 },
         "move1": ["でんこうせっか", "あまえる", "ようせいのかぜ"],
@@ -9133,6 +10240,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "701":               {"dex":  701,"name": "ルチャブル", "nameEn": "Hawlucha",
+        "color": "緑",
         "types": ["かくとう", "ひこう"],
         "stats": { "atk": 195, "def": 153, "hp": 186 },
         "move1": ["けたぐり", "どくづき"],
@@ -9143,6 +10251,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "701-mega":          {"dex":  701,"name": "メガルチャブル", "nameEn": "Mega Hawlucha",
+        "color": "黄",
         "types": ["かくとう", "ひこう"],
         "stats": { "atk": 280, "def": 212, "hp": 186 },
         "move1": ["けたぐり", "どくづき"],
@@ -9153,6 +10262,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "702":               {"dex":  702,"name": "デデンネ", "nameEn": "Dedenne",
+        "color": "黄",
         "types": ["でんき", "フェアリー"],
         "stats": { "atk": 164, "def": 134, "hp": 167 },
         "move1": ["たいあたり", "でんきショック"],
@@ -9163,6 +10273,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "703":               {"dex":  703,"name": "メレシー", "nameEn": "Carbink",
+        "color": "灰",
         "types": ["いわ", "フェアリー"],
         "stats": { "atk": 95, "def": 285, "hp": 137 },
         "move1": ["たいあたり", "いわおとし"],
@@ -9173,6 +10284,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "704":               {"dex":  704,"name": "ヌメラ", "nameEn": "Goomy",
+        "color": "紫",
         "types": ["ドラゴン"],
         "stats": { "atk": 101, "def": 112, "hp": 128 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -9183,6 +10295,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "705":               {"dex":  705,"name": "ヌメイル", "nameEn": "Sliggoo",
+        "color": "紫",
         "types": ["ドラゴン"],
         "stats": { "atk": 159, "def": 176, "hp": 169 },
         "move1": ["たいあたり", "みずでっぽう", "りゅうのいぶき"],
@@ -9193,6 +10306,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "705-hisuian":       {"dex":  705,"name": "ヌメイル(ヒスイ)", "nameEn": "Sliggoo (Hisuian)",
+        "color": "紫",
         "types": ["はがね", "ドラゴン"],
         "stats": { "atk": 153, "def": 190, "hp": 151 },
         "move1": ["たいあたり", "みずでっぽう"],
@@ -9203,6 +10317,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "706":               {"dex":  706,"name": "ヌメルゴン", "nameEn": "Goodra",
+        "color": "紫",
         "types": ["ドラゴン"],
         "stats": { "atk": 220, "def": 242, "hp": 207 },
         "move1": ["みずでっぽう", "りゅうのいぶき"],
@@ -9213,6 +10328,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "706-hisuian":       {"dex":  706,"name": "ヌメルゴン(ヒスイ)", "nameEn": "Goodra (Hisuian)",
+        "color": "紫",
         "types": ["はがね", "ドラゴン"],
         "stats": { "atk": 211, "def": 255, "hp": 190 },
         "move1": ["アイアンテール", "みずでっぽう", "ドラゴンテール"],
@@ -9223,6 +10339,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "707":               {"dex":  707,"name": "クレッフィ", "nameEn": "Klefki",
+        "color": "灰",
         "types": ["はがね", "フェアリー"],
         "stats": { "atk": 160, "def": 179, "hp": 149 },
         "move1": ["たいあたり", "おどろかす"],
@@ -9233,6 +10350,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "708":               {"dex":  708,"name": "ボクレー", "nameEn": "Phantump",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 125, "def": 103, "hp": 125 },
         "move1": ["たいあたり", "おどろかす"],
@@ -9243,6 +10361,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "709":               {"dex":  709,"name": "オーロット", "nameEn": "Trevenant",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 201, "def": 154, "hp": 198 },
         "move1": ["シャドークロー", "ふいうち"],
@@ -9253,6 +10372,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "710-medium":        {"dex":  710,"name": "バケッチャ(ちゅうだましゅ)", "nameEn": "Pumpkaboo (Average)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 121, "def": 123, "hp": 135 },
         "move1": ["おどろかす", "はっぱカッター"],
@@ -9263,6 +10383,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "710-small":         {"dex":  710,"name": "バケッチャ(こだましゅ)", "nameEn": "Pumpkaboo (Small)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 122, "def": 124, "hp": 127 },
         "move1": ["おどろかす", "はっぱカッター"],
@@ -9273,6 +10394,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "710-large":         {"dex":  710,"name": "バケッチャ(おおだましゅ)", "nameEn": "Pumpkaboo (Large)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 120, "def": 122, "hp": 144 },
         "move1": ["おどろかす", "はっぱカッター"],
@@ -9283,6 +10405,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "710-jumbo":         {"dex":  711,"name": "バケッチャ(ギガだましゅ)", "nameEn": "Pumpkaboo (Super)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 118, "def": 120, "hp": 153 },
         "move1": ["おどろかす", "はっぱカッター"],
@@ -9293,6 +10416,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "711-medium":        {"dex":  711,"name": "パンプジン(ちゅうだましゅ)", "nameEn": "Gourgeist (Average)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 175, "def": 213, "hp": 163 },
         "move1": ["たたりめ", "やきつくす", "はっぱカッター"],
@@ -9303,6 +10427,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "711-small":         {"dex":  711,"name": "パンプジン(こだましゅ)", "nameEn": "Gourgeist (Small)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 171, "def": 219, "hp": 146 },
         "move1": ["たたりめ", "やきつくす", "はっぱカッター"],
@@ -9313,6 +10438,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "711-large":         {"dex":  711,"name": "パンプジン(おおだましゅ)", "nameEn": "Gourgeist (Large)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 179, "def": 206, "hp": 181 },
         "move1": ["たたりめ", "やきつくす", "はっぱカッター"],
@@ -9323,6 +10449,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "711-jumbo":         {"dex":  712,"name": "パンプジン(ギガだましゅ)", "nameEn": "Gourgeist (Super)",
+        "color": "茶",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 182, "def": 200, "hp": 198 },
         "move1": ["たたりめ", "やきつくす", "はっぱカッター"],
@@ -9333,6 +10460,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "712":               {"dex":  713,"name": "カチコール", "nameEn": "Bergmite",
+        "color": "青",
         "types": ["こおり"],
         "stats": { "atk": 117, "def": 120, "hp": 146 },
         "move1": ["たいあたり", "かみつく"],
@@ -9343,6 +10471,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "713":               {"dex":  713,"name": "クレベース", "nameEn": "Avalugg",
+        "color": "青",
         "types": ["こおり"],
         "stats": { "atk": 196, "def": 240, "hp": 216 },
         "move1": ["こおりのキバ", "かみつく"],
@@ -9353,6 +10482,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "713-hisuian":       {"dex":  714,"name": "クレベース(ヒスイ)", "nameEn": "Avalugg (Hisuian)",
+        "color": "青",
         "types": ["こおり", "いわ"],
         "stats": { "atk": 214, "def": 238, "hp": 216 },
         "move1": ["たいあたり", "こなゆき", "かみつく"],
@@ -9363,6 +10493,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "714":               {"dex":  715,"name": "オンバット", "nameEn": "Noibat",
+        "color": "紫",
         "types": ["ひこう", "ドラゴン"],
         "stats": { "atk": 83, "def": 73, "hp": 120 },
         "move1": ["つばさでうつ", "かみつく"],
@@ -9373,6 +10504,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "715":               {"dex":  716,"name": "オンバーン", "nameEn": "Noivern",
+        "color": "紫",
         "types": ["ひこう", "ドラゴン"],
         "stats": { "atk": 205, "def": 175, "hp": 198 },
         "move1": ["エアスラッシュ", "かみつく"],
@@ -9383,6 +10515,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "716":               {"dex":  717,"name": "ゼルネアス", "nameEn": "Xerneas",
+        "color": "青",
         "types": ["フェアリー"],
         "stats": { "atk": 250, "def": 185, "hp": 246 },
         "move1": ["たいあたり", "しねんのずつき"],
@@ -9393,6 +10526,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "717":               {"dex":  718,"name": "イベルタル", "nameEn": "Yveltal",
+        "color": "赤",
         "types": ["あく", "ひこう"],
         "stats": { "atk": 250, "def": 185, "hp": 246 },
         "move1": ["かぜおこし", "バークアウト", "ふいうち"],
@@ -9403,6 +10537,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "718-ten":           {"dex":  718,"name": "ジガルデ(10%)", "nameEn": "Zygarde (10%)",
+        "color": "黒",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 205, "def": 173, "hp": 144 },
         "move1": ["しねんのずつき", "ドラゴンテール", "かみつく"],
@@ -9413,6 +10548,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "718-fifty":         {"dex":  718,"name": "ジガルデ(50%)", "nameEn": "Zygarde (50%)",
+        "color": "緑",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 203, "def": 232, "hp": 239 },
         "move1": ["しねんのずつき", "ドラゴンテール", "かみつく"],
@@ -9423,6 +10559,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "718-complete":      {"dex":  718,"name": "ジガルデ(パーフェクト)", "nameEn": "Zygarde (Complete)",
+        "color": "黒",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 184, "def": 207, "hp": 389 },
         "move1": ["しねんのずつき", "ドラゴンテール", "かみつく"],
@@ -9433,6 +10570,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "718-mega":          {"dex":  719,"name": "メガジガルデ", "nameEn": "Mega Zygarde",
+        "color": "緑",
         "types": ["ドラゴン", "じめん"],
         "stats": { "atk": 404, "def": 181, "hp": 415 },
         "move1": ["しねんのずつき", "ドラゴンテール", "かみつく"],
@@ -9443,6 +10581,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "mega"]
     },
     "719":               {"dex":  719,"name": "ディアンシー", "nameEn": "Diancie",
+        "color": "桃",
         "types": ["いわ", "フェアリー"],
         "stats": { "atk": 190, "def": 285, "hp": 137 },
         "move1": ["たいあたり", "いわおとし"],
@@ -9453,6 +10592,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "719-mega":          {"dex":  719,"name": "メガディアンシー", "nameEn": "Mega Diancie",
+        "color": "桃",
         "types": ["いわ", "フェアリー"],
         "stats": { "atk": 342, "def": 235, "hp": 137 },
         "move1": ["たいあたり", "いわおとし"],
@@ -9463,6 +10603,7 @@ const POKEMON_DATA = {
         "category": ["mythical", "mega"]
     },
     "720-confined":      {"dex":  720,"name": "フーパ(戒)", "nameEn": "Hoopa (Confined)",
+        "color": "紫",
         "types": ["エスパー", "ゴースト"],
         "stats": { "atk": 261, "def": 187, "hp": 173 },
         "move1": ["おどろかす", "ねんりき"],
@@ -9473,6 +10614,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "720-unbound":       {"dex":  720,"name": "フーパ(解)", "nameEn": "Hoopa (Unbound)",
+        "color": "紫",
         "types": ["エスパー", "あく"],
         "stats": { "atk": 311, "def": 191, "hp": 173 },
         "move1": ["おどろかす", "ねんりき"],
@@ -9483,6 +10625,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "721":               {"dex":  721,"name": "ボルケニオン", "nameEn": "Volcanion",
+        "color": "茶",
         "types": ["ほのお", "みず"],
         "stats": { "atk": 252, "def": 216, "hp": 190 },
         "move1": ["とっしん", "やきつくす", "みずでっぽう"],
@@ -9493,6 +10636,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "722":               {"dex":  722,"name": "モクロー", "nameEn": "Rowlet",
+        "color": "茶",
         "types": ["くさ", "ひこう"],
         "stats": { "atk": 102, "def": 99, "hp": 169 },
         "move1": ["たいあたり", "はっぱカッター", "このは", "マジカルリーフ"],
@@ -9503,6 +10647,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "723":               {"dex":  723,"name": "フクスロー", "nameEn": "Dartrix",
+        "color": "茶",
         "types": ["くさ", "ひこう"],
         "stats": { "atk": 142, "def": 139, "hp": 186 },
         "move1": ["つつく", "はっぱカッター", "このは", "マジカルリーフ"],
@@ -9513,6 +10658,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "724":               {"dex":  724,"name": "ジュナイパー", "nameEn": "Decidueye",
+        "color": "茶",
         "types": ["くさ", "ゴースト"],
         "stats": { "atk": 210, "def": 179, "hp": 186 },
         "move1": ["おどろかす", "はっぱカッター", "このは", "マジカルリーフ"],
@@ -9523,6 +10669,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "724-hisuian":       {"dex":  724,"name": "ジュナイパー(ヒスイ)", "nameEn": "Decidueye (Hisuian)",
+        "color": "茶",
         "types": ["くさ", "かくとう"],
         "stats": { "atk": 213, "def": 174, "hp": 204 },
         "move1": ["マジカルリーフ", "サイコカッター"],
@@ -9533,6 +10680,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "725":               {"dex":  725,"name": "ニャビー", "nameEn": "Litten",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 128, "def": 79, "hp": 128 },
         "move1": ["ひっかく", "ひのこ"],
@@ -9543,6 +10691,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "726":               {"dex":  726,"name": "ニャヒート", "nameEn": "Torracat",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 174, "def": 103, "hp": 163 },
         "move1": ["ひのこ", "かみつく"],
@@ -9553,6 +10702,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "727":               {"dex":  727,"name": "ガオガエン", "nameEn": "Incineroar",
+        "color": "赤",
         "types": ["ほのお", "あく"],
         "stats": { "atk": 214, "def": 175, "hp": 216 },
         "move1": ["にどげり", "ほのおのキバ", "バークアウト"],
@@ -9563,6 +10713,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "728":               {"dex":  728,"name": "アシマリ", "nameEn": "Popplio",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 120, "def": 103, "hp": 137 },
         "move1": ["はたく", "みずでっぽう"],
@@ -9573,6 +10724,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "729":               {"dex":  729,"name": "オシャマリ", "nameEn": "Brionne",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 168, "def": 145, "hp": 155 },
         "move1": ["みずでっぽう", "あまえる"],
@@ -9583,6 +10735,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "730":               {"dex":  730,"name": "アシレーヌ", "nameEn": "Primarina",
+        "color": "青",
         "types": ["みず", "フェアリー"],
         "stats": { "atk": 232, "def": 195, "hp": 190 },
         "move1": ["たきのぼり", "あまえる"],
@@ -9593,6 +10746,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "731":               {"dex":  731,"name": "ツツケラ", "nameEn": "Pikipek",
+        "color": "黒",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 136, "def": 59, "hp": 111 },
         "move1": ["いわくだき", "つつく"],
@@ -9603,6 +10757,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "732":               {"dex":  732,"name": "ケララッパ", "nameEn": "Trumbeak",
+        "color": "黒",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 159, "def": 100, "hp": 146 },
         "move1": ["いわくだき", "つつく"],
@@ -9613,6 +10768,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "733":               {"dex":  733,"name": "ドデカバシ", "nameEn": "Toucannon",
+        "color": "黒",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 222, "def": 146, "hp": 190 },
         "move1": ["いわくだき", "つつく", "タネマシンガン"],
@@ -9623,6 +10779,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "734":               {"dex":  734,"name": "ヤングース", "nameEn": "Yungoos",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 122, "def": 56, "hp": 134 },
         "move1": ["たいあたり", "かみつく"],
@@ -9633,6 +10790,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "735":               {"dex":  735,"name": "デカグース", "nameEn": "Gumshoos",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 194, "def": 113, "hp": 204 },
         "move1": ["とっしん", "かみつく"],
@@ -9643,6 +10801,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "736":               {"dex":  736,"name": "アゴジムシ", "nameEn": "Grubbin",
+        "color": "灰",
         "types": ["むし"],
         "stats": { "atk": 115, "def": 85, "hp": 132 },
         "move1": ["むしくい", "スパーク"],
@@ -9653,6 +10812,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "737":               {"dex":  737,"name": "デンヂムシ", "nameEn": "Charjabug",
+        "color": "緑",
         "types": ["むし", "でんき"],
         "stats": { "atk": 145, "def": 161, "hp": 149 },
         "move1": ["むしくい", "スパーク"],
@@ -9663,6 +10823,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "738":               {"dex":  738,"name": "クワガノン", "nameEn": "Vikavolt",
+        "color": "青",
         "types": ["むし", "でんき"],
         "stats": { "atk": 254, "def": 158, "hp": 184 },
         "move1": ["どろかけ", "むしくい", "スパーク"],
@@ -9673,6 +10834,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "739":               {"dex":  739,"name": "マケンカニ", "nameEn": "Crabrawler",
+        "color": "紫",
         "types": ["かくとう"],
         "stats": { "atk": 150, "def": 104, "hp": 132 },
         "move1": ["いわくだき", "あわ"],
@@ -9683,6 +10845,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "740":               {"dex":  740,"name": "ケケンカニ", "nameEn": "Crabominable",
+        "color": "白",
         "types": ["かくとう", "こおり"],
         "stats": { "atk": 231, "def": 138, "hp": 219 },
         "move1": ["いわくだき", "あわ"],
@@ -9693,6 +10856,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "740-mega":          {"dex":  740,"name": "メガケケンカニ", "nameEn": "Mega Crabominable",
+        "color": "白",
         "types": ["かくとう", "こおり"],
         "stats": { "atk": 266, "def": 213, "hp": 219 },
         "move1": ["いわくだき", "あわ"],
@@ -9703,6 +10867,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "741-baile":         {"dex":  741,"name": "オドリドリ(めらめら)", "nameEn": "Oricorio (Baile)",
+        "color": "赤",
         "types": ["ほのお", "ひこう"],
         "stats": { "atk": 196, "def": 145, "hp": 181 },
         "move1": ["はたく", "エアスラッシュ"],
@@ -9713,6 +10878,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "741-pom":           {"dex":  741,"name": "オドリドリ(ぱちぱち)", "nameEn": "Oricorio (Pom-Pom)",
+        "color": "黄",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 196, "def": 145, "hp": 181 },
         "move1": ["はたく", "エアスラッシュ"],
@@ -9723,6 +10889,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "741-pau":           {"dex":  741,"name": "オドリドリ(ふらふら)", "nameEn": "Oricorio (Pa'u)",
+        "color": "桃",
         "types": ["エスパー", "ひこう"],
         "stats": { "atk": 196, "def": 145, "hp": 181 },
         "move1": ["はたく", "エアスラッシュ"],
@@ -9733,6 +10900,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "741-sensu":         {"dex":  741,"name": "オドリドリ(まいまい)", "nameEn": "Oricorio (Sensu)",
+        "color": "紫",
         "types": ["ゴースト", "ひこう"],
         "stats": { "atk": 196, "def": 145, "hp": 181 },
         "move1": ["はたく", "エアスラッシュ"],
@@ -9743,6 +10911,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "742":               {"dex":  742,"name": "アブリー", "nameEn": "Cutiefly",
+        "color": "黄",
         "types": ["むし", "フェアリー"],
         "stats": { "atk": 110, "def": 81, "hp": 120 },
         "move1": ["むしのていこう", "ようせいのかぜ"],
@@ -9753,6 +10922,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "743":               {"dex":  743,"name": "アブリボン", "nameEn": "Ribombee",
+        "color": "黄",
         "types": ["むし", "フェアリー"],
         "stats": { "atk": 198, "def": 146, "hp": 155 },
         "move1": ["むしのていこう", "ようせいのかぜ", "あまえる"],
@@ -9763,6 +10933,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "744":               {"dex":  744,"name": "イワンコ", "nameEn": "Rockruff",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 117, "def": 78, "hp": 128 },
         "move1": ["たいあたり", "いわおとし"],
@@ -9773,6 +10944,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "745-midday":        {"dex":  745,"name": "ルガルガン(まひる)", "nameEn": "Lycanroc (Midday)",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 231, "def": 140, "hp": 181 },
         "move1": ["いわおとし", "ふいうち"],
@@ -9783,6 +10955,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "745-midnight":      {"dex":  745,"name": "ルガルガン(まよなか)", "nameEn": "Lycanroc (Midnight)",
+        "color": "赤",
         "types": ["いわ"],
         "stats": { "atk": 218, "def": 152, "hp": 198 },
         "move1": ["カウンター", "いわおとし"],
@@ -9793,6 +10966,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "745-dusk":          {"dex":  745,"name": "ルガルガン(たそがれ)", "nameEn": "Lycanroc (Dusk)",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 234, "def": 139, "hp": 181 },
         "move1": ["いわおとし", "ふいうち", "カウンター"],
@@ -9803,6 +10977,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "746-solo":          {"dex":  746,"name": "ヨワシ(たんどくのすがた)", "nameEn": "Wishiwashi (Solo)",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 46, "def": 43, "hp": 128 },
         "move1": [],
@@ -9813,6 +10988,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "746-school":        {"dex":  746,"name": "ヨワシ(むれたすがた)", "nameEn": "Wishiwashi (School)",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 255, "def": 242, "hp": 128 },
         "move1": [],
@@ -9823,6 +10999,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "747":               {"dex":  747,"name": "ヒドイデ", "nameEn": "Mareanie",
+        "color": "青",
         "types": ["どく", "みず"],
         "stats": { "atk": 98, "def": 110, "hp": 137 },
         "move1": ["どくばり", "かみつく"],
@@ -9833,6 +11010,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "748":               {"dex":  748,"name": "ドヒドイデ", "nameEn": "Toxapex",
+        "color": "青",
         "types": ["どく", "みず"],
         "stats": { "atk": 114, "def": 273, "hp": 137 },
         "move1": ["どくづき", "かみつく"],
@@ -9843,6 +11021,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "749":               {"dex":  749,"name": "ドロバンコ", "nameEn": "Mudbray",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 175, "def": 121, "hp": 172 },
         "move1": ["いわくだき", "どろかけ"],
@@ -9853,6 +11032,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "750":               {"dex":  750,"name": "バンバドロ", "nameEn": "Mudsdale",
+        "color": "茶",
         "types": ["じめん"],
         "stats": { "atk": 214, "def": 174, "hp": 225 },
         "move1": ["いわくだき", "どろかけ"],
@@ -9863,6 +11043,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "751":               {"dex":  751,"name": "シズクモ", "nameEn": "Dewpider",
+        "color": "緑",
         "types": ["みず", "むし"],
         "stats": { "atk": 72, "def": 117, "hp": 116 },
         "move1": ["まとわりつく", "むしくい"],
@@ -9873,6 +11054,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "752":               {"dex":  752,"name": "オニシズクモ", "nameEn": "Araquanid",
+        "color": "緑",
         "types": ["みず", "むし"],
         "stats": { "atk": 126, "def": 219, "hp": 169 },
         "move1": ["まとわりつく", "むしくい"],
@@ -9883,6 +11065,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "753":               {"dex":  753,"name": "カリキリ", "nameEn": "Fomantis",
+        "color": "桃",
         "types": ["くさ"],
         "stats": { "atk": 100, "def": 64, "hp": 120 },
         "move1": ["れんぞくぎり", "はっぱカッター", "このは"],
@@ -9893,6 +11076,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "754":               {"dex":  754,"name": "ラランテス", "nameEn": "Lurantis",
+        "color": "桃",
         "types": ["くさ"],
         "stats": { "atk": 192, "def": 169, "hp": 172 },
         "move1": ["れんぞくぎり", "はっぱカッター", "このは"],
@@ -9903,6 +11087,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "755":               {"dex":  755,"name": "ネマシュ", "nameEn": "Morelull",
+        "color": "紫",
         "types": ["くさ", "フェアリー"],
         "stats": { "atk": 108, "def": 119, "hp": 120 },
         "move1": ["おどろかす"],
@@ -9913,6 +11098,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "756":               {"dex":  756,"name": "マシェード", "nameEn": "Shiinotic",
+        "color": "紫",
         "types": ["くさ", "フェアリー"],
         "stats": { "atk": 154, "def": 168, "hp": 155 },
         "move1": ["おどろかす"],
@@ -9923,6 +11109,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "757":               {"dex":  757,"name": "ヤトウモリ", "nameEn": "Salandit",
+        "color": "黒",
         "types": ["どく", "ほのお"],
         "stats": { "atk": 136, "def": 80, "hp": 134 },
         "move1": ["どくづき", "ひのこ"],
@@ -9933,6 +11120,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "758":               {"dex":  758,"name": "エンニュート", "nameEn": "Salazzle",
+        "color": "黒",
         "types": ["どく", "ほのお"],
         "stats": { "atk": 228, "def": 130, "hp": 169 },
         "move1": ["どくづき", "やきつくす"],
@@ -9943,6 +11131,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "759":               {"dex":  759,"name": "ヌイコグマ", "nameEn": "Stufful",
+        "color": "桃",
         "types": ["ノーマル", "かくとう"],
         "stats": { "atk": 136, "def": 95, "hp": 172 },
         "move1": ["たいあたり", "とっしん"],
@@ -9953,6 +11142,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "760":               {"dex":  760,"name": "キテルグマ", "nameEn": "Bewear",
+        "color": "桃",
         "types": ["ノーマル", "かくとう"],
         "stats": { "atk": 226, "def": 141, "hp": 260 },
         "move1": ["たいあたり", "けたぐり", "シャドークロー"],
@@ -9963,6 +11153,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "761":               {"dex":  761,"name": "アマカジ", "nameEn": "Bounsweet",
+        "color": "紫",
         "types": ["くさ"],
         "stats": { "atk": 55, "def": 69, "hp": 123 },
         "move1": ["はっぱカッター", "あまえる"],
@@ -9973,6 +11164,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "762":               {"dex":  762,"name": "アママイコ", "nameEn": "Steenee",
+        "color": "紫",
         "types": ["くさ"],
         "stats": { "atk": 78, "def": 94, "hp": 141 },
         "move1": ["はっぱカッター", "あまえる"],
@@ -9983,6 +11175,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "763":               {"dex":  763,"name": "アマージョ", "nameEn": "Tsareena",
+        "color": "紫",
         "types": ["くさ"],
         "stats": { "atk": 222, "def": 195, "hp": 176 },
         "move1": ["はっぱカッター", "マジカルリーフ", "あまえる"],
@@ -9993,6 +11186,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "764":               {"dex":  764,"name": "キュワワー", "nameEn": "Comfey",
+        "color": "緑",
         "types": ["フェアリー"],
         "stats": { "atk": 165, "def": 215, "hp": 139 },
         "move1": ["めざめるパワー", "つるのムチ"],
@@ -10003,6 +11197,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "765":               {"dex":  765,"name": "ヤレユータン", "nameEn": "Oranguru",
+        "color": "白",
         "types": ["ノーマル", "エスパー"],
         "stats": { "atk": 168, "def": 192, "hp": 207 },
         "move1": ["あくび", "しねんのずつき", "ねんりき"],
@@ -10013,6 +11208,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "766":               {"dex":  766,"name": "ナゲツケサル", "nameEn": "Passimian",
+        "color": "白",
         "types": ["かくとう"],
         "stats": { "atk": 222, "def": 160, "hp": 225 },
         "move1": ["とっしん", "いわくだき", "カウンター"],
@@ -10023,6 +11219,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "767":               {"dex":  767,"name": "コソクムシ", "nameEn": "Wimpod",
+        "color": "灰",
         "types": ["むし", "みず"],
         "stats": { "atk": 67, "def": 74, "hp": 93 },
         "move1": ["むしのていこう"],
@@ -10033,6 +11230,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "768":               {"dex":  768,"name": "グソクムシャ", "nameEn": "Golisopod",
+        "color": "灰",
         "types": ["むし", "みず"],
         "stats": { "atk": 218, "def": 226, "hp": 181 },
         "move1": ["れんぞくぎり", "シャドークロー", "メタルクロー", "たきのぼり"],
@@ -10043,6 +11241,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "768-mega":          {"dex":  768,"name": "メガグソクムシャ", "nameEn": "Mega Golisopod",
+        "color": "灰",
         "types": ["むし", "はがね"],
         "stats": { "atk": 260, "def": 287, "hp": 181 },
         "move1": ["れんぞくぎり", "シャドークロー", "メタルクロー", "たきのぼり"],
@@ -10053,6 +11252,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "769":               {"dex":  769,"name": "スナバァ", "nameEn": "Sandygast",
+        "color": "茶",
         "types": ["ゴースト", "じめん"],
         "stats": { "atk": 120, "def": 118, "hp": 146 },
         "move1": ["マッドショット", "すなかけ", "おどろかす"],
@@ -10063,6 +11263,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "770":               {"dex":  770,"name": "シロデスナ", "nameEn": "Palossand",
+        "color": "茶",
         "types": ["ゴースト", "じめん"],
         "stats": { "atk": 178, "def": 178, "hp": 198 },
         "move1": ["マッドショット", "すなかけ", "おどろかす"],
@@ -10073,6 +11274,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "771":               {"dex":  771,"name": "ナマコブシ", "nameEn": "Pyukumuku",
+        "color": "黒",
         "types": ["みず"],
         "stats": { "atk": 97, "def": 224, "hp": 146 },
         "move1": ["カウンター", "みずびたし"],
@@ -10083,6 +11285,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "772":               {"dex":  772,"name": "タイプ:ヌル", "nameEn": "Type: Null",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 184, "def": 184, "hp": 216 },
         "move1": [],
@@ -10093,186 +11296,205 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "773-normal":        {"dex":  773,"name": "シルヴァディ(ノーマル)", "nameEn": "Silvally (Normal)",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": ["マルチアタック(普)"],
-        "LegacyMove2": [],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(普)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-fire":          {"dex":  773,"name": "シルヴァディ(ほのお)", "nameEn": "Silvally (Fire)",
+        "color": "灰",
         "types": ["ほのお"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": ["マルチアタック(炎)"],
-        "LegacyMove2": [],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(普)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-water":         {"dex":  773,"name": "シルヴァディ(みず)", "nameEn": "Silvally (Water)",
+        "color": "灰",
         "types": ["みず"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": ["マルチアタック(水)"],
-        "LegacyMove2": [],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(普)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-grass":         {"dex":  773,"name": "シルヴァディ(くさ)", "nameEn": "Silvally (Grass)",
+        "color": "灰",
         "types": ["くさ"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(草)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(草)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-electric":      {"dex":  773,"name": "シルヴァディ(でんき)", "nameEn": "Silvally (Electric)",
+        "color": "灰",
         "types": ["でんき"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(電)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(電)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-ice":           {"dex":  773,"name": "シルヴァディ(こおり)", "nameEn": "Silvally (Ice)",
+        "color": "灰",
         "types": ["こおり"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(氷)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(氷)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-fighting":      {"dex":  773,"name": "シルヴァディ(かくとう)", "nameEn": "Silvally (Fighting)",
+        "color": "灰",
         "types": ["かくとう"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(格)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(格)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-poison":        {"dex":  773,"name": "シルヴァディ(どく)", "nameEn": "Silvally (Poison)",
+        "color": "灰",
         "types": ["どく"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(毒)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(毒)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-ground":        {"dex":  773,"name": "シルヴァディ(じめん)", "nameEn": "Silvally (Ground)",
+        "color": "灰",
         "types": ["じめん"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(地)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(地)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-flying":        {"dex":  773,"name": "シルヴァディ(ひこう)", "nameEn": "Silvally (Flying)",
+        "color": "灰",
         "types": ["ひこう"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(飛)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(飛)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-psychic":       {"dex":  773,"name": "シルヴァディ(エスパー)", "nameEn": "Silvally (Psychic)",
+        "color": "灰",
         "types": ["エスパー"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(超)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(超)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-bug":           {"dex":  773,"name": "シルヴァディ(むし)", "nameEn": "Silvally (Bug)",
+        "color": "灰",
         "types": ["むし"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(虫)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(虫)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-rock":          {"dex":  773,"name": "シルヴァディ(いわ)", "nameEn": "Silvally (Rock)",
+        "color": "灰",
         "types": ["いわ"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(岩)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(岩)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-ghost":         {"dex":  773,"name": "シルヴァディ(ゴースト)", "nameEn": "Silvally (Ghost)",
+        "color": "灰",
         "types": ["ゴースト"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(霊)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(霊)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-dragon":        {"dex":  773,"name": "シルヴァディ(ドラゴン)", "nameEn": "Silvally (Dragon)",
+        "color": "灰",
         "types": ["ドラゴン"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(竜)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(竜)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-dark":          {"dex":  773,"name": "シルヴァディ(あく)", "nameEn": "Silvally (Dark)",
+        "color": "灰",
         "types": ["あく"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(悪)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(悪)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-steel":         {"dex":  773,"name": "シルヴァディ(はがね)", "nameEn": "Silvally (Steel)",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(鋼)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(鋼)"],
         "released": false,
         "category": ["legendary"]
     },
     "773-fairy":         {"dex":  773,"name": "シルヴァディ(フェアリー)", "nameEn": "Silvally (Fairy)",
+        "color": "灰",
         "types": ["フェアリー"],
         "stats": { "atk": 198, "def": 198, "hp": 216 },
-        "move1": [],
+        "move1": ["とっしん", "シャドークロー", "エアスラッシュ", "きんぞくおん", "ほのおのキバ", "かみなりのキバ", "こおりのキバ", "バークアウト", "かみつく"],
         "LegacyMove1": [],
-        "move2": [],
-        "move2": ["マルチアタック(妖)"],
+        "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
+        "LegacyMove2": ["マルチアタック(妖)"],
         "released": false,
         "category": ["legendary"]
     },
     "774-meteor":        {"dex":  774,"name": "メテノ(りゅうせい)", "nameEn": "Minior (Meteor)",
+        "color": "茶",
         "types": ["いわ", "ひこう"],
         "stats": { "atk": 116, "def": 194, "hp": 155 },
         "move1": ["とっしん", "ころがる"],
@@ -10282,7 +11504,74 @@ const POKEMON_DATA = {
         "released": true,
         "category": ["normal"]
     },
-    "774-core":          {"dex":  774,"name": "メテノ(コア)", "nameEn": "Minior (Rock)",
+    "774-core-red":          {"dex":  774,"name": "メテノ(あかいろ)", "nameEn": "Minior (Red)",
+        "color": "赤",
+        "types": ["いわ", "ひこう"],
+        "stats": { "atk": 218, "def": 131, "hp": 155 },
+        "move1": ["とっしん", "ころがる"],
+        "LegacyMove1": [],
+        "move2": ["アクロバット", "げんしのちから", "パワージェム"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "774-core-orange":          {"dex":  774,"name": "メテノ(だいだいいろ)", "nameEn": "Minior (Orange)",
+        "color": "赤",
+        "types": ["いわ", "ひこう"],
+        "stats": { "atk": 218, "def": 131, "hp": 155 },
+        "move1": ["とっしん", "ころがる"],
+        "LegacyMove1": [],
+        "move2": ["アクロバット", "げんしのちから", "パワージェム"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "774-core-yellow":          {"dex":  774,"name": "メテノ(きいろ)", "nameEn": "Minior (Yellow)",
+        "color": "黄",
+        "types": ["いわ", "ひこう"],
+        "stats": { "atk": 218, "def": 131, "hp": 155 },
+        "move1": ["とっしん", "ころがる"],
+        "LegacyMove1": [],
+        "move2": ["アクロバット", "げんしのちから", "パワージェム"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "774-core-green":          {"dex":  774,"name": "メテノ(みどりいろ)", "nameEn": "Minior (Green)",
+        "color": "緑",
+        "types": ["いわ", "ひこう"],
+        "stats": { "atk": 218, "def": 131, "hp": 155 },
+        "move1": ["とっしん", "ころがる"],
+        "LegacyMove1": [],
+        "move2": ["アクロバット", "げんしのちから", "パワージェム"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "774-core-blue":          {"dex":  774,"name": "メテノ(みずいろ)", "nameEn": "Minior (Blue)",
+        "color": "青",
+        "types": ["いわ", "ひこう"],
+        "stats": { "atk": 218, "def": 131, "hp": 155 },
+        "move1": ["とっしん", "ころがる"],
+        "LegacyMove1": [],
+        "move2": ["アクロバット", "げんしのちから", "パワージェム"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "774-core-indigo":          {"dex":  774,"name": "メテノ(あおいろ)", "nameEn": "Minior (Indigo)",
+        "color": "青",
+        "types": ["いわ", "ひこう"],
+        "stats": { "atk": 218, "def": 131, "hp": 155 },
+        "move1": ["とっしん", "ころがる"],
+        "LegacyMove1": [],
+        "move2": ["アクロバット", "げんしのちから", "パワージェム"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "774-core-violet":          {"dex":  774,"name": "メテノ(むらさきいろ)", "nameEn": "Minior (Violet)",
+        "color": "紫",
         "types": ["いわ", "ひこう"],
         "stats": { "atk": 218, "def": 131, "hp": 155 },
         "move1": ["とっしん", "ころがる"],
@@ -10293,6 +11582,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "775":               {"dex":  775,"name": "ネッコアラ", "nameEn": "Komala",
+        "color": "青",
         "types": ["ノーマル"],
         "stats": { "atk": 216, "def": 165, "hp": 163 },
         "move1": ["あくび", "ころがる"],
@@ -10303,6 +11593,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "776":               {"dex":  776,"name": "バクガメス", "nameEn": "Turtonator",
+        "color": "赤",
         "types": ["ほのお", "ドラゴン"],
         "stats": { "atk": 165, "def": 215, "hp": 155 },
         "move1": ["ひのこ", "ほのおのうず", "やきつくす"],
@@ -10313,6 +11604,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "777":               {"dex":  777,"name": "トゲデマル", "nameEn": "Togedemaru",
+        "color": "灰",
         "types": ["でんき", "はがね"],
         "stats": { "atk": 190, "def": 145, "hp": 163 },
         "move1": ["でんきショック", "スパーク"],
@@ -10323,6 +11615,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "778-disguised":     {"dex":  778,"name": "ミミッキュ(ばけた)", "nameEn": "Mimikyu (Disguised)",
+        "color": "黄",
         "types": ["ゴースト", "フェアリー"],
         "stats": { "atk": 177, "def": 199, "hp": 146 },
         "move1": ["シャドークロー", "たたりめ"],
@@ -10333,6 +11626,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "778-busted":        {"dex":  778,"name": "ミミッキュ(ばれた)", "nameEn": "Mimikyu (Busted)",
+        "color": "黄",
         "types": ["ゴースト", "フェアリー"],
         "stats": { "atk": 177, "def": 199, "hp": 146 },
         "move1": ["シャドークロー", "たたりめ"],
@@ -10343,6 +11637,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "779":               {"dex":  779,"name": "ハギギシリ", "nameEn": "Bruxish",
+        "color": "桃",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 208, "def": 145, "hp": 169 },
         "move1": ["みずでっぽう", "ねんりき", "かみつく"],
@@ -10353,6 +11648,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "780":               {"dex":  780,"name": "ジジーロン", "nameEn": "Drampa",
+        "color": "白",
         "types": ["ノーマル", "ドラゴン"],
         "stats": { "atk": 231, "def": 164, "hp": 186 },
         "move1": ["じんつうりき", "りゅうのいぶき"],
@@ -10363,6 +11659,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "780-mega":          {"dex":  780,"name": "メガジジーロン", "nameEn": "Mega Drampa",
+        "color": "黒",
         "types": ["ノーマル", "ドラゴン"],
         "stats": { "atk": 278, "def": 210, "hp": 186 },
         "move1": ["じんつうりき", "りゅうのいぶき"],
@@ -10373,6 +11670,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "781":               {"dex":  781,"name": "ダダリン", "nameEn": "Dhelmise",
+        "color": "緑",
         "types": ["ゴースト", "くさ"],
         "stats": { "atk": 233, "def": 179, "hp": 172 },
         "move1": ["おどろかす", "シャドークロー", "きんぞくおん"],
@@ -10383,6 +11681,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "782":               {"dex":  782,"name": "ジャラコ", "nameEn": "Jangmo-o",
+        "color": "灰",
         "types": ["ドラゴン"],
         "stats": { "atk": 102, "def": 108, "hp": 128 },
         "move1": ["たいあたり", "ドラゴンテール"],
@@ -10393,6 +11692,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "783":               {"dex":  783,"name": "ジャランゴ", "nameEn": "Hakamo-o",
+        "color": "灰",
         "types": ["ドラゴン", "かくとう"],
         "stats": { "atk": 145, "def": 162, "hp": 146 },
         "move1": ["たいあたり", "ドラゴンテール"],
@@ -10403,6 +11703,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "784":               {"dex":  784,"name": "ジャラランガ", "nameEn": "Kommo-o",
+        "color": "灰",
         "types": ["ドラゴン", "かくとう"],
         "stats": { "atk": 222, "def": 240, "hp": 181 },
         "move1": ["どくづき", "きんぞくおん", "ドラゴンテール"],
@@ -10413,6 +11714,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "785":               {"dex":  785,"name": "カプ・コケコ", "nameEn": "Tapu Koko",
+        "color": "黄",
         "types": ["でんき", "フェアリー"],
         "stats": { "atk": 250, "def": 181, "hp": 172 },
         "move1": ["でんこうせっか", "ボルトチェンジ"],
@@ -10423,6 +11725,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "786":               {"dex":  786,"name": "カプ・テテフ", "nameEn": "Tapu Lele",
+        "color": "桃",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 259, "def": 208, "hp": 172 },
         "move1": ["おどろかす", "ねんりき"],
@@ -10433,6 +11736,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "787":               {"dex":  787,"name": "カプ・ブルル", "nameEn": "Tapu Bulu",
+        "color": "赤",
         "types": ["くさ", "フェアリー"],
         "stats": { "atk": 249, "def": 215, "hp": 172 },
         "move1": ["いわくだき", "タネマシンガン"],
@@ -10443,6 +11747,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "788":               {"dex":  788,"name": "カプ・レヒレ", "nameEn": "Tapu Fini",
+        "color": "紫",
         "types": ["みず", "フェアリー"],
         "stats": { "atk": 189, "def": 254, "hp": 172 },
         "move1": ["めざめるパワー", "みずでっぽう"],
@@ -10453,6 +11758,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "789":               {"dex":  789,"name": "コスモッグ", "nameEn": "Cosmog",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 54, "def": 57, "hp": 125 },
         "move1": ["はねる"],
@@ -10463,6 +11769,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "790":               {"dex":  790,"name": "コスモウム", "nameEn": "Cosmoem",
+        "color": "青",
         "types": ["エスパー"],
         "stats": { "atk": 54, "def": 242, "hp": 125 },
         "move1": ["はねる"],
@@ -10473,6 +11780,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "791":               {"dex":  791,"name": "ソルガレオ", "nameEn": "Solgaleo",
+        "color": "白",
         "types": ["エスパー", "はがね"],
         "stats": { "atk": 255, "def": 191, "hp": 264 },
         "move1": ["ほのおのうず", "しねんのずつき"],
@@ -10483,6 +11791,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "792":               {"dex":  792,"name": "ルナアーラ", "nameEn": "Lunala",
+        "color": "紫",
         "types": ["エスパー", "ゴースト"],
         "stats": { "atk": 255, "def": 191, "hp": 264 },
         "move1": ["エアスラッシュ", "シャドークロー", "ねんりき"],
@@ -10493,6 +11802,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "793":               {"dex":  793,"name": "ウツロイド", "nameEn": "Nihilego",
+        "color": "白",
         "types": ["いわ", "どく"],
         "stats": { "atk": 249, "def": 210, "hp": 240 },
         "move1": ["はたく", "ようかいえき", "どくづき"],
@@ -10503,6 +11813,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "794":               {"dex":  794,"name": "マッシブーン", "nameEn": "Buzzwole",
+        "color": "赤",
         "types": ["むし", "かくとう"],
         "stats": { "atk": 236, "def": 196, "hp": 216 },
         "move1": ["カウンター", "どくづき"],
@@ -10513,6 +11824,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "795":               {"dex":  795,"name": "フェローチェ", "nameEn": "Pheromosa",
+        "color": "白",
         "types": ["むし", "かくとう"],
         "stats": { "atk": 316, "def": 85, "hp": 174 },
         "move1": ["けたぐり", "むしくい"],
@@ -10523,6 +11835,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "796":               {"dex":  796,"name": "デンジュモク", "nameEn": "Xurkitree",
+        "color": "黒",
         "types": ["でんき"],
         "stats": { "atk": 330, "def": 144, "hp": 195 },
         "move1": ["でんきショック", "スパーク"],
@@ -10533,6 +11846,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "797":               {"dex":  797,"name": "テッカグヤ", "nameEn": "Celesteela",
+        "color": "緑",
         "types": ["はがね", "ひこう"],
         "stats": { "atk": 207, "def": 199, "hp": 219 },
         "move1": ["エアスラッシュ", "うちおとす"],
@@ -10543,6 +11857,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "798":               {"dex":  798,"name": "カミツルギ", "nameEn": "Kartana",
+        "color": "白",
         "types": ["くさ", "はがね"],
         "stats": { "atk": 323, "def": 182, "hp": 139 },
         "move1": ["エアスラッシュ", "れんぞくぎり", "はっぱカッター"],
@@ -10553,6 +11868,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "799":               {"dex":  799,"name": "アクジキング", "nameEn": "Guzzlord",
+        "color": "黒",
         "types": ["あく", "ドラゴン"],
         "stats": { "atk": 188, "def": 99, "hp": 440 },
         "move1": ["ドラゴンテール", "バークアウト"],
@@ -10563,6 +11879,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "800":               {"dex":  800,"name": "ネクロズマ", "nameEn": "Necrozma",
+        "color": "黒",
         "types": ["エスパー"],
         "stats": { "atk": 251, "def": 195, "hp": 219 },
         "move1": ["シャドークロー", "メタルクロー", "サイコカッター"],
@@ -10573,6 +11890,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "ub"]
     },
     "800-dusk":          {"dex":  800,"name": "ネクロズマ(たそがれ)", "nameEn": "Necrozma (Dusk Mane)",
+        "color": "黄",
         "types": ["エスパー", "はがね"],
         "stats": { "atk": 277, "def": 220, "hp": 200 },
         "move1": ["シャドークロー", "メタルクロー", "サイコカッター"],
@@ -10583,6 +11901,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "ub"]
     },
     "800-dawn":          {"dex":  800,"name": "ネクロズマ(あかつき)", "nameEn": "Necrozma (Dawn Wings)",
+        "color": "青",
         "types": ["エスパー", "ゴースト"],
         "stats": { "atk": 277, "def": 220, "hp": 200 },
         "move1": ["シャドークロー", "メタルクロー", "サイコカッター"],
@@ -10593,6 +11912,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "ub"]
     },
     "800-ultra":         {"dex":  800,"name": "ネクロズマ(ウルトラ)", "nameEn": "Necrozma (Ultra)",
+        "color": "黄",
         "types": ["エスパー", "ドラゴン"],
         "stats": { "atk": 337, "def": 196, "hp": 200 },
         "move1": [],
@@ -10603,6 +11923,18 @@ const POKEMON_DATA = {
         "category": ["legendary", "ub"]
     },
     "801":               {"dex":  801,"name": "マギアナ", "nameEn": "Magearna",
+        "color": "灰",
+        "types": ["はがね", "フェアリー"],
+        "stats": { "atk": 246, "def": 225, "hp": 190 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["mythical"]
+    },
+    "801-original":               {"dex":  801,"name": "マギアナ(500ねんまえ)", "nameEn": "Magearna (Oiginal Color)",
+        "color": "赤",
         "types": ["はがね", "フェアリー"],
         "stats": { "atk": 246, "def": 225, "hp": 190 },
         "move1": [],
@@ -10613,6 +11945,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "801-mega":          {"dex":  801,"name": "メガマギアナ", "nameEn": "Mega Magearna",
+        "color": "赤",
         "types": ["はがね", "フェアリー"],
         "stats": { "atk": 342, "def": 239, "hp": 190 },
         "move1": [],
@@ -10623,6 +11956,7 @@ const POKEMON_DATA = {
         "category": ["mythical", "mega"]
     },
     "802":               {"dex":  802,"name": "マーシャドー", "nameEn": "Marshadow",
+        "color": "灰",
         "types": ["かくとう", "ゴースト"],
         "stats": { "atk": 265, "def": 190, "hp": 207 },
         "move1": ["カウンター", "どくづき", "シャドークロー", "ふいうち"],
@@ -10633,6 +11967,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "803":               {"dex":  803,"name": "ベベノム", "nameEn": "Poipole",
+        "color": "紫",
         "types": ["どく"],
         "stats": { "atk": 145, "def": 133, "hp": 167 },
         "move1": ["つつく", "どくづき"],
@@ -10643,6 +11978,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "804":               {"dex":  804,"name": "アーゴヨン", "nameEn": "Naganadel",
+        "color": "紫",
         "types": ["どく", "ドラゴン"],
         "stats": { "atk": 263, "def": 159, "hp": 177 },
         "move1": ["エアスラッシュ", "どくづき"],
@@ -10653,6 +11989,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "805":               {"dex":  805,"name": "ツンデツンデ", "nameEn": "Stakataka",
+        "color": "灰",
         "types": ["いわ", "はがね"],
         "stats": { "atk": 213, "def": 298, "hp": 156 },
         "move1": ["とっしん", "いわおとし"],
@@ -10663,6 +12000,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "806":               {"dex":  806,"name": "ズガドーン", "nameEn": "Blacephalon",
+        "color": "白",
         "types": ["ほのお", "ゴースト"],
         "stats": { "atk": 315, "def": 148, "hp": 142 },
         "move1": ["おどろかす", "やきつくす"],
@@ -10673,6 +12011,7 @@ const POKEMON_DATA = {
         "category": ["ub"]
     },
     "807":               {"dex":  807,"name": "ゼラオラ", "nameEn": "Zeraora",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 252, "def": 177, "hp": 204 },
         "move1": ["スパーク", "ボルトチェンジ"],
@@ -10683,6 +12022,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "807-mega":          {"dex":  807,"name": "メガゼラオラ", "nameEn": "Mega Zeraora",
+        "color": "黒",
         "types": ["でんき"],
         "stats": { "atk": 361, "def": 180, "hp": 204 },
         "move1": ["スパーク", "ボルトチェンジ"],
@@ -10693,6 +12033,7 @@ const POKEMON_DATA = {
         "category": ["mythical", "mega"]
     },
     "808":               {"dex":  808,"name": "メルタン", "nameEn": "Meltan",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 118, "def": 99, "hp": 130 },
         "move1": ["でんきショック"],
@@ -10703,6 +12044,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "809":               {"dex":  809,"name": "メルメタル", "nameEn": "Melmetal",
+        "color": "灰",
         "types": ["はがね"],
         "stats": { "atk": 226, "def": 190, "hp": 264 },
         "move1": ["でんきショック"],
@@ -10713,6 +12055,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "810":               {"dex":  810,"name": "サルノリ", "nameEn": "Grookey",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 122, "def": 91, "hp": 137 },
         "move1": ["ひっかく", "はっぱカッター"],
@@ -10723,6 +12066,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "811":               {"dex":  811,"name": "バチンキー", "nameEn": "Thwackey",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 165, "def": 134, "hp": 172 },
         "move1": ["ひっかく", "はっぱカッター"],
@@ -10733,6 +12077,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "812":               {"dex":  812,"name": "ゴリランダー", "nameEn": "Rillaboom",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 239, "def": 168, "hp": 225 },
         "move1": ["ひっかく", "はっぱカッター"],
@@ -10743,6 +12088,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "813":               {"dex":  813,"name": "ヒバニー", "nameEn": "Scorbunny",
+        "color": "白",
         "types": ["ほのお"],
         "stats": { "atk": 132, "def": 79, "hp": 137 },
         "move1": ["たいあたり", "ほのおのうず"],
@@ -10753,6 +12099,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "814":               {"dex":  814,"name": "ラビフット", "nameEn": "Raboot",
+        "color": "灰",
         "types": ["ほのお"],
         "stats": { "atk": 170, "def": 125, "hp": 163 },
         "move1": ["たいあたり", "ほのおのうず"],
@@ -10763,6 +12110,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "815":               {"dex":  815,"name": "エースバーン", "nameEn": "Cinderace",
+        "color": "白",
         "types": ["ほのお"],
         "stats": { "atk": 238, "def": 163, "hp": 190 },
         "move1": ["たいあたり", "ほのおのうず"],
@@ -10773,6 +12121,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "816":               {"dex":  816,"name": "メッソン", "nameEn": "Sobble",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 132, "def": 79, "hp": 137 },
         "move1": ["はたく", "みずでっぽう"],
@@ -10783,6 +12132,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "817":               {"dex":  817,"name": "ジメレオン", "nameEn": "Drizzile",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 186, "def": 113, "hp": 163 },
         "move1": ["はたく", "みずでっぽう"],
@@ -10793,6 +12143,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "818":               {"dex":  818,"name": "インテレオン", "nameEn": "Inteleon",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 262, "def": 142, "hp": 172 },
         "move1": ["はたく", "みずでっぽう"],
@@ -10803,6 +12154,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "819":               {"dex":  819,"name": "ホシガリス", "nameEn": "Skwovet",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 95, "def": 86, "hp": 172 },
         "move1": ["たいあたり", "タネマシンガン", "かみつく"],
@@ -10813,6 +12165,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "820":               {"dex":  820,"name": "ヨクバリス", "nameEn": "Greedent",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 160, "def": 156, "hp": 260 },
         "move1": ["たいあたり", "マッドショット", "タネマシンガン", "かみつく"],
@@ -10823,6 +12176,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "821":               {"dex":  821,"name": "ココガラ", "nameEn": "Rookidee",
+        "color": "青",
         "types": ["ひこう"],
         "stats": { "atk": 88, "def": 67, "hp": 116 },
         "move1": ["つつく", "エアスラッシュ", "すなかけ"],
@@ -10833,6 +12187,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "822":               {"dex":  822,"name": "アオガラス", "nameEn": "Corvisquire",
+        "color": "青",
         "types": ["ひこう"],
         "stats": { "atk": 129, "def": 110, "hp": 169 },
         "move1": ["つつく", "エアスラッシュ", "すなかけ"],
@@ -10843,6 +12198,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "823":               {"dex":  823,"name": "アーマーガア", "nameEn": "Corviknight",
+        "color": "紫",
         "types": ["ひこう", "はがね"],
         "stats": { "atk": 163, "def": 192, "hp": 221 },
         "move1": ["エアスラッシュ", "すなかけ", "はがねのつばさ"],
@@ -10853,6 +12209,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "824":               {"dex":  824,"name": "サッチムシ", "nameEn": "Blipbug",
+        "color": "青",
         "types": ["むし"],
         "stats": { "atk": 46, "def": 67, "hp": 93 },
         "move1": ["むしのていこう"],
@@ -10863,6 +12220,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "825":               {"dex":  825,"name": "レドームシ", "nameEn": "Dottler",
+        "color": "黄",
         "types": ["むし", "エスパー"],
         "stats": { "atk": 87, "def": 157, "hp": 137 },
         "move1": ["むしのていこう", "ねんりき"],
@@ -10873,6 +12231,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "826":               {"dex":  826,"name": "イオルブ", "nameEn": "Orbeetle",
+        "color": "赤",
         "types": ["むし", "エスパー"],
         "stats": { "atk": 156, "def": 240, "hp": 155 },
         "move1": ["むしのていこう", "ねんりき", "サイコカッター"],
@@ -10883,6 +12242,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "827":               {"dex":  827,"name": "クスネ", "nameEn": "Nickit",
+        "color": "茶",
         "types": ["あく"],
         "stats": { "atk": 85, "def": 82, "hp": 120 },
         "move1": ["でんこうせっか", "バークアウト", "ふいうち"],
@@ -10893,6 +12253,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "828":               {"dex":  828,"name": "フォクスライ", "nameEn": "Thievul",
+        "color": "茶",
         "types": ["あく"],
         "stats": { "atk": 172, "def": 164, "hp": 172 },
         "move1": ["でんこうせっか", "バークアウト", "ふいうち"],
@@ -10903,6 +12264,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "829":               {"dex":  829,"name": "ヒメンカ", "nameEn": "Gossifleur",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 70, "def": 104, "hp": 120 },
         "move1": ["はっぱカッター", "タネマシンガン"],
@@ -10913,6 +12275,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "830":               {"dex":  830,"name": "ワタシラガ", "nameEn": "Eldegoss",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 148, "def": 211, "hp": 155 },
         "move1": ["はっぱカッター", "タネマシンガン"],
@@ -10923,6 +12286,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "831":               {"dex":  831,"name": "ウールー", "nameEn": "Wooloo",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 76, "def": 97, "hp": 123 },
         "move1": ["たいあたり", "とっしん"],
@@ -10933,6 +12297,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "832":               {"dex":  832,"name": "バイウールー", "nameEn": "Dubwool",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 159, "def": 198, "hp": 176 },
         "move1": ["たいあたり", "とっしん", "にどげり"],
@@ -10943,6 +12308,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "833":               {"dex":  833,"name": "カムカメ", "nameEn": "Chewtle",
+        "color": "緑",
         "types": ["みず"],
         "stats": { "atk": 114, "def": 85, "hp": 137 },
         "move1": [],
@@ -10953,6 +12319,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "834":               {"dex":  834,"name": "カジリガメ", "nameEn": "Drednaw",
+        "color": "緑",
         "types": ["みず", "いわ"],
         "stats": { "atk": 213, "def": 164, "hp": 207 },
         "move1": [],
@@ -10963,6 +12330,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "835":               {"dex":  835,"name": "ワンパチ", "nameEn": "Yamper",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 80, "def": 90, "hp": 153 },
         "move1": ["スパーク", "かみつく"],
@@ -10973,6 +12341,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "836":               {"dex":  836,"name": "パルスワン", "nameEn": "Boltund",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 197, "def": 131, "hp": 170 },
         "move1": ["スパーク", "ボルトチェンジ", "かみつく"],
@@ -10983,6 +12352,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "837":               {"dex":  837,"name": "タンドン", "nameEn": "Rolycoly",
+        "color": "黒",
         "types": ["いわ"],
         "stats": { "atk": 73, "def": 91, "hp": 102 },
         "move1": ["たいあたり", "うちおとす"],
@@ -10993,6 +12363,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "838":               {"dex":  838,"name": "トロッゴン", "nameEn": "Carkol",
+        "color": "黒",
         "types": ["いわ", "ほのお"],
         "stats": { "atk": 114, "def": 157, "hp": 190 },
         "move1": ["たいあたり", "うちおとす"],
@@ -11003,6 +12374,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "839":               {"dex":  839,"name": "セキタンザン", "nameEn": "Coalossal",
+        "color": "黒",
         "types": ["いわ", "ほのお"],
         "stats": { "atk": 146, "def": 198, "hp": 242 },
         "move1": ["うちおとす", "ほのおのうず"],
@@ -11013,6 +12385,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "840":               {"dex":  840,"name": "カジッチュ", "nameEn": "Applin",
+        "color": "緑",
         "types": ["くさ", "ドラゴン"],
         "stats": { "atk": 71, "def": 116, "hp": 120 },
         "move1": ["おどろかす"],
@@ -11023,6 +12396,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "841":               {"dex":  841,"name": "アップリュー", "nameEn": "Flapple",
+        "color": "緑",
         "types": ["くさ", "ドラゴン"],
         "stats": { "atk": 214, "def": 144, "hp": 172 },
         "move1": ["タネマシンガン", "りゅうのいぶき"],
@@ -11033,6 +12407,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "842":               {"dex":  842,"name": "タルップル", "nameEn": "Appletun",
+        "color": "緑",
         "types": ["くさ", "ドラゴン"],
         "stats": { "atk": 178, "def": 146, "hp": 242 },
         "move1": ["おどろかす", "タネマシンガン"],
@@ -11043,6 +12418,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "843":               {"dex":  843,"name": "スナヘビ", "nameEn": "Silicobra",
+        "color": "緑",
         "types": ["じめん"],
         "stats": { "atk": 103, "def": 123, "hp": 141 },
         "move1": ["どろかけ", "マッドショット"],
@@ -11053,6 +12429,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "844":               {"dex":  844,"name": "サダイジャ", "nameEn": "Sandaconda",
+        "color": "緑",
         "types": ["じめん"],
         "stats": { "atk": 202, "def": 207, "hp": 176 },
         "move1": ["どろかけ", "マッドショット"],
@@ -11063,6 +12440,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "845":               {"dex":  845,"name": "ウッウ", "nameEn": "Cramorant",
+        "color": "青",
         "types": ["ひこう", "みず"],
         "stats": { "atk": 173, "def": 163, "hp": 172 },
         "move1": ["つつく", "みずでっぽう"],
@@ -11073,6 +12451,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "846":               {"dex":  846,"name": "サシカマス", "nameEn": "Arrokuda",
+        "color": "茶",
         "types": ["みず"],
         "stats": { "atk": 118, "def": 72, "hp": 121 },
         "move1": ["つつく", "たきのぼり", "かみつく"],
@@ -11083,6 +12462,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "847":               {"dex":  847,"name": "カマスジョー", "nameEn": "Barraskewda",
+        "color": "茶",
         "types": ["みず"],
         "stats": { "atk": 258, "def": 127, "hp": 156 },
         "move1": ["つつく", "たきのぼり", "かみつく"],
@@ -11093,6 +12473,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "848":               {"dex":  848,"name": "エレズン", "nameEn": "Toxel",
+        "color": "紫",
         "types": ["でんき", "どく"],
         "stats": { "atk": 97, "def": 65, "hp": 120 },
         "move1": ["ようかいえき"],
@@ -11103,6 +12484,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "849-amped":         {"dex":  849,"name": "ストリンダー(ハイ)", "nameEn": "Toxtricity (Amped)",
+        "color": "紫",
         "types": ["でんき", "どく"],
         "stats": { "atk": 224, "def": 140, "hp": 181 },
         "move1": ["ようかいえき", "どくづき", "スパーク"],
@@ -11113,6 +12495,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "849-low":           {"dex":  849,"name": "ストリンダー(ロー)", "nameEn": "Toxtricity (Low Key)",
+        "color": "紫",
         "types": ["でんき", "どく"],
         "stats": { "atk": 224, "def": 140, "hp": 181 },
         "move1": ["ようかいえき", "どくづき", "スパーク"],
@@ -11123,6 +12506,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "850":               {"dex":  850,"name": "ヤクデ", "nameEn": "Sizzlipede",
+        "color": "赤",
         "types": ["ほのお", "むし"],
         "stats": { "atk": 118, "def": 90, "hp": 137 },
         "move1": ["むしくい", "ひのこ"],
@@ -11133,6 +12517,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "851":               {"dex":  851,"name": "マルヤクデ", "nameEn": "Centiskorch",
+        "color": "赤",
         "types": ["ほのお", "むし"],
         "stats": { "atk": 220, "def": 158, "hp": 225 },
         "move1": ["むしくい", "ひのこ"],
@@ -11143,6 +12528,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "852":               {"dex":  852,"name": "タタッコ", "nameEn": "Clobbopus",
+        "color": "茶",
         "types": ["かくとう"],
         "stats": { "atk": 121, "def": 103, "hp": 137 },
         "move1": ["いわくだき"],
@@ -11153,6 +12539,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "853":               {"dex":  853,"name": "オトスパス", "nameEn": "Grapploct",
+        "color": "青",
         "types": ["かくとう"],
         "stats": { "atk": 209, "def": 162, "hp": 190 },
         "move1": ["いわくだき", "たきのぼり"],
@@ -11163,6 +12550,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "854":               {"dex":  854,"name": "ヤバチャ", "nameEn": "Sinistea",
+        "color": "紫",
         "types": ["ゴースト"],
         "stats": { "atk": 134, "def": 96, "hp": 120 },
         "move1": ["おどろかす", "ふいうち"],
@@ -11173,6 +12561,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "855":               {"dex":  855,"name": "ポットデス", "nameEn": "Polteageist",
+        "color": "紫",
         "types": ["ゴースト"],
         "stats": { "atk": 248, "def": 189, "hp": 155 },
         "move1": ["おどろかす", "たたりめ", "ふいうち"],
@@ -11183,6 +12572,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "856":               {"dex":  856,"name": "ミブリム", "nameEn": "Hatenna",
+        "color": "桃",
         "types": ["エスパー"],
         "stats": { "atk": 98, "def": 93, "hp": 123 },
         "move1": ["ねんりき", "あまえる"],
@@ -11193,6 +12583,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "857":               {"dex":  857,"name": "テブリム", "nameEn": "Hattrem",
+        "color": "桃",
         "types": ["エスパー"],
         "stats": { "atk": 153, "def": 133, "hp": 149 },
         "move1": ["ねんりき", "あまえる"],
@@ -11203,6 +12594,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "858":               {"dex":  858,"name": "ブリムオン", "nameEn": "Hatterene",
+        "color": "桃",
         "types": ["エスパー", "フェアリー"],
         "stats": { "atk": 237, "def": 182, "hp": 149 },
         "move1": ["ねんりき", "サイコカッター", "あまえる"],
@@ -11213,6 +12605,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "859":               {"dex":  859,"name": "ベロバー", "nameEn": "Impidimp",
+        "color": "桃",
         "types": ["あく", "フェアリー"],
         "stats": { "atk": 103, "def": 69, "hp": 128 },
         "move1": ["かみつく", "ふいうち"],
@@ -11223,6 +12616,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "860":               {"dex":  860,"name": "ギモー", "nameEn": "Morgrem",
+        "color": "桃",
         "types": ["あく", "フェアリー"],
         "stats": { "atk": 145, "def": 102, "hp": 163 },
         "move1": ["かみつく", "ふいうち"],
@@ -11233,6 +12627,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "861":               {"dex":  861,"name": "オーロンゲ", "nameEn": "Grimmsnarl",
+        "color": "紫",
         "types": ["あく", "フェアリー"],
         "stats": { "atk": 227, "def": 139, "hp": 216 },
         "move1": ["けたぐり", "ふいうち", "かみつく"],
@@ -11243,6 +12638,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "862":               {"dex":  862,"name": "タチフサグマ", "nameEn": "Obstagoon",
+        "color": "灰",
         "types": ["あく", "ノーマル"],
         "stats": { "atk": 180, "def": 194, "hp": 212 },
         "move1": ["カウンター", "したでなめる"],
@@ -11253,6 +12649,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "863":               {"dex":  863,"name": "ニャイキング", "nameEn": "Perrserker",
+        "color": "茶",
         "types": ["はがね"],
         "stats": { "atk": 195, "def": 162, "hp": 172 },
         "move1": ["シャドークロー", "メタルクロー", "きんぞくおん"],
@@ -11263,6 +12660,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "864":               {"dex":  864,"name": "サニゴーン", "nameEn": "Cursola",
+        "color": "白",
         "types": ["ゴースト"],
         "stats": { "atk": 253, "def": 182, "hp": 155 },
         "move1": ["たいあたり", "おどろかす"],
@@ -11273,6 +12671,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "865":               {"dex":  865,"name": "ネギガナイト", "nameEn": "Sirfetch'd",
+        "color": "白",
         "types": ["かくとう"],
         "stats": { "atk": 248, "def": 176, "hp": 158 },
         "move1": ["カウンター", "れんぞくぎり"],
@@ -11283,6 +12682,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "866":               {"dex":  866,"name": "バリコオル", "nameEn": "Mr. Rime",
+        "color": "紫",
         "types": ["こおり", "エスパー"],
         "stats": { "atk": 212, "def": 179, "hp": 190 },
         "move1": ["ねんりき", "しねんのずつき", "こおりのつぶて"],
@@ -11293,6 +12693,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "867":               {"dex":  867,"name": "デスバーン", "nameEn": "Runerigus",
+        "color": "灰",
         "types": ["じめん", "ゴースト"],
         "stats": { "atk": 163, "def": 237, "hp": 151 },
         "move1": ["おどろかす", "シャドークロー"],
@@ -11303,6 +12704,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "868":               {"dex":  868,"name": "マホミル", "nameEn": "Milcery",
+        "color": "白",
         "types": ["フェアリー"],
         "stats": { "atk": 90, "def": 97, "hp": 128 },
         "move1": [],
@@ -11312,7 +12714,96 @@ const POKEMON_DATA = {
         "released": false,
         "category": ["normal"]
     },
-    "869":               {"dex":  869,"name": "マホイップ", "nameEn": "Alcremie",
+    "869-vanilla":               {"dex":  869,"name": "マホイップ(ミルキィバニラ)", "nameEn": "Alcremie (Vanilla Cream)",
+        "color": "白",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-ruby-cream":               {"dex":  869,"name": "マホイップ(ミルキィルビー)", "nameEn": "Alcremie (Ruby Cream)",
+        "color": "桃",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-matcha":               {"dex":  869,"name": "マホイップ(ミルキィまっちゃ)", "nameEn": "Alcremie (Matcha Cream)",
+        "color": "緑",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-mint":               {"dex":  869,"name": "マホイップ(ミルキィミント)", "nameEn": "Alcremie (Mint Cream)",
+        "color": "青",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-lemon":               {"dex":  869,"name": "マホイップ(ミルキィレモン)", "nameEn": "Alcremie (Lemon Cream)",
+        "color": "黄",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-salted":               {"dex":  869,"name": "マホイップ(ミルキィソルト)", "nameEn": "Alcremie (Salted Cream)",
+        "color": "白",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-ruby-swirl":               {"dex":  869,"name": "マホイップ(ルビーミックス)", "nameEn": "Alcremie (Ruby Swirl)",
+        "color": "黄",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-caramel":               {"dex":  869,"name": "マホイップ(キャラメルミックス)", "nameEn": "Alcremie (Caramel Swirl)",
+        "color": "茶",
+        "types": ["フェアリー"],
+        "stats": { "atk": 203, "def": 203, "hp": 163 },
+        "move1": [],
+        "LegacyMove1": [],
+        "move2": [],
+        "LegacyMove2": [],
+        "released": false,
+        "category": ["normal"]
+    },
+    "869-rainbow":               {"dex":  869,"name": "マホイップ(トリプルミックス)", "nameEn": "Alcremie (Rainbow Swirl)",
+        "color": "黄",
         "types": ["フェアリー"],
         "stats": { "atk": 203, "def": 203, "hp": 163 },
         "move1": [],
@@ -11323,6 +12814,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "870":               {"dex":  870,"name": "タイレーツ", "nameEn": "Falinks",
+        "color": "黄",
         "types": ["かくとう"],
         "stats": { "atk": 193, "def": 170, "hp": 163 },
         "move1": ["いわくだき", "カウンター"],
@@ -11333,6 +12825,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "870-mega":          {"dex":  870,"name": "メガタイレーツ", "nameEn": "Mega Falinks",
+        "color": "黄",
         "types": ["かくとう"],
         "stats": { "atk": 267, "def": 229, "hp": 163 },
         "move1": ["いわくだき", "カウンター"],
@@ -11343,6 +12836,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "871":               {"dex":  871,"name": "バチンウニ", "nameEn": "Pincurchin",
+        "color": "紫",
         "types": ["でんき"],
         "stats": { "atk": 176, "def": 161, "hp": 134 },
         "move1": [],
@@ -11353,6 +12847,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "872":               {"dex":  872,"name": "ユキハミ", "nameEn": "Snom",
+        "color": "白",
         "types": ["こおり", "むし"],
         "stats": { "atk": 76, "def": 59, "hp": 102 },
         "move1": ["むしのていこう", "こなゆき"],
@@ -11363,6 +12858,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "873":               {"dex":  873,"name": "モスノウ", "nameEn": "Frosmoth",
+        "color": "白",
         "types": ["こおり", "むし"],
         "stats": { "atk": 230, "def": 155, "hp": 172 },
         "move1": ["むしくい", "こなゆき"],
@@ -11373,6 +12869,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "874":               {"dex":  874,"name": "イシヘンジン", "nameEn": "Stonjourner",
+        "color": "灰",
         "types": ["いわ"],
         "stats": { "atk": 222, "def": 182, "hp": 225 },
         "move1": ["いわおとし"],
@@ -11383,6 +12880,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "875-ice":           {"dex":  875,"name": "コオリッポ(アイス)", "nameEn": "Eiscue (Ice)",
+        "color": "青",
         "types": ["こおり"],
         "stats": { "atk": 148, "def": 195, "hp": 181 },
         "move1": [],
@@ -11393,6 +12891,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "875-noice":         {"dex":  875,"name": "コオリッポ(ナイス)", "nameEn": "Eiscue (Noice)",
+        "color": "青",
         "types": ["こおり"],
         "stats": { "atk": 173, "def": 139, "hp": 181 },
         "move1": [],
@@ -11403,6 +12902,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "876-male":          {"dex":  876,"name": "イエッサン(オス)", "nameEn": "Indeedee (Male)",
+        "color": "紫",
         "types": ["エスパー", "ノーマル"],
         "stats": { "atk": 208, "def": 166, "hp": 155 },
         "move1": ["じんつうりき"],
@@ -11413,6 +12913,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "876-female":        {"dex":  876,"name": "イエッサン(メス)", "nameEn": "Indeedee (Female)",
+        "color": "紫",
         "types": ["エスパー", "ノーマル"],
         "stats": { "atk": 184, "def": 184, "hp": 172 },
         "move1": ["じんつうりき"],
@@ -11423,6 +12924,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "877-full":          {"dex":  877,"name": "モルペコ(まんぷく)", "nameEn": "Morpeko (Full Belly)",
+        "color": "黄",
         "types": ["でんき", "あく"],
         "stats": { "atk": 192, "def": 121, "hp": 151 },
         "move1": ["チャージビーム", "でんきショック", "かみつく"],
@@ -11433,6 +12935,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "877-hangry":        {"dex":  877,"name": "モルペコ(はらぺこ)", "nameEn": "Morpeko (Hangry)",
+        "color": "紫",
         "types": ["でんき", "あく"],
         "stats": { "atk": 192, "def": 121, "hp": 151 },
         "move1": ["でんきショック", "かみつく", "チャージビーム"],
@@ -11443,6 +12946,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "878":               {"dex":  878,"name": "ゾウドウ", "nameEn": "Cufant",
+        "color": "黄",
         "types": ["はがね"],
         "stats": { "atk": 140, "def": 91, "hp": 176 },
         "move1": [],
@@ -11453,6 +12957,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "879":               {"dex":  879,"name": "ダイオウドウ", "nameEn": "Copperajah",
+        "color": "緑",
         "types": ["はがね"],
         "stats": { "atk": 226, "def": 126, "hp": 263 },
         "move1": [],
@@ -11463,6 +12968,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "880":               {"dex":  880,"name": "パッチラゴン", "nameEn": "Dracozolt",
+        "color": "緑",
         "types": ["でんき", "ドラゴン"],
         "stats": { "atk": 195, "def": 165, "hp": 207 },
         "move1": [],
@@ -11473,6 +12979,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "881":               {"dex":  881,"name": "パッチルドン", "nameEn": "Arctozolt",
+        "color": "青",
         "types": ["でんき", "こおり"],
         "stats": { "atk": 190, "def": 166, "hp": 207 },
         "move1": [],
@@ -11483,6 +12990,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "882":               {"dex":  882,"name": "ウオノラゴン", "nameEn": "Dracovish",
+        "color": "緑",
         "types": ["みず", "ドラゴン"],
         "stats": { "atk": 175, "def": 185, "hp": 207 },
         "move1": [],
@@ -11493,6 +13001,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "883":               {"dex":  883,"name": "ウオチルドン", "nameEn": "Arctovish",
+        "color": "青",
         "types": ["みず", "こおり"],
         "stats": { "atk": 171, "def": 185, "hp": 207 },
         "move1": [],
@@ -11503,6 +13012,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "884":               {"dex":  884,"name": "ジュラルドン", "nameEn": "Duraludon",
+        "color": "白",
         "types": ["はがね", "ドラゴン"],
         "stats": { "atk": 239, "def": 185, "hp": 172 },
         "move1": ["メタルクロー", "ドラゴンテール"],
@@ -11513,6 +13023,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "885":               {"dex":  885,"name": "ドラメシヤ", "nameEn": "Dreepy",
+        "color": "緑",
         "types": ["ドラゴン", "ゴースト"],
         "stats": { "atk": 117, "def": 61, "hp": 99 },
         "move1": ["でんこうせっか", "おどろかす"],
@@ -11523,6 +13034,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "886":               {"dex":  886,"name": "ドロンチ", "nameEn": "Drakloak",
+        "color": "緑",
         "types": ["ドラゴン", "ゴースト"],
         "stats": { "atk": 163, "def": 105, "hp": 169 },
         "move1": ["おどろかす", "ドラゴンテール"],
@@ -11533,6 +13045,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "887":               {"dex":  887,"name": "ドラパルト", "nameEn": "Dragapult",
+        "color": "緑",
         "types": ["ドラゴン", "ゴースト"],
         "stats": { "atk": 266, "def": 170, "hp": 204 },
         "move1": ["おどろかす", "ドラゴンテール"],
@@ -11543,6 +13056,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "888-hero":          {"dex":  888,"name": "ザシアン(れきせん)", "nameEn": "Zacian (Hero)",
+        "color": "青",
         "types": ["フェアリー"],
         "stats": { "atk": 254, "def": 236, "hp": 192 },
         "move1": ["でんこうせっか", "メタルクロー", "ほのおのキバ", "バークアウト"],
@@ -11553,6 +13067,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "888-crowned":       {"dex":  888,"name": "ザシアン(けんのおう)", "nameEn": "Zacian (Crowned Sword)",
+        "color": "青",
         "types": ["フェアリー", "はがね"],
         "stats": { "atk": 332, "def": 240, "hp": 192 },
         "move1": ["エアスラッシュ", "メタルクロー"],
@@ -11563,6 +13078,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "889-hero":          {"dex":  889,"name": "ザマゼンタ(れきせん)", "nameEn": "Zamazenta (Hero)",
+        "color": "赤",
         "types": ["かくとう"],
         "stats": { "atk": 254, "def": 236, "hp": 192 },
         "move1": ["でんこうせっか", "メタルクロー", "こおりのキバ", "バークアウト"],
@@ -11573,6 +13089,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "889-crowned":       {"dex":  889,"name": "ザマゼンタ(たてのおう)", "nameEn": "Zamazenta (Crowned Shield)",
+        "color": "赤",
         "types": ["かくとう", "はがね"],
         "stats": { "atk": 250, "def": 292, "hp": 192 },
         "move1": ["メタルクロー", "こおりのキバ"],
@@ -11583,6 +13100,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "890":               {"dex":  890,"name": "ムゲンダイナ", "nameEn": "Eternatus",
+        "color": "紫",
         "types": ["どく", "ドラゴン"],
         "stats": { "atk": 278, "def": 192, "hp": 268 },
         "move1": ["どくづき", "ドラゴンテール"],
@@ -11593,17 +13111,18 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "890-eternamax":     {"dex":  890,"name": "ムゲンダイナ(ムゲンダイマックス)", "nameEn": "Eternatus (Eternamax)",
+        "color": "紫",
         "types": ["どく", "ドラゴン"],
         "stats": { "atk": 251, "def": 505, "hp": 452 },
         "move1": ["どくづき", "ドラゴンテール"],
         "LegacyMove1": [],
         "move2": ["はかいこうせん", "ヘドロばくだん", "かえんほうしゃ"],
         "LegacyMove2": ["ダイマックスほう"],
-        "LegacyMove2": [],
         "released": false,
         "category": ["legendary"]
     },
     "891":               {"dex":  891,"name": "ダクマ", "nameEn": "Kubfu",
+        "color": "灰",
         "types": ["かくとう"],
         "stats": { "atk": 170, "def": 112, "hp": 155 },
         "move1": ["いわくだき", "カウンター"],
@@ -11614,6 +13133,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "892-single":        {"dex":  892,"name": "ウーラオス(いちげき)", "nameEn": "Urshifu (Single Strike)",
+        "color": "灰",
         "types": ["かくとう", "あく"],
         "stats": { "atk": 254, "def": 177, "hp": 225 },
         "move1": ["いわくだき", "カウンター", "ふいうち"],
@@ -11624,6 +13144,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "892-rapid":         {"dex":  892,"name": "ウーラオス(れんげき)", "nameEn": "Urshifu (Rapid Strike)",
+        "color": "灰",
         "types": ["かくとう", "みず"],
         "stats": { "atk": 254, "def": 177, "hp": 225 },
         "move1": ["いわくだき", "カウンター", "たきのぼり"],
@@ -11634,6 +13155,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "893":               {"dex":  893,"name": "ザルード", "nameEn": "Zarude",
+        "color": "黒",
         "types": ["あく", "くさ"],
         "stats": { "atk": 242, "def": 215, "hp": 233 },
         "move1": ["つるのムチ", "かみつく"],
@@ -11644,6 +13166,7 @@ const POKEMON_DATA = {
         "category": ["mythical"]
     },
     "894":               {"dex":  894,"name": "レジエレキ", "nameEn": "Regieleki",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 250, "def": 125, "hp": 190 },
         "move1": ["ロックオン", "でんきショック", "ボルトチェンジ"],
@@ -11654,6 +13177,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "895":               {"dex":  895,"name": "レジドラゴ", "nameEn": "Regidrago",
+        "color": "緑",
         "types": ["ドラゴン"],
         "stats": { "atk": 202, "def": 101, "hp": 400 },
         "move1": ["かみつく"],
@@ -11664,6 +13188,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "896":               {"dex":  896,"name": "ブリザポス", "nameEn": "Glastrier",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 246, "def": 223, "hp": 225 },
         "move1": [],
@@ -11674,6 +13199,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "897":               {"dex":  897,"name": "レイスポス", "nameEn": "Spectrier",
+        "color": "黒",
         "types": ["ゴースト"],
         "stats": { "atk": 273, "def": 146, "hp": 205 },
         "move1": [],
@@ -11684,6 +13210,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "898":               {"dex":  898,"name": "バドレックス", "nameEn": "Calyrex",
+        "color": "緑",
         "types": ["エスパー", "くさ"],
         "stats": { "atk": 162, "def": 162, "hp": 225 },
         "move1": [],
@@ -11694,6 +13221,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "898-ice":           {"dex":  898,"name": "バドレックス(はくば)", "nameEn": "Calyrex (Ice Rider)",
+        "color": "白",
         "types": ["エスパー", "こおり"],
         "stats": { "atk": 268, "def": 246, "hp": 205 },
         "move1": [],
@@ -11704,6 +13232,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "898-shadow":        {"dex":  898,"name": "バドレックス(こくば)", "nameEn": "Calyrex (Shadow Rider)",
+        "color": "黒",
         "types": ["エスパー", "ゴースト"],
         "stats": { "atk": 324, "def": 194, "hp": 205 },
         "move1": [],
@@ -11714,6 +13243,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "899":               {"dex":  899,"name": "アヤシシ", "nameEn": "Wyrdeer",
+        "color": "灰",
         "types": ["ノーマル", "エスパー"],
         "stats": { "atk": 206, "def": 145, "hp": 230 },
         "move1": ["たいあたり", "しねんのずつき", "ねんりき"],
@@ -11724,6 +13254,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "900":               {"dex":  900,"name": "バサギリ", "nameEn": "Kleavor",
+        "color": "茶",
         "types": ["むし", "いわ"],
         "stats": { "atk": 253, "def": 174, "hp": 172 },
         "move1": ["でんこうせっか", "エアスラッシュ", "れんぞくぎり"],
@@ -11734,6 +13265,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "901":               {"dex":  901,"name": "ガチグマ", "nameEn": "Ursaluna",
+        "color": "茶",
         "types": ["じめん", "ノーマル"],
         "stats": { "atk": 243, "def": 181, "hp": 277 },
         "move1": ["たいあたり", "ひっかく", "いわくだき", "うちおとす"],
@@ -11744,6 +13276,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "901-blood":         {"dex":  901,"name": "ガチグマ(アカツキ)", "nameEn": "Ursaluna (Bloodmoon)",
+        "color": "茶",
         "types": ["じめん", "ノーマル"],
         "stats": { "atk": 242, "def": 190, "hp": 247 },
         "move1": [],
@@ -11754,6 +13287,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "902-male":          {"dex":  902,"name": "イダイトウ(オス)", "nameEn": "Basculegion (Male)",
+        "color": "緑",
         "types": ["みず", "ゴースト"],
         "stats": { "atk": 217, "def": 144, "hp": 260 },
         "move1": [],
@@ -11764,6 +13298,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "902-female":        {"dex":  902,"name": "イダイトウ(メス)", "nameEn": "Basculegion (Female)",
+        "color": "緑",
         "types": ["みず", "ゴースト"],
         "stats": { "atk": 199, "def": 144, "hp": 260 },
         "move1": [],
@@ -11774,6 +13309,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "903":               {"dex":  903,"name": "オオニューラ", "nameEn": "Sneasler",
+        "color": "青",
         "types": ["かくとう", "どく"],
         "stats": { "atk": 259, "def": 158, "hp": 190 },
         "move1": ["いわくだき", "どくづき", "シャドークロー"],
@@ -11784,6 +13320,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "904":               {"dex":  904,"name": "ハリーマン", "nameEn": "Overqwil",
+        "color": "黒",
         "types": ["あく", "どく"],
         "stats": { "atk": 222, "def": 171, "hp": 198 },
         "move1": ["どくばり", "どくづき"],
@@ -11794,6 +13331,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "905-incarnate":     {"dex":  905,"name": "ラブトロス(けしん)", "nameEn": "Enamorus (Incarnate)",
+        "color": "桃",
         "types": ["フェアリー", "ひこう"],
         "stats": { "atk": 281, "def": 162, "hp": 179 },
         "move1": ["おどろかす", "しねんのずつき", "ようせいのかぜ"],
@@ -11804,6 +13342,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "905-therian":       {"dex":  905,"name": "ラブトロス(れいじゅう)", "nameEn": "Enamorus (Therian)",
+        "color": "桃",
         "types": ["フェアリー", "ひこう"],
         "stats": { "atk": 250, "def": 201, "hp": 179 },
         "move1": ["おどろかす", "じんつうりき", "ようせいのかぜ"],
@@ -11814,6 +13353,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "906":               {"dex":  906,"name": "ニャオハ", "nameEn": "Sprigatito",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 116, "def": 99, "hp": 120 },
         "move1": ["このは", "あまえる"],
@@ -11824,6 +13364,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "907":               {"dex":  907,"name": "ニャローテ", "nameEn": "Floragato",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 157, "def": 128, "hp": 156 },
         "move1": ["このは", "あまえる"],
@@ -11834,6 +13375,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "908":               {"dex":  908,"name": "マスカーニャ", "nameEn": "Meowscarada",
+        "color": "緑",
         "types": ["くさ", "あく"],
         "stats": { "atk": 233, "def": 153, "hp": 183 },
         "move1": ["このは", "あまえる"],
@@ -11844,6 +13386,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "909":               {"dex":  909,"name": "ホゲータ", "nameEn": "Fuecoco",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 112, "def": 96, "hp": 167 },
         "move1": ["やきつくす", "かみつく"],
@@ -11854,6 +13397,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "910":               {"dex":  910,"name": "アチゲータ", "nameEn": "Crocalor",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 162, "def": 134, "hp": 191 },
         "move1": ["やきつくす", "かみつく"],
@@ -11864,6 +13408,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "911":               {"dex":  911,"name": "ラウドボーン", "nameEn": "Skeledirge",
+        "color": "赤",
         "types": ["ほのお", "ゴースト"],
         "stats": { "atk": 207, "def": 178, "hp": 232 },
         "move1": ["たたりめ", "やきつくす", "かみつく"],
@@ -11874,6 +13419,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "912":               {"dex":  912,"name": "クワッス", "nameEn": "Quaxly",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 120, "def": 86, "hp": 146 },
         "move1": ["つばさでうつ", "みずでっぽう"],
@@ -11884,6 +13430,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "913":               {"dex":  913,"name": "ウェルカモ", "nameEn": "Quaxwell",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 162, "def": 123, "hp": 172 },
         "move1": ["つばさでうつ", "みずでっぽう"],
@@ -11894,6 +13441,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "914":               {"dex":  914,"name": "ウェーニバル", "nameEn": "Quaquaval",
+        "color": "青",
         "types": ["みず", "かくとう"],
         "stats": { "atk": 236, "def": 159, "hp": 198 },
         "move1": ["けたぐり", "つばさでうつ", "みずでっぽう"],
@@ -11904,6 +13452,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "915":               {"dex":  915,"name": "グルトン", "nameEn": "Lechonk",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 81, "def": 79, "hp": 144 },
         "move1": ["たいあたり", "とっしん"],
@@ -11914,6 +13463,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "916-male":          {"dex":  916,"name": "パフュートン(オス)", "nameEn": "Oinkologne (Male)",
+        "color": "灰",
         "types": ["ノーマル"],
         "stats": { "atk": 186, "def": 153, "hp": 242 },
         "move1": ["たいあたり", "とっしん"],
@@ -11924,6 +13474,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "916-female":        {"dex":  916,"name": "パフュートン(メス)", "nameEn": "Oinkologne (Female)",
+        "color": "茶",
         "types": ["ノーマル"],
         "stats": { "atk": 169, "def": 162, "hp": 251 },
         "move1": ["たいあたり", "とっしん"],
@@ -11934,6 +13485,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "917":               {"dex":  917,"name": "タマンチュラ", "nameEn": "Tarountula",
+        "color": "白",
         "types": ["むし"],
         "stats": { "atk": 70, "def": 77, "hp": 111 },
         "move1": ["むしくい", "むしのていこう"],
@@ -11944,6 +13496,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "918":               {"dex":  918,"name": "ワナイダー", "nameEn": "Spidops",
+        "color": "緑",
         "types": ["むし"],
         "stats": { "atk": 139, "def": 166, "hp": 155 },
         "move1": ["カウンター", "むしくい", "シャドークロー"],
@@ -11954,6 +13507,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "919":               {"dex":  919,"name": "マメバッタ", "nameEn": "Nymble",
+        "color": "灰",
         "types": ["むし"],
         "stats": { "atk": 81, "def": 65, "hp": 107 },
         "move1": ["むしくい", "むしのていこう"],
@@ -11964,6 +13518,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "920":               {"dex":  920,"name": "エクスレッグ", "nameEn": "Lokix",
+        "color": "灰",
         "types": ["むし", "あく"],
         "stats": { "atk": 199, "def": 144, "hp": 174 },
         "move1": ["カウンター", "むしくい", "ふいうち"],
@@ -11974,6 +13529,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "921":               {"dex":  921,"name": "パモ", "nameEn": "Pawmi",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 95, "def": 45, "hp": 128 },
         "move1": ["スパーク", "チャージビーム", "でんきショック"],
@@ -11984,6 +13540,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "922":               {"dex":  922,"name": "パモット", "nameEn": "Pawmo",
+        "color": "黄",
         "types": ["でんき", "かくとう"],
         "stats": { "atk": 147, "def": 82, "hp": 155 },
         "move1": ["スパーク", "チャージビーム", "でんきショック"],
@@ -11994,6 +13551,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "923":               {"dex":  923,"name": "パーモット", "nameEn": "Pawmot",
+        "color": "黄",
         "types": ["でんき", "かくとう"],
         "stats": { "atk": 232, "def": 141, "hp": 172 },
         "move1": ["けたぐり", "スパーク", "チャージビーム", "でんきショック"],
@@ -12004,6 +13562,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "924":               {"dex":  924,"name": "ワッカネズミ", "nameEn": "Tandemaus",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 98, "def": 90, "hp": 137 },
         "move1": ["とっしん", "マッドショット", "タネマシンガン"],
@@ -12014,6 +13573,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "925":               {"dex":  925,"name": "イッカネズミ", "nameEn": "Maushold",
+        "color": "白",
         "types": ["ノーマル"],
         "stats": { "atk": 159, "def": 157, "hp": 179 },
         "move1": ["とっしん", "マッドショット", "タネマシンガン"],
@@ -12024,6 +13584,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "926":               {"dex":  926,"name": "パピモッチ", "nameEn": "Fidough",
+        "color": "黄",
         "types": ["フェアリー"],
         "stats": { "atk": 102, "def": 126, "hp": 114 },
         "move1": ["かみつく", "あまえる"],
@@ -12034,6 +13595,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "927":               {"dex":  927,"name": "バウッツェル", "nameEn": "Dachsbun",
+        "color": "茶",
         "types": ["フェアリー"],
         "stats": { "atk": 159, "def": 212, "hp": 149 },
         "move1": ["ほのおのキバ", "かみつく", "あまえる"],
@@ -12044,6 +13606,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "928":               {"dex":  928,"name": "ミニーブ", "nameEn": "Smoliv",
+        "color": "緑",
         "types": ["くさ", "ノーマル"],
         "stats": { "atk": 100, "def": 89, "hp": 121 },
         "move1": ["たいあたり", "はっぱカッター"],
@@ -12054,6 +13617,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "929":               {"dex":  929,"name": "オリーニョ", "nameEn": "Dolliv",
+        "color": "緑",
         "types": ["くさ", "ノーマル"],
         "stats": { "atk": 137, "def": 131, "hp": 141 },
         "move1": ["たいあたり", "はっぱカッター", "マジカルリーフ"],
@@ -12064,6 +13628,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "930":               {"dex":  930,"name": "オリーヴァ", "nameEn": "Arboliva",
+        "color": "緑",
         "types": ["くさ", "ノーマル"],
         "stats": { "atk": 219, "def": 189, "hp": 186 },
         "move1": ["たいあたり", "はっぱカッター", "マジカルリーフ"],
@@ -12073,7 +13638,41 @@ const POKEMON_DATA = {
         "released": true,
         "category": ["normal"]
     },
-    "931":               {"dex":  931,"name": "イキリンコ", "nameEn": "Squawkabilly",
+    "931-green":               {"dex":  931,"name": "イキリンコ (グリーン)", "nameEn": "Squawkabilly (Green)",
+        "color": "緑",
+        "types": ["ノーマル", "ひこう"],
+        "stats": { "atk": 185, "def": 105, "hp": 193 },
+        "move1": ["つつく", "エアスラッシュ"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "931-blue":               {"dex":  931,"name": "イキリンコ (ブルー)", "nameEn": "Squawkabilly (Blue)",
+        "color": "青",
+        "types": ["ノーマル", "ひこう"],
+        "stats": { "atk": 185, "def": 105, "hp": 193 },
+        "move1": ["つつく", "エアスラッシュ"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "931-yellow":               {"dex":  931,"name": "イキリンコ (イエロー)", "nameEn": "Squawkabilly (Yellow)",
+        "color": "黄",
+        "types": ["ノーマル", "ひこう"],
+        "stats": { "atk": 185, "def": 105, "hp": 193 },
+        "move1": ["つつく", "エアスラッシュ"],
+        "LegacyMove1": [],
+        "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
+        "LegacyMove2": [],
+        "released": true,
+        "category": ["normal"]
+    },
+    "931-white":               {"dex":  931,"name": "イキリンコ (ホワイト)", "nameEn": "Squawkabilly (White)",
+        "color": "白",
         "types": ["ノーマル", "ひこう"],
         "stats": { "atk": 185, "def": 105, "hp": 193 },
         "move1": ["つつく", "エアスラッシュ"],
@@ -12084,6 +13683,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "932":               {"dex":  932,"name": "コジオ", "nameEn": "Nacli",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 95, "def": 108, "hp": 146 },
         "move1": ["マッドショット", "いわおとし"],
@@ -12094,6 +13694,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "933":               {"dex":  933,"name": "ジオヅム", "nameEn": "Naclstack",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 105, "def": 160, "hp": 155 },
         "move1": ["マッドショット", "うちおとす"],
@@ -12104,6 +13705,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "934":               {"dex":  934,"name": "キョジオーン", "nameEn": "Garganacl",
+        "color": "茶",
         "types": ["いわ"],
         "stats": { "atk": 171, "def": 212, "hp": 225 },
         "move1": ["マッドショット", "うちおとす"],
@@ -12114,6 +13716,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "935":               {"dex":  935,"name": "カルボウ", "nameEn": "Charcadet",
+        "color": "赤",
         "types": ["ほのお"],
         "stats": { "atk": 92, "def": 74, "hp": 120 },
         "move1": ["ひのこ", "やきつくす"],
@@ -12124,6 +13727,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "936":               {"dex":  936,"name": "グレンアルマ", "nameEn": "Armarouge",
+        "color": "赤",
         "types": ["ほのお", "エスパー"],
         "stats": { "atk": 234, "def": 185, "hp": 198 },
         "move1": ["ひのこ", "やきつくす"],
@@ -12134,6 +13738,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "937":               {"dex":  937,"name": "ソウブレイズ", "nameEn": "Ceruledge",
+        "color": "紫",
         "types": ["ほのお", "ゴースト"],
         "stats": { "atk": 239, "def": 189, "hp": 181 },
         "move1": ["ひのこ", "やきつくす"],
@@ -12144,6 +13749,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "938":               {"dex":  938,"name": "ズピカ", "nameEn": "Tadbulb",
+        "color": "黄",
         "types": ["でんき"],
         "stats": { "atk": 104, "def": 73, "hp": 156 },
         "move1": ["みずでっぽう", "でんきショック"],
@@ -12154,6 +13760,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "939":               {"dex":  939,"name": "ハラバリー", "nameEn": "Bellibolt",
+        "color": "緑",
         "types": ["でんき"],
         "stats": { "atk": 184, "def": 165, "hp": 240 },
         "move1": ["みずでっぽう", "でんきショック", "ふいうち"],
@@ -12164,6 +13771,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "940":               {"dex":  940,"name": "カイデン", "nameEn": "Wattrel",
+        "color": "黒",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 105, "def": 75, "hp": 120 },
         "move1": ["つつく", "でんきショック"],
@@ -12174,6 +13782,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "941":               {"dex":  941,"name": "タイカイデン", "nameEn": "Kilowattrel",
+        "color": "黄",
         "types": ["でんき", "ひこう"],
         "stats": { "atk": 221, "def": 132, "hp": 172 },
         "move1": ["エアスラッシュ", "でんきショック"],
@@ -12184,6 +13793,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "942":               {"dex":  942,"name": "オラチフ", "nameEn": "Maschiff",
+        "color": "茶",
         "types": ["あく"],
         "stats": { "atk": 140, "def": 108, "hp": 155 },
         "move1": ["バークアウト", "かみつく"],
@@ -12194,6 +13804,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "943":               {"dex":  943,"name": "マフィティフ", "nameEn": "Mabosstiff",
+        "color": "灰",
         "types": ["あく"],
         "stats": { "atk": 230, "def": 168, "hp": 190 },
         "move1": ["バークアウト", "かみつく"],
@@ -12204,6 +13815,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "944":               {"dex":  944,"name": "シルシュルー", "nameEn": "Shroodle",
+        "color": "灰",
         "types": ["どく", "ノーマル"],
         "stats": { "atk": 124, "def": 70, "hp": 120 },
         "move1": ["どくづき", "どろかけ"],
@@ -12214,6 +13826,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "945":               {"dex":  945,"name": "タギングル", "nameEn": "Grafaiai",
+        "color": "灰",
         "types": ["どく", "ノーマル"],
         "stats": { "atk": 199, "def": 149, "hp": 160 },
         "move1": ["ひっかく", "どくづき", "どろかけ"],
@@ -12224,6 +13837,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "946":               {"dex":  946,"name": "アノクサ", "nameEn": "Bramblin",
+        "color": "茶",
         "types": ["くさ", "ゴースト"],
         "stats": { "atk": 121, "def": 64, "hp": 120 },
         "move1": ["おどろかす", "タネマシンガン"],
@@ -12234,6 +13848,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "947":               {"dex":  947,"name": "アノホラグサ", "nameEn": "Brambleghast",
+        "color": "茶",
         "types": ["くさ", "ゴースト"],
         "stats": { "atk": 228, "def": 144, "hp": 146 },
         "move1": ["たたりめ", "タネマシンガン"],
@@ -12244,6 +13859,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "948":               {"dex":  948,"name": "ノノクラゲ", "nameEn": "Toedscool",
+        "color": "黄",
         "types": ["じめん", "くさ"],
         "stats": { "atk": 97, "def": 149, "hp": 120 },
         "move1": ["どろかけ", "マッドショット"],
@@ -12254,6 +13870,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "949":               {"dex":  949,"name": "リククラゲ", "nameEn": "Toedscruel",
+        "color": "黒",
         "types": ["じめん", "くさ"],
         "stats": { "atk": 166, "def": 209, "hp": 190 },
         "move1": ["どろかけ", "マッドショット"],
@@ -12264,6 +13881,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "950":               {"dex":  950,"name": "ガケガニ", "nameEn": "Klawf",
+        "color": "赤",
         "types": ["いわ"],
         "stats": { "atk": 184, "def": 185, "hp": 172 },
         "move1": ["どろかけ", "いわおとし"],
@@ -12274,6 +13892,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "951":               {"dex":  951,"name": "カプサイジ", "nameEn": "Capsakid",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 118, "def": 76, "hp": 137 },
         "move1": [],
@@ -12284,6 +13903,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "952":               {"dex":  952,"name": "スコヴィラン", "nameEn": "Scovillain",
+        "color": "緑",
         "types": ["くさ", "ほのお"],
         "stats": { "atk": 216, "def": 130, "hp": 163 },
         "move1": [],
@@ -12294,6 +13914,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "952-mega":          {"dex":  952,"name": "メガスコヴィラン", "nameEn": "Mega Scovillain",
+        "color": "緑",
         "types": ["くさ", "ほのお"],
         "stats": { "atk": 276, "def": 170, "hp": 163 },
         "move1": [],
@@ -12304,6 +13925,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "953":               {"dex":  953,"name": "シガロコ", "nameEn": "Rellor",
+        "color": "茶",
         "types": ["むし"],
         "stats": { "atk": 86, "def": 108, "hp": 121 },
         "move1": [],
@@ -12314,6 +13936,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "954":               {"dex":  954,"name": "ベラカス", "nameEn": "Rabsca",
+        "color": "緑",
         "types": ["むし", "エスパー"],
         "stats": { "atk": 201, "def": 178, "hp": 181 },
         "move1": [],
@@ -12324,6 +13947,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "955":               {"dex":  955,"name": "ヒラヒナ", "nameEn": "Flittle",
+        "color": "黄",
         "types": ["エスパー"],
         "stats": { "atk": 105, "def": 60, "hp": 102 },
         "move1": ["つつく", "ねんりき"],
@@ -12334,6 +13958,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "956":               {"dex":  956,"name": "クエスパトラ", "nameEn": "Espathra",
+        "color": "黄",
         "types": ["エスパー"],
         "stats": { "atk": 204, "def": 127, "hp": 216 },
         "move1": ["つつく", "ねんりき"],
@@ -12344,6 +13969,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "957":               {"dex":  957,"name": "カヌチャン", "nameEn": "Tinkatink",
+        "color": "桃",
         "types": ["フェアリー", "はがね"],
         "stats": { "atk": 85, "def": 110, "hp": 137 },
         "move1": ["いわくだき", "ようせいのかぜ"],
@@ -12354,6 +13980,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "958":               {"dex":  958,"name": "ナカヌチャン", "nameEn": "Tinkatuff",
+        "color": "桃",
         "types": ["フェアリー", "はがね"],
         "stats": { "atk": 109, "def": 145, "hp": 163 },
         "move1": ["いわくだき", "ようせいのかぜ"],
@@ -12364,6 +13991,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "959":               {"dex":  959,"name": "デカヌチャン", "nameEn": "Tinkaton",
+        "color": "桃",
         "types": ["フェアリー", "はがね"],
         "stats": { "atk": 155, "def": 196, "hp": 198 },
         "move1": ["いわくだき", "ようせいのかぜ"],
@@ -12374,6 +14002,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "960":               {"dex":  960,"name": "ウミディグダ", "nameEn": "Wiglett",
+        "color": "白",
         "types": ["みず"],
         "stats": { "atk": 109, "def": 52, "hp": 67 },
         "move1": ["どろかけ", "みずでっぽう"],
@@ -12384,6 +14013,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "961":               {"dex":  961,"name": "ウミトリオ", "nameEn": "Wugtrio",
+        "color": "赤",
         "types": ["みず"],
         "stats": { "atk": 205, "def": 136, "hp": 111 },
         "move1": ["どろかけ", "みずでっぽう"],
@@ -12394,6 +14024,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "962":               {"dex":  962,"name": "オトシドリ", "nameEn": "Bombirdier",
+        "color": "白",
         "types": ["ひこう", "あく"],
         "stats": { "atk": 198, "def": 172, "hp": 172 },
         "move1": ["つばさでうつ", "いわおとし", "ふいうち"],
@@ -12404,6 +14035,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "963":               {"dex":  963,"name": "ナミイルカ", "nameEn": "Finizen",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 90, "def": 80, "hp": 172 },
         "move1": [],
@@ -12414,6 +14046,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "964-zero":          {"dex":  964,"name": "イルカマン(ナイーブ)", "nameEn": "Palafin (Zero)",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 143, "def": 144, "hp": 225 },
         "move1": [],
@@ -12424,6 +14057,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "964-hero":          {"dex":  964,"name": "イルカマン(マイティ)", "nameEn": "Palafin (Hero)",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 322, "def": 196, "hp": 225 },
         "move1": [],
@@ -12434,6 +14068,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "965":               {"dex":  965,"name": "ブロロン", "nameEn": "Varoom",
+        "color": "灰",
         "types": ["はがね", "どく"],
         "stats": { "atk": 123, "def": 107, "hp": 128 },
         "move1": ["どくづき", "したでなめる", "きんぞくおん"],
@@ -12444,6 +14079,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "966":               {"dex":  966,"name": "ブロロローム", "nameEn": "Revavroom",
+        "color": "灰",
         "types": ["はがね", "どく"],
         "stats": { "atk": 229, "def": 168, "hp": 190 },
         "move1": ["どくづきき", "したでなめる", "きんぞくおん"],
@@ -12454,6 +14090,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "967":               {"dex":  967,"name": "モトトカゲ", "nameEn": "Cyclizar",
+        "color": "緑",
         "types": ["ドラゴン", "ノーマル"],
         "stats": { "atk": 205, "def": 142, "hp": 172 },
         "move1": [],
@@ -12464,6 +14101,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "968":               {"dex":  968,"name": "ミミズズ", "nameEn": "Orthworm",
+        "color": "桃",
         "types": ["はがね"],
         "stats": { "atk": 161, "def": 219, "hp": 172 },
         "move1": ["どろかけ", "アイアンテール"],
@@ -12474,6 +14112,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "969":               {"dex":  969,"name": "キラーメ", "nameEn": "Glimmet",
+        "color": "青",
         "types": ["いわ", "どく"],
         "stats": { "atk": 187, "def": 104, "hp": 134 },
         "move1": ["いわおとし", "うちおとす"],
@@ -12484,6 +14123,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "970":               {"dex":  970,"name": "キラフロル", "nameEn": "Glimmora",
+        "color": "青",
         "types": ["いわ", "どく"],
         "stats": { "atk": 246, "def": 177, "hp": 195 },
         "move1": ["いわおとし", "うちおとす"],
@@ -12494,6 +14134,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "970-mega":          {"dex":  970,"name": "メガキラフロル", "nameEn": "Mega Glimmora",
+        "color": "青",
         "types": ["いわ", "どく"],
         "stats": { "atk": 300, "def": 214, "hp": 195 },
         "move1": ["いわおとし", "うちおとす"],
@@ -12504,6 +14145,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "971":               {"dex":  971,"name": "ボチ", "nameEn": "Greavard",
+        "color": "白",
         "types": ["ゴースト"],
         "stats": { "atk": 105, "def": 106, "hp": 137 },
         "move1": ["したでなめる", "かみつく"],
@@ -12514,6 +14156,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "972":               {"dex":  972,"name": "ハカドッグ", "nameEn": "Houndstone",
+        "color": "白",
         "types": ["ゴースト"],
         "stats": { "atk": 186, "def": 195, "hp": 176 },
         "move1": ["したでなめる", "かみつく"],
@@ -12524,6 +14167,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "973":               {"dex":  973,"name": "カラミンゴ", "nameEn": "Flamigo",
+        "color": "桃",
         "types": ["ひこう", "かくとう"],
         "stats": { "atk": 227, "def": 145, "hp": 193 },
         "move1": ["にどげり", "つばさでうつ", "つつく"],
@@ -12534,6 +14178,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "974":               {"dex":  974,"name": "アルクジラ", "nameEn": "Cetoddle",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 119, "def": 80, "hp": 239 },
         "move1": ["たいあたり", "こおりのつぶて", "こなゆき"],
@@ -12544,6 +14189,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "975":               {"dex":  975,"name": "ハルクジラ", "nameEn": "Cetitan",
+        "color": "白",
         "types": ["こおり"],
         "stats": { "atk": 208, "def": 123, "hp": 347 },
         "move1": ["たいあたり", "こおりのつぶて", "こなゆき"],
@@ -12554,6 +14200,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "976":               {"dex":  976,"name": "ミガルーサ", "nameEn": "Veluza",
+        "color": "灰",
         "types": ["みず", "エスパー"],
         "stats": { "atk": 196, "def": 139, "hp": 207 },
         "move1": [],
@@ -12564,6 +14211,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "977":               {"dex":  977,"name": "ヘイラッシャ", "nameEn": "Dondozo",
+        "color": "青",
         "types": ["みず"],
         "stats": { "atk": 176, "def": 178, "hp": 312 },
         "move1": ["たきのぼり", "みずでっぽう"],
@@ -12574,6 +14222,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "978-curly":         {"dex":  978,"name": "シャリタツ(そった)", "nameEn": "Tatsugiri (Curly)",
+        "color": "赤",
         "types": ["ドラゴン", "みず"],
         "stats": { "atk": 226, "def": 166, "hp": 169 },
         "move1": ["とっしん", "みずでっぽう"],
@@ -12584,6 +14233,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "978-stretchy":      {"dex":  978,"name": "シャリタツ(のびた)", "nameEn": "Tatsugiri (Stretchy)",
+        "color": "黄",
         "types": ["ドラゴン", "みず"],
         "stats": { "atk": 226, "def": 166, "hp": 169 },
         "move1": ["とっしん", "みずでっぽう"],
@@ -12594,6 +14244,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "978-droopy":        {"dex":  978,"name": "シャリタツ(たれた)", "nameEn": "Tatsugiri (Droopy)",
+        "color": "桃",
         "types": ["ドラゴン", "みず"],
         "stats": { "atk": 226, "def": 166, "hp": 169 },
         "move1": ["とっしん", "みずでっぽう"],
@@ -12604,6 +14255,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "978-mega-curly":    {"dex":  978,"name": "メガシャリタツ(そった)", "nameEn": "Mega Tatsugiri (Curly)",
+        "color": "赤",
         "types": ["ドラゴン", "みず"],
         "stats": { "atk": 262, "def": 232, "hp": 169 },
         "move1": ["とっしん", "みずでっぽう"],
@@ -12614,6 +14266,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "978-mega-stretchy": {"dex":  978,"name": "メガシャリタツ(のびた)", "nameEn": "Mega Tatsugiri (Stretchy)",
+        "color": "黄",
         "types": ["ドラゴン", "みず"],
         "stats": { "atk": 262, "def": 232, "hp": 169 },
         "move1": ["とっしん", "みずでっぽう"],
@@ -12624,6 +14277,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "978-mega-droopy":   {"dex":  978,"name": "メガシャリタツ(たれた)", "nameEn": "Mega Tatsugiri (Droopy)",
+        "color": "桃",
         "types": ["ドラゴン", "みず"],
         "stats": { "atk": 262, "def": 232, "hp": 169 },
         "move1": ["とっしん", "みずでっぽう"],
@@ -12634,6 +14288,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "979":               {"dex":  979,"name": "コノヨザル", "nameEn": "Annihilape",
+        "color": "灰",
         "types": ["かくとう", "ゴースト"],
         "stats": { "atk": 220, "def": 178, "hp": 242 },
         "move1": ["けたぐり", "カウンター"],
@@ -12644,6 +14299,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "980":               {"dex":  980,"name": "ドオー", "nameEn": "Clodsire",
+        "color": "茶",
         "types": ["どく", "じめん"],
         "stats": { "atk": 127, "def": 151, "hp": 277 },
         "move1": ["どくばり", "マッドショット"],
@@ -12654,6 +14310,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "981":               {"dex":  981,"name": "リキキリン", "nameEn": "Farigiraf",
+        "color": "茶",
         "types": ["ノーマル", "エスパー"],
         "stats": { "atk": 209, "def": 136, "hp": 260 },
         "move1": [],
@@ -12664,6 +14321,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "982":               {"dex":  982,"name": "ノココッチ", "nameEn": "Dudunsparce",
+        "color": "黄",
         "types": ["ノーマル"],
         "stats": { "atk": 188, "def": 150, "hp": 268 },
         "move1": ["ころがる", "おどろかす", "ドラゴンテール", "かみつく"],
@@ -12674,6 +14332,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "983":               {"dex":  983,"name": "ドドゲザン", "nameEn": "Kingambit",
+        "color": "黒",
         "types": ["あく", "はがね"],
         "stats": { "atk": 238, "def": 203, "hp": 225 },
         "move1": ["けたぐり", "メタルクロー", "きんぞくおん", "バークアウト"],
@@ -12684,6 +14343,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "984":               {"dex":  984,"name": "イダイナキバ", "nameEn": "Great Tusk",
+        "color": "紫",
         "types": ["じめん", "かくとう"],
         "stats": { "atk": 249, "def": 209, "hp": 251 },
         "move1": [],
@@ -12694,6 +14354,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "985":               {"dex":  985,"name": "サケブシッポ", "nameEn": "Scream Tail",
+        "color": "桃",
         "types": ["フェアリー", "エスパー"],
         "stats": { "atk": 139, "def": 234, "hp": 251 },
         "move1": [],
@@ -12704,6 +14365,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "986":               {"dex":  986,"name": "アラブルタケ", "nameEn": "Brute Bonnet",
+        "color": "白",
         "types": ["くさ", "あく"],
         "stats": { "atk": 232, "def": 190, "hp": 244 },
         "move1": [],
@@ -12714,6 +14376,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "987":               {"dex":  987,"name": "ハバタクカミ", "nameEn": "Flutter Mane",
+        "color": "灰",
         "types": ["ゴースト", "フェアリー"],
         "stats": { "atk": 280, "def": 235, "hp": 146 },
         "move1": [],
@@ -12724,6 +14387,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "988":               {"dex":  988,"name": "チヲハウハネ", "nameEn": "Slither Wing",
+        "color": "白",
         "types": ["むし", "かくとう"],
         "stats": { "atk": 261, "def": 193, "hp": 198 },
         "move1": [],
@@ -12734,6 +14398,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "989":               {"dex":  989,"name": "スナノケガワ", "nameEn": "Sandy Shocks",
+        "color": "灰",
         "types": ["でんき", "じめん"],
         "stats": { "atk": 244, "def": 195, "hp": 198 },
         "move1": [],
@@ -12744,6 +14409,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "990":               {"dex":  990,"name": "テツノワダチ", "nameEn": "Iron Treads",
+        "color": "灰",
         "types": ["じめん", "はがね"],
         "stats": { "atk": 227, "def": 216, "hp": 207 },
         "move1": [],
@@ -12754,6 +14420,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "991":               {"dex":  991,"name": "テツノツツミ", "nameEn": "Iron Bundle",
+        "color": "赤",
         "types": ["こおり", "みず"],
         "stats": { "atk": 266, "def": 211, "hp": 148 },
         "move1": [],
@@ -12764,6 +14431,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "992":               {"dex":  992,"name": "テツノカイナ", "nameEn": "Iron Hands",
+        "color": "灰",
         "types": ["かくとう", "でんき"],
         "stats": { "atk": 245, "def": 177, "hp": 319 },
         "move1": [],
@@ -12774,6 +14442,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "993":               {"dex":  993,"name": "テツノコウベ", "nameEn": "Iron Jugulis",
+        "color": "青",
         "types": ["あく", "ひこう"],
         "stats": { "atk": 249, "def": 179, "hp": 214 },
         "move1": [],
@@ -12784,6 +14453,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "994":               {"dex":  994,"name": "テツノドクガ", "nameEn": "Iron Moth",
+        "color": "白",
         "types": ["ほのお", "どく"],
         "stats": { "atk": 281, "def": 196, "hp": 190 },
         "move1": [],
@@ -12794,6 +14464,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "995":               {"dex":  995,"name": "テツノイバラ", "nameEn": "Iron Thorns",
+        "color": "緑",
         "types": ["いわ", "でんき"],
         "stats": { "atk": 250, "def": 200, "hp": 225 },
         "move1": [],
@@ -12804,6 +14475,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "996":               {"dex":  996,"name": "セビエ", "nameEn": "Frigibax",
+        "color": "灰",
         "types": ["ドラゴン", "こおり"],
         "stats": { "atk": 134, "def": 86, "hp": 163 },
         "move1": ["こおりのキバ", "りゅうのいぶき"],
@@ -12814,6 +14486,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "997":               {"dex":  997,"name": "セゴール", "nameEn": "Arctibax",
+        "color": "青",
         "types": ["ドラゴン", "こおり"],
         "stats": { "atk": 173, "def": 128, "hp": 207 },
         "move1": ["こおりのキバ", "りゅうのいぶき"],
@@ -12824,6 +14497,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "998":               {"dex":  998,"name": "セグレイブ", "nameEn": "Baxcalibur",
+        "color": "青",
         "types": ["ドラゴン", "こおり"],
         "stats": { "atk": 254, "def": 168, "hp": 229 },
         "move1": ["こおりのキバ", "りゅうのいぶき"],
@@ -12834,6 +14508,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "998-mega":          {"dex":  998,"name": "メガセグレイブ", "nameEn": "Mega Baxcalibur",
+        "color": "青",
         "types": ["ドラゴン", "こおり"],
         "stats": { "atk": 341, "def": 227, "hp": 251 },
         "move1": ["りゅうのいぶき", "こおりのキバ"],
@@ -12844,6 +14519,7 @@ const POKEMON_DATA = {
         "category": ["mega"]
     },
     "999-box":           {"dex":  999,"name": "コレクレー(はこ)", "nameEn": "Gimmighoul (Box)",
+        "color": "赤",
         "types": ["ゴースト"],
         "stats": { "atk": 121, "def": 122, "hp": 128 },
         "move1": [],
@@ -12854,6 +14530,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "999-roaming":       {"dex":  999,"name": "コレクレー(とほ)", "nameEn": "Gimmighoul (Roaming)",
+        "color": "灰",
         "types": ["ゴースト"],
         "stats": { "atk": 140, "def": 76, "hp": 128 },
         "move1": ["おどろかす"],
@@ -12864,6 +14541,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "1000":              {"dex": 1000,"name": "サーフゴー", "nameEn": "Gholdengo",
+        "color": "黄",
         "types": ["はがね", "ゴースト"],
         "stats": { "atk": 252, "def": 190, "hp": 202 },
         "move1": ["おどろかす", "たたりめ"],
@@ -12874,6 +14552,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "1001":              {"dex": 1001,"name": "チオンジェン", "nameEn": "Wo-Chien",
+        "color": "茶",
         "types": ["あく", "くさ"],
         "stats": { "atk": 186, "def": 242, "hp": 198 },
         "move1": [],
@@ -12884,6 +14563,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1002":              {"dex": 1002,"name": "パオジアン", "nameEn": "Chien-Pao",
+        "color": "白",
         "types": ["あく", "こおり"],
         "stats": { "atk": 261, "def": 167, "hp": 190 },
         "move1": [],
@@ -12894,6 +14574,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1003":              {"dex": 1003,"name": "ディンルー", "nameEn": "Ting-Lu",
+        "color": "茶",
         "types": ["あく", "じめん"],
         "stats": { "atk": 194, "def": 203, "hp": 321 },
         "move1": [],
@@ -12904,6 +14585,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1004":              {"dex": 1004,"name": "イーユイ", "nameEn": "Chi-Yu",
+        "color": "赤",
         "types": ["あく", "ほのお"],
         "stats": { "atk": 269, "def": 221, "hp": 146 },
         "move1": [],
@@ -12914,6 +14596,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1005":              {"dex": 1005,"name": "トドロクツキ", "nameEn": "Roaring Moon",
+        "color": "青",
         "types": ["ドラゴン", "あく"],
         "stats": { "atk": 280, "def": 196, "hp": 233 },
         "move1": [],
@@ -12924,6 +14607,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1006":              {"dex": 1006,"name": "テツノブジン", "nameEn": "Iron Valiant",
+        "color": "白",
         "types": ["フェアリー", "かくとう"],
         "stats": { "atk": 279, "def": 171, "hp": 179 },
         "move1": [],
@@ -12934,6 +14618,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1007":              {"dex": 1007,"name": "コライドン", "nameEn": "Koraidon",
+        "color": "赤",
         "types": ["かくとう", "ドラゴン"],
         "stats": { "atk": 263, "def": 223, "hp": 205 },
         "move1": [],
@@ -12944,6 +14629,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "paradox"]
     },
     "1008":              {"dex": 1008,"name": "ミライドン", "nameEn": "Miraidon",
+        "color": "紫",
         "types": ["でんき", "ドラゴン"],
         "stats": { "atk": 263, "def": 223, "hp": 205 },
         "move1": [],
@@ -12954,6 +14640,7 @@ const POKEMON_DATA = {
         "category": ["legendary", "paradox"]
     },
     "1009":              {"dex": 1009,"name": "ウネルミナモ", "nameEn": "Walking Wake",
+        "color": "青",
         "types": ["みず", "ドラゴン"],
         "stats": { "atk": 233, "def": 171, "hp": 203 },
         "move1": [],
@@ -12964,6 +14651,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1010":              {"dex": 1010,"name": "テツノイサハ", "nameEn": "Iron Leaves",
+        "color": "緑",
         "types": ["くさ", "エスパー"],
         "stats": { "atk": 236, "def": 194, "hp": 189 },
         "move1": [],
@@ -12974,6 +14662,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1011":              {"dex": 1011,"name": "カミッチュ", "nameEn": "Dipplin",
+        "color": "緑",
         "types": ["くさ", "ドラゴン"],
         "stats": { "atk": 173, "def": 184, "hp": 190 },
         "move1": ["ころがる", "タネマシンガン", "ドラゴンテール"],
@@ -12984,6 +14673,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "1012":              {"dex": 1012,"name": "チャデス", "nameEn": "Poltchageist",
+        "color": "緑",
         "types": ["くさ", "ゴースト"],
         "stats": { "atk": 134, "def": 96, "hp": 120 },
         "move1": ["おどろかす", "マジカルリーフ"],
@@ -12994,6 +14684,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "1013":              {"dex": 1013,"name": "ヤバソチャ", "nameEn": "Sinistcha",
+        "color": "緑",
         "types": ["くさ", "ゴースト"],
         "stats": { "atk": 225, "def": 191, "hp": 174 },
         "move1": ["おどろかす", "マジカルリーフ"],
@@ -13004,6 +14695,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "1014":              {"dex": 1014,"name": "イイネイヌ", "nameEn": "Okidogi",
+        "color": "黒",
         "types": ["どく", "かくとう"],
         "stats": { "atk": 220, "def": 191, "hp": 186 },
         "move1": [],
@@ -13014,6 +14706,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1015":              {"dex": 1015,"name": "マシマシラ", "nameEn": "Munkidori",
+        "color": "黒",
         "types": ["どく", "エスパー"],
         "stats": { "atk": 238, "def": 157, "hp": 186 },
         "move1": [],
@@ -13024,6 +14717,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1016":              {"dex": 1016,"name": "キチキギス", "nameEn": "Fezandipiti",
+        "color": "黒",
         "types": ["どく", "フェアリー"],
         "stats": { "atk": 169, "def": 208, "hp": 186 },
         "move1": [],
@@ -13034,6 +14728,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1017-teal":         {"dex": 1017,"name": "オーガポン(みどりのめん)", "nameEn": "Ogerpon (Teal Mask)",
+        "color": "緑",
         "types": ["くさ"],
         "stats": { "atk": 219, "def": 178, "hp": 173 },
         "move1": [],
@@ -13044,6 +14739,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1017-wellspring":   {"dex": 1017,"name": "オーガポン(いどのめん)", "nameEn": "Ogerpon (Wellspring Mask)",
+        "color": "青",
         "types": ["くさ", "みず"],
         "stats": { "atk": 241, "def": 196, "hp": 190 },
         "move1": [],
@@ -13054,6 +14750,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1017-hearthflame":  {"dex": 1017,"name": "オーガポン(かまどのめん)", "nameEn": "Ogerpon (Hearthflame Mask)",
+        "color": "赤",
         "types": ["くさ", "ほのお"],
         "stats": { "atk": 241, "def": 196, "hp": 190 },
         "move1": [],
@@ -13064,6 +14761,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1017-cornerstone":  {"dex": 1017,"name": "オーガポン(いしずえのめん)", "nameEn": "Ogerpon (Cornerstone Mask)",
+        "color": "灰",
         "types": ["くさ", "いわ"],
         "stats": { "atk": 241, "def": 196, "hp": 190 },
         "move1": [],
@@ -13074,6 +14772,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1018":              {"dex": 1018,"name": "ブリジュラス", "nameEn": "Archaludon",
+        "color": "白",
         "types": ["はがね", "ドラゴン"],
         "stats": { "atk": 250, "def": 215, "hp": 207 },
         "move1": [],
@@ -13084,6 +14783,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "1019":              {"dex": 1019,"name": "カミツオロチ", "nameEn": "Hydrapple",
+        "color": "緑",
         "types": ["くさ", "ドラゴン"],
         "stats": { "atk": 216, "def": 186, "hp": 235 },
         "move1": ["ころがる", "タネマシンガン", "ドラゴンテール"],
@@ -13094,6 +14794,7 @@ const POKEMON_DATA = {
         "category": ["normal"]
     },
     "1020":              {"dex": 1020,"name": "ウガツホムラ", "nameEn": "Gouging Fire",
+        "color": "茶",
         "types": ["ほのお", "ドラゴン"],
         "stats": { "atk": 205, "def": 208, "hp": 213 },
         "move1": [],
@@ -13104,6 +14805,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1021":              {"dex": 1021,"name": "タケルライコ", "nameEn": "Raging Bolt",
+        "color": "黄",
         "types": ["でんき", "ドラゴン"],
         "stats": { "atk": 235, "def": 165, "hp": 245 },
         "move1": [],
@@ -13114,6 +14816,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1022":              {"dex": 1022,"name": "テツノイワオ", "nameEn": "Iron Boulder",
+        "color": "灰",
         "types": ["いわ", "エスパー"],
         "stats": { "atk": 227, "def": 195, "hp": 189 },
         "move1": [],
@@ -13124,6 +14827,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1023":              {"dex": 1023,"name": "テツノカシラ", "nameEn": "Iron Crown",
+        "color": "青",
         "types": ["はがね", "エスパー"],
         "stats": { "atk": 221, "def": 200, "hp": 189 },
         "move1": [],
@@ -13134,6 +14838,7 @@ const POKEMON_DATA = {
         "category": ["paradox"]
     },
     "1024-normal":       {"dex": 1024,"name": "テラパゴス(ノーマル)", "nameEn": "Terapagos (Normal)",
+        "color": "青",
         "types": ["ノーマル"],
         "stats": { "atk": 126, "def": 165, "hp": 207 },
         "move1": [],
@@ -13144,6 +14849,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1024-terastal":     {"dex": 1024,"name": "テラパゴス(テラスタル)", "nameEn": "Terapagos (Terastal)",
+        "color": "青",
         "types": ["ノーマル"],
         "stats": { "atk": 212, "def": 224, "hp": 216 },
         "move1": [],
@@ -13154,6 +14860,7 @@ const POKEMON_DATA = {
         "category": ["legendary"]
     },
     "1024-stellar":      {"dex": 1024,"name": "テラパゴス(ステラ)", "nameEn": "Terapagos (Stellar)",
+        "color": "青",
         "types": ["ノーマル"],
         "stats": { "atk": 259, "def": 224, "hp": 330 },
         "move1": [],
@@ -13161,10 +14868,10 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-
         "category": ["legendary"]
     },
     "1025":              {"dex": 1025,"name": "モモワロウ", "nameEn": "Pecharunt",
+        "color": "紫",
         "types": ["どく", "ゴースト"],
         "stats": { "atk": 164, "def": 248, "hp": 186 },
         "move1": [],
