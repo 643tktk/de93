@@ -9752,7 +9752,7 @@ const POKEMON_DATA = {
         "LegacyMove1": [],
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
-        "released": true,
+        "released": false,
         "category": ["normal"]
     },
     "667":               {"dex":  667,"name": "シシコ", "nameEn": "Litleo",
@@ -11523,7 +11523,7 @@ const POKEMON_DATA = {
         "LegacyMove1": [],
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
-        "released": true,
+        "released": false,
         "category": ["normal"]
     },
     "774-core-yellow":          {"dex":  774,"name": "メテノ(きいろ)", "nameEn": "Minior (Yellow)",
@@ -11556,7 +11556,7 @@ const POKEMON_DATA = {
         "LegacyMove1": [],
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
-        "released": true,
+        "released": false,
         "category": ["normal"]
     },
     "774-core-indigo":          {"dex":  774,"name": "メテノ(あおいろ)", "nameEn": "Minior (Indigo)",
@@ -11567,7 +11567,7 @@ const POKEMON_DATA = {
         "LegacyMove1": [],
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
-        "released": true,
+        "released": false,
         "category": ["normal"]
     },
     "774-core-violet":          {"dex":  774,"name": "メテノ(むらさきいろ)", "nameEn": "Minior (Violet)",
@@ -11578,7 +11578,7 @@ const POKEMON_DATA = {
         "LegacyMove1": [],
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
-        "released": true,
+        "released": false,
         "category": ["normal"]
     },
     "775":               {"dex":  775,"name": "ネッコアラ", "nameEn": "Komala",
