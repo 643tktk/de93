@@ -117,7 +117,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "タネばくだん", "パワーウィップ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "2":                 {"dex":    2,"name": "フシギソウ", "nameEn": "Ivysaur",
         "color": "緑",
@@ -128,7 +129,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ソーラービーム", "パワーウィップ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "3":                 {"dex":    3,"name": "フシギバナ", "nameEn": "Venusaur",
         "color": "緑",
@@ -139,7 +141,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ヘドロこうげき", "はなふぶき", "ソーラービーム"],
         "LegacyMove2": ["ハードプラント", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "3-mega":            {"dex":    3,"name": "メガフシギバナ", "nameEn": "Mega Venusaur",
         "color": "緑",
@@ -150,7 +153,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ヘドロこうげき", "はなふぶき", "ソーラービーム"],
         "LegacyMove2": ["ハードプラント", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "4":                 {"dex":    4,"name": "ヒトカゲ", "nameEn": "Charmander",
         "color": "赤",
@@ -161,7 +165,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "はじけるほのお", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "5":                 {"dex":    5,"name": "リザード", "nameEn": "Charmeleon",
         "color": "赤",
@@ -172,7 +177,8 @@ const POKEMON_DATA = {
         "move2": ["ほのおのパンチ", "はじけるほのお", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "6":                 {"dex":    6,"name": "リザードン", "nameEn": "Charizard",
         "color": "赤",
@@ -183,7 +189,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "だいもんじ", "オーバーヒート", "ドラゴンクロー"],
         "LegacyMove2": ["ブラストバーン", "かえんほうしゃ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "6-mega-x":          {"dex":    6,"name": "メガリザードンX", "nameEn": "Mega Charizard X",
         "color": "黒",
@@ -194,7 +201,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "だいもんじ", "オーバーヒート", "ドラゴンクロー"],
         "LegacyMove2": ["ブラストバーン", "かえんほうしゃ", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "6-mega-y":          {"dex":    6,"name": "メガリザードンY", "nameEn": "Mega Charizard Y",
         "color": "赤",
@@ -205,7 +213,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "だいもんじ", "オーバーヒート", "ドラゴンクロー"],
         "LegacyMove2": ["ブラストバーン", "かえんほうしゃ", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "7":                 {"dex":    7,"name": "ゼニガメ", "nameEn": "Squirtle",
         "color": "青",
@@ -216,7 +225,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "アクアテール", "みずのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "8":                 {"dex":    8,"name": "カメール", "nameEn": "Wartortle",
         "color": "青",
@@ -227,7 +237,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "ハイドロポンプ", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "9":                 {"dex":    9,"name": "カメックス", "nameEn": "Blastoise",
         "color": "青",
@@ -238,7 +249,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "ラスターカノン", "ハイドロポンプ", "れいとうビーム"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "9-mega":            {"dex":    9,"name": "メガカメックス", "nameEn": "Mega Blastoise",
         "color": "青",
@@ -249,7 +261,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "ラスターカノン", "ハイドロポンプ", "れいとうビーム"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "10":                {"dex":   10,"name": "キャタピー", "nameEn": "Caterpie",
         "color": "緑",
@@ -260,7 +273,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "11":                {"dex":   11,"name": "トランセル", "nameEn": "Metapod",
         "color": "緑",
@@ -271,7 +285,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "12":                {"dex":   12,"name": "バタフリー", "nameEn": "Butterfree",
         "color": "白",
@@ -282,7 +297,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "シグナルビーム", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "13":                {"dex":   13,"name": "ビードル", "nameEn": "Weedle",
         "color": "茶",
@@ -293,7 +309,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "14":                {"dex":   14,"name": "コクーン", "nameEn": "Kakuna",
         "color": "黄",
@@ -304,7 +321,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "15":                {"dex":   15,"name": "スピアー", "nameEn": "Beedrill",
         "color": "黄",
@@ -315,7 +333,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ヘドロばくだん", "シザークロス", "とどめばり"],
         "LegacyMove2": ["ドリルライナー", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "15-mega":           {"dex":   15,"name": "メガスピアー", "nameEn": "Mega Beedrill",
         "color": "黄",
@@ -326,7 +345,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ヘドロばくだん", "シザークロス", "とどめばり", "とどめばり+"],
         "LegacyMove2": ["ドリルライナー", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "16":                {"dex":   16,"name": "ポッポ", "nameEn": "Pidgey",
         "color": "茶",
@@ -337,7 +357,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "たつまき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "17":                {"dex":   17,"name": "ピジョン", "nameEn": "Pidgeotto",
         "color": "茶",
@@ -348,7 +369,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "たつまき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "18":                {"dex":   18,"name": "ピジョット", "nameEn": "Pidgeot",
         "color": "茶",
@@ -359,7 +381,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "つばめがえし", "ブレイブバード", "フェザーダンス", "ねっぷう", "たつまき"],
         "LegacyMove2": ["エアカッター", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "18-mega":           {"dex":   18,"name": "メガピジョット", "nameEn": "Mega Pidgeot",
         "color": "茶",
@@ -370,7 +393,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "つばめがえし", "ブレイブバード", "フェザーダンス", "ねっぷう", "たつまき"],
         "LegacyMove2": ["エアカッター", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "19":                {"dex":   19,"name": "コラッタ", "nameEn": "Rattata",
         "color": "紫",
@@ -381,7 +405,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "のしかかり", "あなをほる"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "19-alolan":         {"dex":   19,"name": "コラッタ(アローラ)", "nameEn": "Rattata (Alolan)",
         "color": "黒",
@@ -392,7 +417,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "シャドーボール", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "20":                {"dex":   20,"name": "ラッタ", "nameEn": "Raticate",
         "color": "茶",
@@ -403,7 +429,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "はかいこうせん", "あなをほる"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "20-alolan":         {"dex":   20,"name": "ラッタ(アローラ)", "nameEn": "Raticate (Alolan)",
         "color": "黒",
@@ -414,7 +441,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "はかいこうせん", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "21":                {"dex":   21,"name": "オニスズメ", "nameEn": "Spearow",
         "color": "茶",
@@ -425,7 +453,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ドリルくちばし", "ゴッドバード"],
         "LegacyMove2": ["たつまき"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "22":                {"dex":   22,"name": "オニドリル", "nameEn": "Fearow",
         "color": "茶",
@@ -436,7 +465,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ゴッドバード", "そらをとぶ", "ドリルくちばし", "ドリルライナー"],
         "LegacyMove2": ["たつまき"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "23":                {"dex":   23,"name": "アーボ", "nameEn": "Ekans",
         "color": "紫",
@@ -447,7 +477,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "どくどくのキバ", "ヘドロばくだん"],
         "LegacyMove2": ["ダストシュート", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "24":                {"dex":   24,"name": "アーボック", "nameEn": "Arbok",
         "color": "紫",
@@ -458,7 +489,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "ヘドロウェーブ", "ダストシュート", "アシッドボム", "あくのはどう", "ぶんまわす"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "25":                {"dex":   25,"name": "ピカチュウ", "nameEn": "Pikachu",
         "color": "黄",
@@ -469,7 +501,8 @@ const POKEMON_DATA = {
         "move2": ["ほうでん", "10まんボルト", "ワイルドボルト"],
         "LegacyMove2": ["なみのり", "かみなり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "26":                {"dex":   26,"name": "ライチュウ", "nameEn": "Raichu",
         "color": "黄",
@@ -480,7 +513,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "かわらわり", "なみのり", "くさわけ", "かみなりパンチ", "ワイルドボルト", "ボルテッカー"],
         "LegacyMove2": ["かみなり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "26-alolan":         {"dex":   26,"name": "ライチュウ(アローラ)", "nameEn": "Raichu (Alolan)",
         "color": "茶",
@@ -491,7 +525,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "くさむすび", "くさわけ", "かみなりパンチ", "ワイルドボルト", "ボルテッカー", "サイコキネシス", "サイコショック"],
         "LegacyMove2": ["かみなり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "26-mega-x":         {"dex":   26,"name": "メガライチュウX", "nameEn": "Mega Raichu X",
         "color": "黄",
@@ -502,7 +537,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "かわらわり", "なみのり", "くさわけ", "かみなりパンチ", "ワイルドボルト", "ボルテッカー", "ボルテッカー+"],
         "LegacyMove2": ["かみなり"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "26-mega-y":         {"dex":   26,"name": "メガライチュウY", "nameEn": "Mega Raichu Y",
         "color": "黄",
@@ -513,7 +549,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "かわらわり", "なみのり", "くさわけ", "かみなりパンチ", "ワイルドボルト", "ボルテッカー", "でんじほう+"],
         "LegacyMove2": ["かみなり"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "27":                {"dex":   27,"name": "サンド", "nameEn": "Sandshrew",
         "color": "黄",
@@ -524,7 +561,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "すなじごく", "いわなだれ"],
         "LegacyMove2": ["がんせきふうじ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "27-alolan":         {"dex":   27,"name": "サンド(アローラ)", "nameEn": "Sandshrew (Alolan)",
         "color": "白",
@@ -535,7 +573,8 @@ const POKEMON_DATA = {
         "move2": ["ジャイロボール", "ふぶき", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "28":                {"dex":   28,"name": "サンドパン", "nameEn": "Sandslash",
         "color": "黄",
@@ -546,7 +585,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "じならし", "ねっさのだいち", "がんせきふうじ"],
         "LegacyMove2": ["つじぎり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "28-alolan":         {"dex":   28,"name": "サンドパン(アローラ)", "nameEn": "Sandslash (Alolan)",
         "color": "青",
@@ -557,7 +597,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "じならし", "ドリルライナー", "ジャイロボール", "ふぶき", "れいとうパンチ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "29":                {"dex":   29,"name": "ニドラン♀", "nameEn": "Nidoran♀",
         "color": "青",
@@ -568,7 +609,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "どくどくのキバ", "ヘドロばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "30":                {"dex":   30,"name": "ニドリーナ", "nameEn": "Nidorina",
         "color": "青",
@@ -579,7 +621,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "ヘドロばくだん", "あなをほる", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "31":                {"dex":   31,"name": "ニドクイン", "nameEn": "Nidoqueen",
         "color": "青",
@@ -590,7 +633,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "どくどくのキバ", "じしん", "だいちのちから", "ストーンエッジ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "32":                {"dex":   32,"name": "ニドラン♂", "nameEn": "Nidoran♂",
         "color": "紫",
@@ -601,7 +645,8 @@ const POKEMON_DATA = {
         "move2": ["つのでつく", "のしかかり", "ヘドロばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "33":                {"dex":   33,"name": "ニドリーノ", "nameEn": "Nidorino",
         "color": "紫",
@@ -612,7 +657,8 @@ const POKEMON_DATA = {
         "move2": ["つのでつく", "ヘドロばくだん", "あなをほる", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "34":                {"dex":   34,"name": "ニドキング", "nameEn": "Nidoking",
         "color": "紫",
@@ -623,7 +669,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "じしん", "だいちのちから", "すなじごく", "メガホーン", "ゆきなだれ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "35":                {"dex":   35,"name": "ピッピ", "nameEn": "Clefairy",
         "color": "桃",
@@ -634,7 +681,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "スピードスター", "チャームボイス", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "36":                {"dex":   36,"name": "ピクシー", "nameEn": "Clefable",
         "color": "桃",
@@ -645,7 +693,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "コメットパンチ", "マジカルフレイム", "サイコキネシス", "マジカルシャイン", "ムーンフォース", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "36-mega":           {"dex":   36,"name": "メガピクシー", "nameEn": "Mega Clefable",
         "color": "桃",
@@ -656,7 +705,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "コメットパンチ", "マジカルフレイム", "サイコキネシス", "マジカルシャイン", "ムーンフォース", "ドレインキッス", "ムーンフォース+"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "37":                {"dex":   37,"name": "ロコン", "nameEn": "Vulpix",
         "color": "茶",
@@ -667,7 +717,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "かえんほうしゃ", "ニトロチャージ", "ウェザーボール(炎)"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "37-alolan":         {"dex":   37,"name": "ロコン(アローラ)", "nameEn": "Vulpix (Alolan)",
         "color": "白",
@@ -678,7 +729,8 @@ const POKEMON_DATA = {
         "move2": ["れいとうビーム", "ふぶき", "ウェザーボール(氷)", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "38":                {"dex":   38,"name": "キュウコン", "nameEn": "Ninetales",
         "color": "黄",
@@ -689,7 +741,8 @@ const POKEMON_DATA = {
         "move2": ["ねっさのだいち", "ねっぷう", "オーバーヒート", "ウェザーボール(炎)", "ソーラービーム", "サイコショック"],
         "LegacyMove2": ["だいもんじ", "かえんほうしゃ", "エナジーボール", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "38-alolan":         {"dex":   38,"name": "キュウコン(アローラ)", "nameEn": "Ninetales (Alolan)",
         "color": "青",
@@ -700,7 +753,8 @@ const POKEMON_DATA = {
         "move2": ["サイコショック", "れいとうビーム", "ふぶき", "ウェザーボール(氷)", "マジカルシャイン"],
         "LegacyMove2": ["ひやみず", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "39":                {"dex":   39,"name": "プリン", "nameEn": "Jigglypuff",
         "color": "桃",
@@ -711,7 +765,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ジャイロボール", "チャームボイス", "マジカルシャイン"],
         "LegacyMove2": ["のしかかり", "じゃれつく"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "40":                {"dex":   40,"name": "プクリン", "nameEn": "Wigglytuff",
         "color": "桃",
@@ -722,7 +777,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "スピードスター", "れいとうビーム", "こごえるかぜ", "マジカルシャイン", "じゃれつく", "チャームボイス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "41":                {"dex":   41,"name": "ズバット", "nameEn": "Zubat",
         "color": "紫",
@@ -733,7 +789,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "エアカッター", "どくどくのキバ"],
         "LegacyMove2": ["ヘドロばくだん", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "42":                {"dex":   42,"name": "ゴルバット", "nameEn": "Golbat",
         "color": "紫",
@@ -744,7 +801,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "どくどくのキバ", "シャドーボール"],
         "LegacyMove2": ["あやしいかぜ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "43":                {"dex":   43,"name": "ナゾノクサ", "nameEn": "Oddish",
         "color": "青",
@@ -755,7 +813,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "タネばくだん", "ムーンフォース"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "44":                {"dex":   44,"name": "クサイハナ", "nameEn": "Gloom",
         "color": "青",
@@ -766,7 +825,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "はなふぶき", "ムーンフォース"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "45":                {"dex":   45,"name": "ラフレシア", "nameEn": "Vileplume",
         "color": "赤",
@@ -777,7 +837,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "はなふぶき", "ソーラービーム", "ムーンフォース"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "46":                {"dex":   46,"name": "パラス", "nameEn": "Paras",
         "color": "赤",
@@ -788,7 +849,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "シザークロス", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "47":                {"dex":   47,"name": "パラセクト", "nameEn": "Parasect",
         "color": "赤",
@@ -799,7 +861,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "シザークロス", "ソーラービーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "48":                {"dex":   48,"name": "コンパン", "nameEn": "Venonat",
         "color": "紫",
@@ -810,7 +873,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "シグナルビーム", "サイケこうせん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "49":                {"dex":   49,"name": "モルフォン", "nameEn": "Venomoth",
         "color": "紫",
@@ -821,7 +885,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "ぎんいろのかぜ", "むしのさざめき", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "50":                {"dex":   50,"name": "ディグダ", "nameEn": "Diglett",
         "color": "茶",
@@ -832,7 +897,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "どろばくだん", "がんせきふうじ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "50-alolan":         {"dex":   50,"name": "ディグダ(アローラ)", "nameEn": "Diglett (Alolan)",
         "color": "茶",
@@ -843,7 +909,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "どろばくだん", "がんせきふうじ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "51":                {"dex":   51,"name": "ダグトリオ", "nameEn": "Dugtrio",
         "color": "茶",
@@ -854,7 +921,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "どろばくだん", "ストーンエッジ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "51-alolan":         {"dex":   51,"name": "ダグトリオ(アローラ)", "nameEn": "Dugtrio (Alolan)",
         "color": "茶",
@@ -865,7 +933,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "どろばくだん", "アイアンヘッド"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "52":                {"dex":   52,"name": "ニャース", "nameEn": "Meowth",
         "color": "黄",
@@ -876,7 +945,8 @@ const POKEMON_DATA = {
         "move2": ["つじぎり", "あくのはどう", "イカサマ"],
         "LegacyMove2": ["のしかかり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "52-alolan":         {"dex":   52,"name": "ニャース(アローラ)", "nameEn": "Meowth (Alolan)",
         "color": "青",
@@ -887,7 +957,8 @@ const POKEMON_DATA = {
         "move2": ["くさわけ", "つじぎり", "あくのはどう", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "52-galarian":       {"dex":   52,"name": "ニャース(ガラル)", "nameEn": "Meowth (Galarian)",
         "color": "茶",
@@ -898,7 +969,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "ジャイロボール", "くさわけ", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "53":                {"dex":   53,"name": "ペルシアン", "nameEn": "Persian",
         "color": "黄",
@@ -909,7 +981,8 @@ const POKEMON_DATA = {
         "move2": ["パワージェム", "イカサマ", "しっぺがえし", "じゃれつく"],
         "LegacyMove2": ["つじぎり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "53-alolan":         {"dex":   53,"name": "ペルシアン(アローラ)", "nameEn": "Persian (Alolan)",
         "color": "青",
@@ -920,7 +993,8 @@ const POKEMON_DATA = {
         "move2": ["くさわけ", "イカサマ", "あくのはどう", "しっぺがえし", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "54":                {"dex":   54,"name": "コダック", "nameEn": "Psyduck",
         "color": "黄",
@@ -931,7 +1005,8 @@ const POKEMON_DATA = {
         "move2": ["クロスチョップ", "アクアテール", "サイケこうせん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "55":                {"dex":   55,"name": "ゴルダック", "nameEn": "Golduck",
         "color": "青",
@@ -942,7 +1017,8 @@ const POKEMON_DATA = {
         "move2": ["クロスチョップ", "ハイドロポンプ", "バブルこうせん", "アクアブレイク", "サイコキネシス", "シンクロノイズ", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "56":                {"dex":   56,"name": "マンキー", "nameEn": "Mankey",
         "color": "茶",
@@ -953,7 +1029,8 @@ const POKEMON_DATA = {
         "move2": ["クロスチョップ", "ローキック", "かわらわり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "57":                {"dex":   57,"name": "オコリザル", "nameEn": "Primeape",
         "color": "茶",
@@ -964,7 +1041,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ローキック", "れいとうパンチ", "つじぎり"],
         "LegacyMove2": ["クロスチョップ", "ふんどのこぶし", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "58":                {"dex":   58,"name": "ガーディ", "nameEn": "Growlithe",
         "color": "茶",
@@ -975,7 +1053,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "かえんぐるま", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "58-hisuian":        {"dex":   58,"name": "ガーディ(ヒスイ)", "nameEn": "Growlithe (Hisuian)",
         "color": "茶",
@@ -986,7 +1065,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "かえんほうしゃ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "59":                {"dex":   59,"name": "ウインディ", "nameEn": "Arcanine",
         "color": "茶",
@@ -997,7 +1077,8 @@ const POKEMON_DATA = {
         "move2": ["ねっさのだいち", "だいもんじ", "かえんほうしゃ", "ワイルドボルト", "サイコファング", "かみくだく"],
         "LegacyMove2": ["じならし", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "59-hisuian":        {"dex":   59,"name": "ウインディ(ヒスイ)", "nameEn": "Arcanine (Hisuian)",
         "color": "茶",
@@ -1008,7 +1089,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "かえんほうしゃ", "ワイルドボルト", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "60":                {"dex":   60,"name": "ニョロモ", "nameEn": "Poliwag",
         "color": "青",
@@ -1019,7 +1101,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "どろばくだん", "バブルこうせん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "61":                {"dex":   61,"name": "ニョロゾ", "nameEn": "Poliwhirl",
         "color": "青",
@@ -1030,7 +1113,8 @@ const POKEMON_DATA = {
         "move2": ["どろばくだん", "みずのはどう", "バブルこうせん"],
         "LegacyMove2": ["ねっとう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "62":                {"dex":   62,"name": "ニョロボン", "nameEn": "Poliwrath",
         "color": "青",
@@ -1041,7 +1125,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "グロウパンチ", "ハイドロポンプ", "ねっとう", "れいとうパンチ", "こごえるかぜ"],
         "LegacyMove2": ["じごくぐるま", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "63":                {"dex":   63,"name": "ケーシィ", "nameEn": "Abra",
         "color": "茶",
@@ -1052,7 +1137,8 @@ const POKEMON_DATA = {
         "move2": ["シグナルビーム", "シャドーボール", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "64":                {"dex":   64,"name": "ユンゲラー", "nameEn": "Kadabra",
         "color": "茶",
@@ -1063,7 +1149,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイケこうせん", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "65":                {"dex":   65,"name": "フーディン", "nameEn": "Alakazam",
         "color": "茶",
@@ -1074,7 +1161,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "シャドーボール", "ほのおのパンチ", "みらいよち"],
         "LegacyMove2": ["サイコキネシス", "マジカルシャイン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "65-mega":           {"dex":   65,"name": "メガフーディン", "nameEn": "Mega Alakazam",
         "color": "茶",
@@ -1085,7 +1173,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "シャドーボール", "ほのおのパンチ", "みらいよち"],
         "LegacyMove2": ["サイコキネシス", "マジカルシャイン", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "66":                {"dex":   66,"name": "ワンリキー", "nameEn": "Machop",
         "color": "灰",
@@ -1096,7 +1185,8 @@ const POKEMON_DATA = {
         "move2": ["ローキック", "かわらわり", "クロスチョップ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "67":                {"dex":   67,"name": "ゴーリキー", "nameEn": "Machoke",
         "color": "灰",
@@ -1107,7 +1197,8 @@ const POKEMON_DATA = {
         "move2": ["じごくぐるま", "かわらわり", "ばくれつパンチ"],
         "LegacyMove2": ["クロスチョップ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "68":                {"dex":   68,"name": "カイリキー", "nameEn": "Machamp",
         "color": "灰",
@@ -1118,7 +1209,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "インファイト", "クロスチョップ", "いわなだれ", "ヘビーボンバー"],
         "LegacyMove2": ["じごくぐるま", "ストーンエッジ", "しっぺがえし", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "69":                {"dex":   69,"name": "マダツボミ", "nameEn": "Bellsprout",
         "color": "緑",
@@ -1129,7 +1221,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "ヘドロばくだん", "パワーウィップ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "70":                {"dex":   70,"name": "ウツドン", "nameEn": "Weepinbell",
         "color": "緑",
@@ -1140,7 +1233,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "パワーウィップ", "タネばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "71":                {"dex":   71,"name": "ウツボット", "nameEn": "Victreebel",
         "color": "緑",
@@ -1151,7 +1245,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "アシッドボム", "リーフブレード", "ソーラービーム", "グラスミキサー"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "71-mega":           {"dex":   71,"name": "メガウツボット", "nameEn": "Mega Victreebel",
         "color": "黄",
@@ -1162,7 +1257,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "アシッドボム", "リーフブレード", "ソーラービーム", "グラスミキサー", "アシッドボム+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "72":                {"dex":   72,"name": "メノクラゲ", "nameEn": "Tentacool",
         "color": "青",
@@ -1173,7 +1269,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "みずのはどう", "バブルこうせん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "73":                {"dex":   73,"name": "ドククラゲ", "nameEn": "Tentacruel",
         "color": "青",
@@ -1184,7 +1281,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "アシッドボム", "ハイドロポンプ", "ねっとう", "ふぶき", "しっぺがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "74":                {"dex":   74,"name": "イシツブテ", "nameEn": "Geodude",
         "color": "茶",
@@ -1195,7 +1293,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "がんせきふうじ", "いわなだれ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "74-alolan":         {"dex":   74,"name": "イシツブテ(アローラ)", "nameEn": "Geodude (Alolan)",
         "color": "灰",
@@ -1206,7 +1305,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "がんせきふうじ", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "75":                {"dex":   75,"name": "ゴローン", "nameEn": "Graveler",
         "color": "茶",
@@ -1217,7 +1317,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "ストーンエッジ", "ロックブラスト"],
         "LegacyMove2": ["いわなだれ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "75-alolan":         {"dex":   75,"name": "ゴローン(アローラ)", "nameEn": "Graveler (Alolan)",
         "color": "灰",
@@ -1228,7 +1329,8 @@ const POKEMON_DATA = {
         "move2": ["だいちのちから", "ストーンエッジ", "ロックブラスト", "いわなだれ", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "76":                {"dex":   76,"name": "ゴローニャ", "nameEn": "Golem",
         "color": "茶",
@@ -1239,7 +1341,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ストーンエッジ", "ロックブラスト", "げんしのちから"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "76-alolan":         {"dex":   76,"name": "ゴローニャ(アローラ)", "nameEn": "Golem (Alolan)",
         "color": "灰",
@@ -1250,7 +1353,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ストーンエッジ", "ロックブラスト", "いわなだれ", "ワイルドボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "77":                {"dex":   77,"name": "ポニータ", "nameEn": "Ponyta",
         "color": "黄",
@@ -1261,7 +1365,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "かえんぐるま", "ニトロチャージ"],
         "LegacyMove2": ["だいもんじ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "77-galarian":       {"dex":   77,"name": "ポニータ(ガラル)", "nameEn": "Ponyta (Galarian)",
         "color": "白",
@@ -1272,7 +1377,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "サイケこうせん", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "78":                {"dex":   78,"name": "ギャロップ", "nameEn": "Rapidash",
         "color": "黄",
@@ -1283,7 +1389,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルライナー", "ねっさのだいち", "だいもんじ", "ねっぷう", "ニトロチャージ"],
         "LegacyMove2": ["ワイルドボルト", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "78-galarian":       {"dex":   78,"name": "ギャロップ(ガラル)", "nameEn": "Rapidash (Galarian)",
         "color": "白",
@@ -1294,7 +1401,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "10まんばりき", "メガホーン", "サイコキネシス", "じゃれつく"],
         "LegacyMove2": ["ワイルドボルト"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "79":                {"dex":   79,"name": "ヤドン", "nameEn": "Slowpoke",
         "color": "桃",
@@ -1305,7 +1413,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "サイコショック", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "79-galarian":       {"dex":   79,"name": "ヤドン(ガラル)", "nameEn": "Slowpoke (Galarian)",
         "color": "桃",
@@ -1316,7 +1425,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "サイコショック", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "80":                {"dex":   80,"name": "ヤドラン", "nameEn": "Slowbro",
         "color": "桃",
@@ -1327,7 +1437,8 @@ const POKEMON_DATA = {
         "move2": ["ドレインパンチ", "みずのはどう", "ねっとう", "サイコキネシス", "れいとうビーム"],
         "LegacyMove2": ["なみのり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "80-mega":           {"dex":   80,"name": "メガヤドラン", "nameEn": "Mega Slowbro",
         "color": "桃",
@@ -1338,7 +1449,8 @@ const POKEMON_DATA = {
         "move2": ["ドレインパンチ", "みずのはどう", "ねっとう", "サイコキネシス", "れいとうビーム", "ひやみず+"],
         "LegacyMove2": ["なみのり", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "80-galarian":       {"dex":   80,"name": "ヤドラン(ガラル)", "nameEn": "Slowbro (Galarian)",
         "color": "桃",
@@ -1349,7 +1461,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ドレインパンチ", "ヘドロばくだん", "ねっとう", "サイコキネシス", "ぶんまわす"],
         "LegacyMove2": ["なみのり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "81":                {"dex":   81,"name": "コイル", "nameEn": "Magnemite",
         "color": "灰",
@@ -1360,7 +1473,8 @@ const POKEMON_DATA = {
         "move2": ["マグネットボム", "ほうでん", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "82":                {"dex":   82,"name": "レアコイル", "nameEn": "Magneton",
         "color": "灰",
@@ -1371,7 +1485,8 @@ const POKEMON_DATA = {
         "move2": ["マグネットボム", "ラスターカノン", "でんじほう", "ほうでん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "83":                {"dex":   83,"name": "カモネギ", "nameEn": "Farfetch'd",
         "color": "茶",
@@ -1382,7 +1497,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "リーフブレード"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "83-galarian":       {"dex":   83,"name": "カモネギ(ガラル)", "nameEn": "Farfetch'd (Galarian)",
         "color": "茶",
@@ -1393,7 +1509,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ブレイブバード", "リーフブレード"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "84":                {"dex":   84,"name": "ドードー", "nameEn": "Doduo",
         "color": "茶",
@@ -1404,7 +1521,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "つばめがえし", "ブレイブバード"],
         "LegacyMove2": ["スピードスター"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "85":                {"dex":   85,"name": "ドードリオ", "nameEn": "Dodrio",
         "color": "茶",
@@ -1415,7 +1533,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "つばめがえし", "ブレイブバード", "くさわけ"],
         "LegacyMove2": ["エアカッター"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "86":                {"dex":   86,"name": "パウワウ", "nameEn": "Seel",
         "color": "白",
@@ -1426,7 +1545,8 @@ const POKEMON_DATA = {
         "move2": ["アクアテール", "こごえるかぜ", "オーロラビーム"],
         "LegacyMove2": ["アクアジェット", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "87":                {"dex":   87,"name": "ジュゴン", "nameEn": "Dewgong",
         "color": "白",
@@ -1437,7 +1557,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルライナー", "みずのはどう", "アクアブレイク", "オーロラビーム", "ふぶき"],
         "LegacyMove2": ["アクアジェット", "こごえるかぜ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "88":                {"dex":   88,"name": "ベトベター", "nameEn": "Grimer",
         "color": "紫",
@@ -1448,7 +1569,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロこうげき", "ヘドロばくだん", "どろばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "88-alolan":         {"dex":   88,"name": "ベトベター(アローラ)", "nameEn": "Grimer (Alolan)",
         "color": "緑",
@@ -1459,7 +1581,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "ヘドロばくだん", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "89":                {"dex":   89,"name": "ベトベトン", "nameEn": "Muk",
         "color": "紫",
@@ -1470,7 +1593,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "ヘドロウェーブ", "アシッドボム", "かみなりパンチ", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "89-alolan":         {"dex":   89,"name": "ベトベトン(アローラ)", "nameEn": "Muk (Alolan)",
         "color": "緑",
@@ -1481,7 +1605,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "ヘドロウェーブ", "アシッドボム", "れいとうパンチ", "あくのはどう", "ぶんまわす"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "90":                {"dex":   90,"name": "シェルダー", "nameEn": "Shellder",
         "color": "紫",
@@ -1492,7 +1617,8 @@ const POKEMON_DATA = {
         "move2": ["バブルこうせん", "みずのはどう", "シェルブレード", "こごえるかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "91":                {"dex":   91,"name": "パルシェン", "nameEn": "Cloyster",
         "color": "紫",
@@ -1503,7 +1629,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "アクアブレイク", "シェルブレード", "オーロラビーム", "ゆきなだれ", "こごえるかぜ"],
         "LegacyMove2": ["ふぶき", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "92":                {"dex":   92,"name": "ゴース", "nameEn": "Gastly",
         "color": "紫",
@@ -1514,7 +1641,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ナイトヘッド", "あくのはどう"],
         "LegacyMove2": ["あやしいかぜ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "93":                {"dex":   93,"name": "ゴースト", "nameEn": "Haunter",
         "color": "紫",
@@ -1525,7 +1653,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "シャドーパンチ", "シャドーボール", "れいとうパンチ", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "94":                {"dex":   94,"name": "ゲンガー", "nameEn": "Gengar",
         "color": "紫",
@@ -1536,7 +1665,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ドレインパンチ", "ヘドロばくだん", "シャドーボール"],
         "LegacyMove2": ["ヘドロウェーブ", "シャドーパンチ", "サイコキネシス", "あくのはどう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "94-mega":           {"dex":   94,"name": "メガゲンガー", "nameEn": "Mega Gengar",
         "color": "紫",
@@ -1547,7 +1677,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ドレインパンチ", "ヘドロばくだん", "シャドーボール"],
         "LegacyMove2": ["ヘドロウェーブ", "シャドーパンチ", "サイコキネシス", "あくのはどう", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "95":                {"dex":   95,"name": "イワーク", "nameEn": "Onix",
         "color": "灰",
@@ -1558,7 +1689,8 @@ const POKEMON_DATA = {
         "move2": ["すなじごく", "ストーンエッジ", "ヘビーボンバー", "ワイドブレイカー"],
         "LegacyMove2": ["いわなだれ", "アイアンヘッド", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "96":                {"dex":   96,"name": "スリープ", "nameEn": "Drowzee",
         "color": "黄",
@@ -1569,7 +1701,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコショック", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "97":                {"dex":   97,"name": "スリーパー", "nameEn": "Hypno",
         "color": "黄",
@@ -1580,7 +1713,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "シャドーボール", "ほのおのパンチ", "かみなりパンチ", "みらいよち", "サイコキネシス", "れいとうパンチ"],
         "LegacyMove2": ["サイコショック", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "98":                {"dex":   98,"name": "クラブ", "nameEn": "Krabby",
         "color": "赤",
@@ -1591,7 +1725,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "バブルこうせん", "みずのはどう", "シェルブレード"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "99":                {"dex":   99,"name": "キングラー", "nameEn": "Kingler",
         "color": "赤",
@@ -1602,7 +1737,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "シザークロス", "みずのはどう", "クラブハンマー", "シェルブレード"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "100":               {"dex":  100,"name": "ビリリダマ", "nameEn": "Voltorb",
         "color": "赤",
@@ -1613,7 +1749,8 @@ const POKEMON_DATA = {
         "move2": ["10まんボルト", "ほうでん", "ジャイロボール"],
         "LegacyMove2": ["シグナルビーム", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "100-hisuian":       {"dex":  100,"name": "ビリリダマ(ヒスイ)", "nameEn": "Voltorb (Hisuian)",
         "color": "赤",
@@ -1624,7 +1761,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "エナジーボール", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "101":               {"dex":  101,"name": "マルマイン", "nameEn": "Electrode",
         "color": "赤",
@@ -1635,7 +1773,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ほうでん", "10まんボルト", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "101-hisuian":       {"dex":  101,"name": "マルマイン(ヒスイ)", "nameEn": "Electrode (Hisuian)",
         "color": "赤",
@@ -1646,7 +1785,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "エナジーボール", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "102":               {"dex":  102,"name": "タマタマ", "nameEn": "Exeggcute",
         "color": "桃",
@@ -1657,7 +1797,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "タネばくだん", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "103":               {"dex":  103,"name": "ナッシー", "nameEn": "Exeggutor",
         "color": "黄",
@@ -1668,7 +1809,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "ソーラービーム", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "103-alolan":        {"dex":  103,"name": "ナッシー(アローラ)", "nameEn": "Exeggutor (Alolan)",
         "color": "黄",
@@ -1679,7 +1821,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "ソーラービーム", "りゅうのはどう"],
         "LegacyMove2": ["りゅうせいぐん", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "104":               {"dex":  104,"name": "カラカラ", "nameEn": "Cubone",
         "color": "茶",
@@ -1690,7 +1833,8 @@ const POKEMON_DATA = {
         "move2": ["ホネこんぼう", "あなをほる", "じならし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "105":               {"dex":  105,"name": "ガラガラ", "nameEn": "Marowak",
         "color": "茶",
@@ -1701,7 +1845,8 @@ const POKEMON_DATA = {
         "move2": ["ホネこんぼう", "あなをほる", "じしん", "いわなだれ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "105-alolan":        {"dex":  105,"name": "ガラガラ(アローラ)", "nameEn": "Marowak (Alolan)",
         "color": "紫",
@@ -1712,7 +1857,8 @@ const POKEMON_DATA = {
         "move2": ["ホネこんぼう", "シャドーボール", "だいもんじ", "かえんぐるま"],
         "LegacyMove2": ["シャドーボーン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "106":               {"dex":  106,"name": "サワムラー", "nameEn": "Hitmonlee",
         "color": "茶",
@@ -1723,7 +1869,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ローキック", "ストーンエッジ", "ブレイズキック"],
         "LegacyMove2": ["ふみつけ", "かわらわり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "107":               {"dex":  107,"name": "エビワラー", "nameEn": "Hitmonchan",
         "color": "茶",
@@ -1734,7 +1881,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "グロウパンチ", "ほのおのパンチ", "かみなりパンチ", "れいとうパンチ"],
         "LegacyMove2": ["かわらわり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "108":               {"dex":  108,"name": "ベロリンガ", "nameEn": "Lickitung",
         "color": "桃",
@@ -1745,7 +1893,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ふみつけ", "まきつく", "パワーウィップ"],
         "LegacyMove2": ["のしかかり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "109":               {"dex":  109,"name": "ドガース", "nameEn": "Koffing",
         "color": "紫",
@@ -1756,7 +1905,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロこうげき", "ヘドロばくだん", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "110":               {"dex":  110,"name": "マタドガス", "nameEn": "Weezing",
         "color": "紫",
@@ -1767,7 +1917,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "シャドーボール", "10まんボルト", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "110-galarian":      {"dex":  110,"name": "マタドガス(ガラル)", "nameEn": "Weezing (Galarian)",
         "color": "灰",
@@ -1778,7 +1929,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ヘドロこうげき", "オーバーヒート", "ぶんまわす", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "111":               {"dex":  111,"name": "サイホーン", "nameEn": "Rhyhorn",
         "color": "灰",
@@ -1789,7 +1941,8 @@ const POKEMON_DATA = {
         "move2": ["つのでつく", "ふみつけ", "じならし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "112":               {"dex":  112,"name": "サイドン", "nameEn": "Rhydon",
         "color": "灰",
@@ -1800,7 +1953,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ストーンエッジ", "なみのり", "ワイドブレイカー"],
         "LegacyMove2": ["メガホーン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "113":               {"dex":  113,"name": "ラッキー", "nameEn": "Chansey",
         "color": "桃",
@@ -1811,7 +1965,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [/*"サイケこうせん"*/],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "114":               {"dex":  114,"name": "モンジャラ", "nameEn": "Tangela",
         "color": "青",
@@ -1822,7 +1977,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "くさむすび", "ソーラービーム"],
         "LegacyMove2": ["パワーウィップ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "115":               {"dex":  115,"name": "ガルーラ", "nameEn": "Kangaskhan",
         "color": "茶",
@@ -1833,7 +1989,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "じしん", "げきりん", "かみくだく"],
         "LegacyMove2": ["ふみつけ", "かわらわり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "115-mega":          {"dex":  115,"name": "メガガルーラ", "nameEn": "Mega Kangaskhan",
         "color": "茶",
@@ -1844,7 +2001,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "じしん", "げきりん", "かみくだく"],
         "LegacyMove2": ["ふみつけ", "かわらわり"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "116":               {"dex":  116,"name": "タッツー", "nameEn": "Horsea",
         "color": "青",
@@ -1855,7 +2013,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "バブルこうせん", "りゅうのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "117":               {"dex":  117,"name": "シードラ", "nameEn": "Seadra",
         "color": "青",
@@ -1866,7 +2025,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "オーロラビーム", "りゅうのはどう"],
         "LegacyMove2": ["ふぶき", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "118":               {"dex":  118,"name": "トサキント", "nameEn": "Goldeen",
         "color": "赤",
@@ -1877,7 +2037,8 @@ const POKEMON_DATA = {
         "move2": ["つのでつく", "みずのはどう", "アクアテール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "119":               {"dex":  119,"name": "アズマオウ", "nameEn": "Seaking",
         "color": "赤",
@@ -1888,7 +2049,8 @@ const POKEMON_DATA = {
         "move2": ["メガホーン", "みずのはどう", "れいとうビーム"],
         "LegacyMove2": ["ドリルライナー", "こごえるかぜ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "120":               {"dex":  120,"name": "ヒトデマン", "nameEn": "Staryu",
         "color": "茶",
@@ -1899,7 +2061,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "パワージェム", "バブルこうせん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "121":               {"dex":  121,"name": "スターミー", "nameEn": "Starmie",
         "color": "紫",
@@ -1910,7 +2073,8 @@ const POKEMON_DATA = {
         "move2": ["パワージェム", "ハイドロポンプ", "なみのり", "アクアジェット", "かみなり", "サイコキネシス", "サイケこうせん", "れいとうビーム", "トリプルアクセル"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "121-mega":          {"dex":  121,"name": "メガスターミー", "nameEn": "Mega Starmie",
         "color": "紫",
@@ -1921,7 +2085,8 @@ const POKEMON_DATA = {
         "move2": ["パワージェム", "ハイドロポンプ", "なみのり", "アクアジェット", "かみなり", "サイコキネシス", "サイケこうせん", "れいとうビーム", "トリプルアクセル", "アクアブレイク+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "122":               {"dex":  122,"name": "バリヤード", "nameEn": "Mr. Mime",
         "color": "桃",
@@ -1932,7 +2097,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "122-galarian":      {"dex":  122,"name": "バリヤード(ガラル)", "nameEn": "Mr. Mime (Galarian)",
         "color": "白",
@@ -1943,7 +2109,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコキネシス", "れいとうパンチ", "トリプルアクセル"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "123":               {"dex":  123,"name": "ストライク", "nameEn": "Scyther",
         "color": "緑",
@@ -1954,7 +2121,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "シザークロス", "くさわけ", "つじぎり"],
         "LegacyMove2": ["むしのさざめき", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "124":               {"dex":  124,"name": "ルージュラ", "nameEn": "Jynx",
         "color": "赤",
@@ -1965,7 +2133,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "サイコショック", "ゆきなだれ", "ドレインキッス"],
         "LegacyMove2": ["れいとうパンチ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "125":               {"dex":  125,"name": "エレブー", "nameEn": "Electabuzz",
         "color": "黄",
@@ -1976,7 +2145,8 @@ const POKEMON_DATA = {
         "move2": ["クロスチョップ", "かみなりパンチ", "10まんボルト", "かみなり", "ワイルドボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "126":               {"dex":  126,"name": "ブーバー", "nameEn": "Magmar",
         "color": "赤",
@@ -1987,7 +2157,8 @@ const POKEMON_DATA = {
         "move2": ["ねっさのだいち", "だいもんじ", "ほのおのパンチ", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "127":               {"dex":  127,"name": "カイロス", "nameEn": "Pinsir",
         "color": "茶",
@@ -1998,7 +2169,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "インファイト", "ばかぢから", "シザークロス"],
         "LegacyMove2": ["じごくぐるま", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "127-mega":          {"dex":  127,"name": "メガカイロス", "nameEn": "Mega Pinsir",
         "color": "茶",
@@ -2009,7 +2181,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "インファイト", "ばかぢから", "シザークロス"],
         "LegacyMove2": ["じごくぐるま", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "128":               {"dex":  128,"name": "ケンタロス", "nameEn": "Tauros",
         "color": "茶",
@@ -2020,7 +2193,8 @@ const POKEMON_DATA = {
         "move2": ["つのでつく", "じしん", "アイアンヘッド", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "128-combat":        {"dex":  128,"name": "ケンタロス(パルデア単)", "nameEn": "Tauros (Combat)",
         "color": "黒",
@@ -2031,7 +2205,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "じしん", "アイアンヘッド", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "128-blaze":         {"dex":  128,"name": "ケンタロス(パルデア炎)", "nameEn": "Tauros (Blaze)",
         "color": "黒",
@@ -2042,7 +2217,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "アイアンヘッド", "ニトロチャージ", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "128-aqua":          {"dex":  128,"name": "ケンタロス(パルデア水)", "nameEn": "Tauros (Aqua)",
         "color": "黒",
@@ -2053,7 +2229,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "アイアンヘッド", "アクアジェット", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "129":               {"dex":  129,"name": "コイキング", "nameEn": "Magikarp",
         "color": "赤",
@@ -2064,7 +2241,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "130":               {"dex":  130,"name": "ギャラドス", "nameEn": "Gyarados",
         "color": "青",
@@ -2075,7 +2253,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "げきりん", "たつまき", "かみくだく"],
         "LegacyMove2": ["アクアテール", "りゅうのはどう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "130-mega":          {"dex":  130,"name": "メガギャラドス", "nameEn": "Mega Gyarados",
         "color": "青",
@@ -2086,7 +2265,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "げきりん", "たつまき", "かみくだく"],
         "LegacyMove2": ["アクアテール", "りゅうのはどう", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "131":               {"dex":  131,"name": "ラプラス", "nameEn": "Lapras",
         "color": "青",
@@ -2097,7 +2277,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "ハイドロポンプ", "なみのり", "うたかたのアリア", "ふぶき"],
         "LegacyMove2": ["れいとうビーム", "りゅうのはどう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "132":               {"dex":  132,"name": "メタモン", "nameEn": "Ditto",
         "color": "紫",
@@ -2108,7 +2289,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "133":               {"dex":  133,"name": "イーブイ", "nameEn": "Eevee",
         "color": "茶",
@@ -2119,7 +2301,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "あなをほる"],
         "LegacyMove2": ["とっておき", "のしかかり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "134":               {"dex":  134,"name": "シャワーズ", "nameEn": "Vaporeon",
         "color": "青",
@@ -2130,7 +2313,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "ハイドロポンプ", "アクアテール", "アクアブレイク"],
         "LegacyMove2": ["とっておき", "ねっとう"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "135":               {"dex":  135,"name": "サンダース", "nameEn": "Jolteon",
         "color": "黄",
@@ -2141,7 +2325,8 @@ const POKEMON_DATA = {
         "move2": ["ほうでん", "10まんボルト", "かみなり"],
         "LegacyMove2": ["とっておき", "でんじほう"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "136":               {"dex":  136,"name": "ブースター", "nameEn": "Flareon",
         "color": "赤",
@@ -2152,7 +2337,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "かえんほうしゃ", "オーバーヒート"],
         "LegacyMove2": ["とっておき", "ばかぢから", "ねっぷう"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "137":               {"dex":  137,"name": "ポリゴン", "nameEn": "Porygon",
         "color": "桃",
@@ -2163,7 +2349,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ソーラービーム", "でんじほう"],
         "LegacyMove2": ["シグナルビーム", "ほうでん", "サイケこうせん", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "138":               {"dex":  138,"name": "オムナイト", "nameEn": "Omanyte",
         "color": "青",
@@ -2174,7 +2361,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "ロックブラスト", "バブルこうせん"],
         "LegacyMove2": ["がんせきふうじ", "しおみず", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "139":               {"dex":  139,"name": "オムスター", "nameEn": "Omastar",
         "color": "青",
@@ -2185,7 +2373,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "ロックブラスト", "ハイドロポンプ", "ねっとう"],
         "LegacyMove2": ["いわなだれ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "140":               {"dex":  140,"name": "カブト", "nameEn": "Kabuto",
         "color": "茶",
@@ -2196,7 +2385,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "がんせきふうじ", "アクアジェット"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "141":               {"dex":  141,"name": "カブトプス", "nameEn": "Kabutops",
         "color": "茶",
@@ -2207,7 +2397,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "ストーンエッジ", "みずのはどう", "アクアジェット"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "142":               {"dex":  142,"name": "プテラ", "nameEn": "Aerodactyl",
         "color": "紫",
@@ -2218,7 +2409,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "だいちのちから", "げんしのちから", "いわなだれ", "アイアンヘッド", "ぶんまわす"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "142-mega":          {"dex":  142,"name": "メガプテラ", "nameEn": "Mega Aerodactyl",
         "color": "紫",
@@ -2229,7 +2421,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "だいちのちから", "げんしのちから", "いわなだれ", "アイアンヘッド", "ぶんまわす"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "143":               {"dex":  143,"name": "カビゴン", "nameEn": "Snorlax",
         "color": "黒",
@@ -2240,7 +2433,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ロケットずつき", "のしかかり", "ばかぢから", "じしん", "ヘビーボンバー", "げきりん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "144":               {"dex":  144,"name": "フリーザー", "nameEn": "Articuno",
         "color": "青",
@@ -2251,7 +2445,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "れいとうビーム", "こごえるかぜ", "ふぶき", "トリプルアクセル"],
         "LegacyMove2": ["ぼうふう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kanto"]
     },
     "144-galarian":      {"dex":  144,"name": "フリーザー(ガラル)", "nameEn": "Articuno (Galarian)",
         "color": "紫",
@@ -2262,7 +2457,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "そらをとぶ", "げんしのちから", "みらいよち"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "145":               {"dex":  145,"name": "サンダー", "nameEn": "Zapdos",
         "color": "黄",
@@ -2273,7 +2469,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "げんしのちから", "ねっぷう", "でんじほう", "10まんボルト", "かみなり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kanto"]
     },
     "145-galarian":      {"dex":  145,"name": "サンダー(ガラル)", "nameEn": "Zapdos (Galarian)",
         "color": "黄",
@@ -2284,7 +2481,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ブレイブバード", "そらをとぶ", "げんしのちから"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "146":               {"dex":  146,"name": "ファイヤー", "nameEn": "Moltres",
         "color": "黄",
@@ -2295,7 +2493,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "げんしのちから", "だいもんじ", "ねっぷう", "オーバーヒート", ],
         "LegacyMove2": ["ゴッドバード", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kanto"]
     },
     "146-galarian":      {"dex":  146,"name": "ファイヤー(ガラル)", "nameEn": "Moltres (Galarian)",
         "color": "赤",
@@ -2306,7 +2505,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "そらをとぶ", "げんしのちから", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "147":               {"dex":  147,"name": "ミニリュウ", "nameEn": "Dratini",
         "color": "青",
@@ -2317,7 +2517,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "アクアテール", "たつまき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "148":               {"dex":  148,"name": "ハクリュー", "nameEn": "Dragonair",
         "color": "青",
@@ -2328,7 +2529,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "のしかかり", "アクアテール", "りゅうのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "149":               {"dex":  149,"name": "カイリュー", "nameEn": "Dragonite",
         "color": "茶",
@@ -2339,7 +2541,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ばかぢから", "ぼうふう", "かみなりパンチ", "げきりん", "ドラゴンクロー"],
         "LegacyMove2": ["りゅうせいぐん", "りゅうのはどう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kanto"]
     },
     "149-mega":          {"dex":  149,"name": "メガカイリュー", "nameEn": "Mega Dragonite",
         "color": "茶",
@@ -2350,7 +2553,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ばかぢから", "ぼうふう", "かみなりパンチ", "げきりん", "ドラゴンクロー", "げきりん+"],
         "LegacyMove2": ["りゅうせいぐん", "りゅうのはどう", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kanto"]
     },
     "150":               {"dex":  150,"name": "ミュウツー", "nameEn": "Mewtwo",
         "color": "紫",
@@ -2361,7 +2565,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "かえんほうしゃ", "10まんボルト", "サイコキネシス", "れいとうビーム"],
         "LegacyMove2": ["はかいこうせん", "シャドーボール", "サイコブレイク", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kanto"]
     },
     "150-armored":       {"dex":  150,"name": "アーマードミュウツー", "nameEn": "Mewtwo (Armored)",
         "color": "紫",
@@ -2372,7 +2577,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "じしん", "いわなだれ", "みらいよち"],
         "LegacyMove2": ["サイコブレイク"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kanto"]
     },
     "150-mega-x":        {"dex":  150,"name": "メガミュウツーX", "nameEn": "Mega Mewtwo X",
         "color": "紫",
@@ -2383,7 +2589,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "かえんほうしゃ", "10まんボルト", "サイコキネシス", "れいとうビーム", "ばくれつパンチ+"],
         "LegacyMove2": ["はかいこうせん", "シャドーボール", "サイコブレイク", "おんがえし"],
         "released": true,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Kanto"]
     },
     "150-mega-y":        {"dex":  150,"name": "メガミュウツーY", "nameEn": "Mega Mewtwo Y",
         "color": "紫",
@@ -2394,7 +2601,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "かえんほうしゃ", "10まんボルト", "サイコキネシス", "れいとうビーム", "みらいよち+"],
         "LegacyMove2": ["はかいこうせん", "シャドーボール", "サイコブレイク", "おんがえし"],
         "released": true,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Kanto"]
     },
     "151":               {"dex":  151,"name": "ミュウ", "nameEn": "Mew",
         "color": "桃",
@@ -2405,7 +2613,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "きあいだま", "ローキック", "じならし", "げんしのちから", "いわなだれ", "ストーンエッジ",                  "ラスターカノン", "ジャイロボール", "オーバーヒート", "ニトロチャージ", "なみのり", "エナジーボール",                  "ソーラービーム", "くさむすび", "10まんボルト", "ワイルドボルト", "かみなり", "サイコショック",                  "サイコキネシス", "ふぶき", "れいとうビーム", "ドラゴンクロー", "あくのはどう", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Kanto"]
     },
     "152":               {"dex":  152,"name": "チコリータ", "nameEn": "Chikorita",
         "color": "緑",
@@ -2416,7 +2625,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "くさむすび", "エナジーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "153":               {"dex":  153,"name": "ベイリーフ", "nameEn": "Bayleef",
         "color": "緑",
@@ -2427,7 +2637,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "くさむすび", "エナジーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "154":               {"dex":  154,"name": "メガニウム", "nameEn": "Meganium",
         "color": "緑",
@@ -2438,7 +2649,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ソーラービーム", "はなふぶき"],
         "LegacyMove2": ["ハードプラント", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "154-mega":          {"dex":  154,"name": "メガメガニウム", "nameEn": "Mega Meganium",
         "color": "緑",
@@ -2449,7 +2661,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ソーラービーム", "はなふぶき"],
         "LegacyMove2": ["ハードプラント", "おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "155":               {"dex":  155,"name": "ヒノアラシ", "nameEn": "Cyndaquil",
         "color": "黄",
@@ -2460,7 +2673,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ニトロチャージ", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "156":               {"dex":  156,"name": "マグマラシ", "nameEn": "Quilava",
         "color": "黄",
@@ -2471,7 +2685,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "ニトロチャージ", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "157":               {"dex":  157,"name": "バクフーン", "nameEn": "Typhlosion",
         "color": "黄",
@@ -2482,7 +2697,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "オーバーヒート", "ソーラービーム", "かみなりパンチ"],
         "LegacyMove2": ["ブラストバーン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "157-hisuian":       {"dex":  157,"name": "バクフーン(ヒスイ)", "nameEn": "Typhlosion (Hisuian)",
         "color": "黄",
@@ -2493,7 +2709,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ナイトヘッド", "ほのおのパンチ", "オーバーヒート", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "158":               {"dex":  158,"name": "ワニノコ", "nameEn": "Totodile",
         "color": "青",
@@ -2504,7 +2721,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "みずのはどう", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "159":               {"dex":  159,"name": "アリゲイツ", "nameEn": "Croconaw",
         "color": "青",
@@ -2515,7 +2733,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "れいとうパンチ", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "160":               {"dex":  160,"name": "オーダイル", "nameEn": "Feraligatr",
         "color": "青",
@@ -2526,7 +2745,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "れいとうビーム", "かみくだく"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "160-mega":          {"dex":  160,"name": "メガオーダイル", "nameEn": "Mega Feraligatr",
         "color": "青",
@@ -2537,7 +2757,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "れいとうビーム", "かみくだく"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "161":               {"dex":  161,"name": "オタチ", "nameEn": "Sentret",
         "color": "茶",
@@ -2548,7 +2769,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "あなをほる", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "162":               {"dex":  162,"name": "オオタチ", "nameEn": "Furret",
         "color": "茶",
@@ -2559,7 +2781,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "スピードスター", "かわらわり", "あなをほる", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "163":               {"dex":  163,"name": "ホーホー", "nameEn": "Hoothoot",
         "color": "茶",
@@ -2570,7 +2793,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ゴッドバード", "ナイトヘッド"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "164":               {"dex":  164,"name": "ヨルノズク", "nameEn": "Noctowl",
         "color": "茶",
@@ -2581,7 +2805,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "ナイトヘッド", "シャドーボール", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "165":               {"dex":  165,"name": "レディバ", "nameEn": "Ledyba",
         "color": "赤",
@@ -2592,7 +2817,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "つばめがえし", "ぎんいろのかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "166":               {"dex":  166,"name": "レディアン", "nameEn": "Ledian",
         "color": "赤",
@@ -2603,7 +2829,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "つばめがえし", "アクロバット", "むしのさざめき", "ぎんいろのかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "167":               {"dex":  167,"name": "イトマル", "nameEn": "Spinarak",
         "color": "緑",
@@ -2614,7 +2841,8 @@ const POKEMON_DATA = {
         "move2": ["シグナルビーム", "クロスポイズン", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "168":               {"dex":  168,"name": "アリアドス", "nameEn": "Ariados",
         "color": "赤",
@@ -2625,7 +2853,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "メガホーン", "とびかかる", "かげうち", "くさわけ", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "169":               {"dex":  169,"name": "クロバット", "nameEn": "Crobat",
         "color": "紫",
@@ -2636,7 +2865,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "ヘドロばくだん", "どくどくのキバ", "クロスポイズン", "シャドーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "170":               {"dex":  170,"name": "チョンチー", "nameEn": "Chinchou",
         "color": "青",
@@ -2647,7 +2877,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "バブルこうせん", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "171":               {"dex":  171,"name": "ランターン", "nameEn": "Lanturn",
         "color": "青",
@@ -2658,7 +2889,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "なみのり", "10まんボルト", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "172":               {"dex":  172,"name": "ピチュー", "nameEn": "Pichu",
         "color": "黄",
@@ -2669,7 +2901,8 @@ const POKEMON_DATA = {
         "move2": ["10まんボルト", "かみなりパンチ", "チャームボイス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "173":               {"dex":  173,"name": "ピィ", "nameEn": "Cleffa",
         "color": "桃",
@@ -2680,7 +2913,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "シグナルビーム", "くさむすび", "サイコショック"],
         "LegacyMove2": ["のしかかり", "サイコキネシス"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "174":               {"dex":  174,"name": "ププリン", "nameEn": "Igglybuff",
         "color": "桃",
@@ -2691,7 +2925,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "シャドーボール", "ワイルドボルト", "サイコキネシス"],
         "LegacyMove2": ["のしかかり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "175":               {"dex":  175,"name": "トゲピー", "nameEn": "Togepi",
         "color": "白",
@@ -2702,7 +2937,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "サイコショック", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "176":               {"dex":  176,"name": "トゲチック", "nameEn": "Togetic",
         "color": "白",
@@ -2713,7 +2949,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "げんしのちから", "ねっぷう", "サイコショック", "マジカルシャイン", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "177":               {"dex":  177,"name": "ネイティ", "nameEn": "Natu",
         "color": "緑",
@@ -2724,7 +2961,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "ナイトヘッド", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "178":               {"dex":  178,"name": "ネイティオ", "nameEn": "Xatu",
         "color": "緑",
@@ -2735,7 +2973,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "あやしいかぜ", "シャドーボール", "みらいよち", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "179":               {"dex":  179,"name": "メリープ", "nameEn": "Mareep",
         "color": "白",
@@ -2746,7 +2985,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "くさわけ", "10まんボルト", "ほうでん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "180":               {"dex":  180,"name": "モココ", "nameEn": "Flaaffy",
         "color": "桃",
@@ -2757,7 +2997,8 @@ const POKEMON_DATA = {
         "move2": ["パワージェム", "くさわけ", "10まんボルト", "ほうでん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "181":               {"dex":  181,"name": "デンリュウ", "nameEn": "Ampharos",
         "color": "黄",
@@ -2768,7 +3009,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "パワージェム", "くさわけ", "でんじほう", "かみなりパンチ", "かみなり", "ぶんまわす"],
         "LegacyMove2": ["りゅうのはどう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "181-mega":          {"dex":  181,"name": "メガデンリュウ", "nameEn": "Mega Ampharos",
         "color": "黄",
@@ -2779,7 +3021,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "パワージェム", "くさわけ", "でんじほう", "かみなりパンチ", "かみなり", "ぶんまわす"],
         "LegacyMove2": ["りゅうのはどう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "182":               {"dex":  182,"name": "キレイハナ", "nameEn": "Bellossom",
         "color": "緑",
@@ -2790,7 +3033,8 @@ const POKEMON_DATA = {
         "move2": ["リーフブレード", "はなふぶき", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "183":               {"dex":  183,"name": "マリル", "nameEn": "Marill",
         "color": "青",
@@ -2801,7 +3045,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "アクアテール", "バブルこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "184":               {"dex":  184,"name": "マリルリ", "nameEn": "Azumarill",
         "color": "青",
@@ -2812,7 +3057,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "れいとうビーム", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "185":               {"dex":  185,"name": "ウソッキー", "nameEn": "Sudowoodo",
         "color": "茶",
@@ -2823,7 +3069,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ストーンエッジ", "いわなだれ", "がんせきふうじ", "メテオビーム", "くさわけ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "186":               {"dex":  186,"name": "ニョロトノ", "nameEn": "Politoed",
         "color": "緑",
@@ -2834,7 +3081,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "なみのり", "ウェザーボール(水)", "ねっとう", "ふぶき"],
         "LegacyMove2": ["じしん", "れいとうビーム", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "187":               {"dex":  187,"name": "ハネッコ", "nameEn": "Hoppip",
         "color": "桃",
@@ -2845,7 +3093,8 @@ const POKEMON_DATA = {
         "move2": ["くさむすび", "タネばくだん", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "188":               {"dex":  188,"name": "ポポッコ", "nameEn": "Skiploom",
         "color": "緑",
@@ -2856,7 +3105,8 @@ const POKEMON_DATA = {
         "move2": ["くさむすび", "エナジーボール", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "189":               {"dex":  189,"name": "ワタッコ", "nameEn": "Jumpluff",
         "color": "青",
@@ -2867,7 +3117,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エナジーボール", "ソーラービーム", "マジカルシャイン"],
         "LegacyMove2": ["アクロバット", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "190":               {"dex":  190,"name": "エイパム", "nameEn": "Aipom",
         "color": "紫",
@@ -2878,7 +3129,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ローキック", "つばめがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "191":               {"dex":  191,"name": "ヒマナッツ", "nameEn": "Sunkern",
         "color": "黄",
@@ -2889,7 +3141,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "192":               {"dex":  192,"name": "キマワリ", "nameEn": "Sunflora",
         "color": "黄",
@@ -2900,7 +3153,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ソーラービーム", "はなふぶき", "リーフストーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "193":               {"dex":  193,"name": "ヤンヤンマ", "nameEn": "Yanma",
         "color": "赤",
@@ -2911,7 +3165,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "げんしのちから", "ぎんいろのかぜ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "194":               {"dex":  194,"name": "ウパー", "nameEn": "Wooper",
         "color": "青",
@@ -2922,7 +3177,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "あなをほる", "どろばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "194-paldean":       {"dex":  194,"name": "ウパー(パルデア)", "nameEn": "Wooper (Paldean)",
         "color": "茶",
@@ -2933,7 +3189,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ヘドロウェーブ", "あなをほる"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "195":               {"dex":  195,"name": "ヌオー", "nameEn": "Quagsire",
         "color": "青",
@@ -2944,7 +3201,8 @@ const POKEMON_DATA = {
         "move2": ["ドレインパンチ", "ヘドロばくだん", "アシッドボム", "じしん", "どろばくだん", "ストーンエッジ"],
         "LegacyMove2": ["アクアテール", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "196":               {"dex":  196,"name": "エーフィ", "nameEn": "Espeon",
         "color": "紫",
@@ -2955,7 +3213,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコキネシス", "みらいよち", "サイコファング"],
         "LegacyMove2": ["とっておき", "シャドーボール"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "197":               {"dex":  197,"name": "ブラッキー", "nameEn": "Umbreon",
         "color": "黒",
@@ -2966,7 +3225,8 @@ const POKEMON_DATA = {
         "move2": ["あくのはどう", "イカサマ"],
         "LegacyMove2": ["とっておき", "サイコキネシス"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "198":               {"dex":  198,"name": "ヤミカラス", "nameEn": "Murkrow",
         "color": "黒",
@@ -2977,7 +3237,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "イカサマ", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "199":               {"dex":  199,"name": "ヤドキング", "nameEn": "Slowking",
         "color": "桃",
@@ -2988,7 +3249,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "ねっとう", "サイコキネシス", "ふぶき"],
         "LegacyMove2": ["なみのり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "199-galarian":      {"dex":  199,"name": "ヤドキング(ガラル)", "nameEn": "Slowking (Galarian)",
         "color": "桃",
@@ -2999,7 +3261,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "ねっとう", "みらいよち", "サイコショック"],
         "LegacyMove2": ["なみのり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "200":               {"dex":  200,"name": "ムウマ", "nameEn": "Misdreavus",
         "color": "灰",
@@ -3010,7 +3273,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "あやしいかぜ", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "201":               {"dex":  201,"name": "アンノーン", "nameEn": "Unown",
         "color": "黒",
@@ -3021,7 +3285,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "202":               {"dex":  202,"name": "ソーナンス", "nameEn": "Wobbuffet",
         "color": "青",
@@ -3032,7 +3297,8 @@ const POKEMON_DATA = {
         "move2": ["ミラーコート"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "203":               {"dex":  203,"name": "キリンリキ", "nameEn": "Girafarig",
         "color": "黄",
@@ -3043,7 +3309,8 @@ const POKEMON_DATA = {
         "move2": ["くさわけ", "10まんボルト", "サイコキネシス", "ミラーコート", "サイコファング"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "204":               {"dex":  204,"name": "クヌギダマ", "nameEn": "Pineco",
         "color": "灰",
@@ -3054,7 +3321,8 @@ const POKEMON_DATA = {
         "move2": ["すなじごく", "がんせきふうじ", "ジャイロボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "205":               {"dex":  205,"name": "フォレトス", "nameEn": "Forretress",
         "color": "紫",
@@ -3065,7 +3333,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "すなじごく", "がんせきふうじ", "ヘビーボンバー", "ミラーショット"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "206":               {"dex":  206,"name": "ノコッチ", "nameEn": "Dunsparce",
         "color": "黄",
@@ -3076,7 +3345,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "ドリルライナー", "いわなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "207":               {"dex":  207,"name": "グライガー", "nameEn": "Gligar",
         "color": "紫",
@@ -3087,7 +3357,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "あなをほる", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "208":               {"dex":  208,"name": "ハガネール", "nameEn": "Steelix",
         "color": "灰",
@@ -3098,7 +3369,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ヘビーボンバー", "サイコファング", "ワイドブレイカー", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "208-mega":          {"dex":  208,"name": "メガハガネール", "nameEn": "Mega Steelix",
         "color": "灰",
@@ -3109,7 +3381,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ヘビーボンバー", "サイコファング", "ワイドブレイカー", "かみくだく"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "209":               {"dex":  209,"name": "ブルー", "nameEn": "Snubbull",
         "color": "桃",
@@ -3120,7 +3393,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "かみくだく", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "210":               {"dex":  210,"name": "グランブル", "nameEn": "Granbull",
         "color": "紫",
@@ -3131,7 +3405,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "かみくだく", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "211":               {"dex":  211,"name": "ハリーセン", "nameEn": "Qwilfish",
         "color": "灰",
@@ -3142,7 +3417,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "アシッドボム", "とどめばり", "シャドーボール", "アクアテール", "ねっとう", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "211-hisuian":       {"dex":  211,"name": "ハリーセン(ヒスイ)", "nameEn": "Qwilfish (Hisuian)",
         "color": "黒",
@@ -3153,7 +3429,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "シャドーボール", "アクアテール", "れいとうビーム", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "212":               {"dex":  212,"name": "ハッサム", "nameEn": "Scizor",
         "color": "赤",
@@ -3164,7 +3441,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "アイアンヘッド", "くさわけ", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "212-mega":          {"dex":  212,"name": "メガハッサム", "nameEn": "Mega Scizor",
         "color": "赤",
@@ -3175,7 +3453,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "アイアンヘッド", "くさわけ", "つじぎり"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "213":               {"dex":  213,"name": "ツボツボ", "nameEn": "Shuckle",
         "color": "黄",
@@ -3186,7 +3465,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "ストーンエッジ", "ジャイロボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "214":               {"dex":  214,"name": "ヘラクロス", "nameEn": "Heracross",
         "color": "青",
@@ -3197,7 +3477,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "はやてがえし", "じしん", "ロックブラスト", "がんせきふうじ", "メガホーン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "214-mega":          {"dex":  214,"name": "メガヘラクロス", "nameEn": "Mega Heracross",
         "color": "青",
@@ -3208,7 +3489,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "はやてがえし", "じしん", "ロックブラスト", "がんせきふうじ", "メガホーン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "215":               {"dex":  215,"name": "ニューラ", "nameEn": "Sneasel",
         "color": "黒",
@@ -3219,7 +3501,8 @@ const POKEMON_DATA = {
         "move2": ["ゆきなだれ", "れいとうパンチ", "トリプルアクセル", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "215-hisuian":       {"dex":  215,"name": "ニューラ(ヒスイ)", "nameEn": "Sneasel (Hisuian)",
         "color": "灰",
@@ -3230,7 +3513,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "つばめがえし", "シザークロス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "216":               {"dex":  216,"name": "ヒメグマ", "nameEn": "Teddiursa",
         "color": "茶",
@@ -3241,7 +3525,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "クロスチョップ", "くさわけ", "かみくだく", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "217":               {"dex":  217,"name": "リングマ", "nameEn": "Ursaring",
         "color": "茶",
@@ -3252,7 +3537,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "スピードスター", "インファイト", "くさわけ", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "218":               {"dex":  218,"name": "マグマッグ", "nameEn": "Slugma",
         "color": "赤",
@@ -3263,7 +3549,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "ニトロチャージ", "はじけるほのお"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "219":               {"dex":  219,"name": "マグカルゴ", "nameEn": "Magcargo",
         "color": "赤",
@@ -3274,7 +3561,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "がんせきふうじ", "ねっぷう", "オーバーヒート"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "220":               {"dex":  220,"name": "ウリムー", "nameEn": "Swinub",
         "color": "茶",
@@ -3285,7 +3573,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "いわなだれ", "こごえるかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "221":               {"dex":  221,"name": "イノムー", "nameEn": "Piloswine",
         "color": "茶",
@@ -3296,7 +3585,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "10まんばりき", "ストーンエッジ", "ゆきなだれ", "つららばり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "222":               {"dex":  222,"name": "サニーゴ", "nameEn": "Corsola",
         "color": "桃",
@@ -3307,7 +3597,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "パワージェム", "バブルこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "222-galarian":      {"dex":  222,"name": "サニーゴ(ガラル)", "nameEn": "Corsola (Galarian)",
         "color": "白",
@@ -3318,7 +3609,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "パワージェム", "ナイトヘッド"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "223":               {"dex":  223,"name": "テッポウオ", "nameEn": "Remoraid",
         "color": "灰",
@@ -3329,7 +3621,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "みずのはどう", "オーロラビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "224":               {"dex":  224,"name": "オクタン", "nameEn": "Octillery",
         "color": "赤",
@@ -3340,7 +3633,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "アシッドボム", "みずのはどう", "オクタンほう", "オーロラビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "225":               {"dex":  225,"name": "デリバード", "nameEn": "Delibird",
         "color": "赤",
@@ -3351,7 +3645,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "そらをとぶ", "れいとうパンチ", "こごえるかぜ", "トリプルアクセル"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "226":               {"dex":  226,"name": "マンタイン", "nameEn": "Mantine",
         "color": "紫",
@@ -3362,7 +3657,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "みずのはどう", "バブルこうせん", "れいとうビーム", "たつまき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "227":               {"dex":  227,"name": "エアームド", "nameEn": "Skarmory",
         "color": "灰",
@@ -3373,7 +3669,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "ゴッドバード", "ドリルライナー", "ラスターカノン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "227-mega":          {"dex":  227,"name": "メガエアームド", "nameEn": "Mega Skarmory",
         "color": "黄",
@@ -3384,7 +3681,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "ゴッドバード", "ドリルライナー", "ラスターカノン", "ドリルくちばし+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "228":               {"dex":  228,"name": "デルビル", "nameEn": "Houndour",
         "color": "黒",
@@ -3395,7 +3693,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "かみくだく", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "229":               {"dex":  229,"name": "ヘルガー", "nameEn": "Houndoom",
         "color": "黒",
@@ -3406,7 +3705,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "かえんほうしゃ", "くさわけ", "かみくだく", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "229-mega":          {"dex":  229,"name": "メガヘルガー", "nameEn": "Mega Houndoom",
         "color": "黒",
@@ -3417,7 +3717,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "かえんほうしゃ", "くさわけ", "かみくだく", "イカサマ", "あくのはどう+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "230":               {"dex":  230,"name": "キングドラ", "nameEn": "Kingdra",
         "color": "青",
@@ -3428,7 +3729,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ハイドロポンプ", "オクタンほう", "なみのり", "ふぶき", "げきりん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "231":               {"dex":  231,"name": "ゴマゾウ", "nameEn": "Phanpy",
         "color": "青",
@@ -3439,7 +3741,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "じならし", "いわなだれ", "くさわけ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "232":               {"dex":  232,"name": "ドンファン", "nameEn": "Donphan",
         "color": "灰",
@@ -3450,7 +3753,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "じしん", "ヘビーボンバー", "くさわけ", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "233":               {"dex":  233,"name": "ポリゴン2", "nameEn": "Porygon2",
         "color": "赤",
@@ -3461,7 +3765,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "トライアタック", "ソーラービーム", "でんじほう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "234":               {"dex":  234,"name": "オドシシ", "nameEn": "Stantler",
         "color": "茶",
@@ -3472,7 +3777,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "メガホーン", "ワイルドボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "235":               {"dex":  235,"name": "ドーブル", "nameEn": "Smeargle",
         "color": "白",
@@ -3483,7 +3789,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "236":               {"dex":  236,"name": "バルキー", "nameEn": "Tyrogue",
         "color": "紫",
@@ -3494,7 +3801,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ローキック", "いわなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "237":               {"dex":  237,"name": "カポエラー", "nameEn": "Hitmontop",
         "color": "茶",
@@ -3505,7 +3813,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ストーンエッジ", "ジャイロボール", "トリプルアクセル"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "238":               {"dex":  238,"name": "ムチュール", "nameEn": "Smoochum",
         "color": "桃",
@@ -3516,7 +3825,8 @@ const POKEMON_DATA = {
         "move2": ["サイコショック", "れいとうパンチ", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "239":               {"dex":  239,"name": "エレキッド", "nameEn": "Elekid",
         "color": "黄",
@@ -3527,7 +3837,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "かみなりパンチ", "ほうでん"],
         "LegacyMove2": ["10まんボルト"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "240":               {"dex":  240,"name": "ブビィ", "nameEn": "Magby",
         "color": "赤",
@@ -3538,7 +3849,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ほのおのパンチ", "はじけるほのお"],
         "LegacyMove2": ["かえんほうしゃ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "241":               {"dex":  241,"name": "ミルタンク", "nameEn": "Miltank",
         "color": "桃",
@@ -3549,7 +3861,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "のしかかり", "10まんばりき", "ジャイロボール", "10まんボルト", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "242":               {"dex":  242,"name": "ハピナス", "nameEn": "Blissey",
         "color": "桃",
@@ -3560,7 +3873,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": ["ワイルドボルト"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "243":               {"dex":  243,"name": "ライコウ", "nameEn": "Raikou",
         "color": "黄",
@@ -3571,7 +3885,8 @@ const POKEMON_DATA = {
         "move2": ["はどうだん", "シャドーボール", "かみなり", "10まんボルト", "ワイルドボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Johto"]
     },
     "244":               {"dex":  244,"name": "エンテイ", "nameEn": "Entei",
         "color": "茶",
@@ -3582,7 +3897,8 @@ const POKEMON_DATA = {
         "move2": ["ねっさのだいち", "アイアンヘッド", "かえんほうしゃ", "だいもんじ", "オーバーヒート", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Johto"]
     },
     "245":               {"dex":  245,"name": "スイクン", "nameEn": "Suicune",
         "color": "青",
@@ -3593,7 +3909,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "みずのはどう", "バブルこうせん", "ねっとう", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Johto"]
     },
     "246":               {"dex":  246,"name": "ヨーギラス", "nameEn": "Larvitar",
         "color": "緑",
@@ -3604,7 +3921,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "げんしのちから", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "247":               {"dex":  247,"name": "サナギラス", "nameEn": "Pupitar",
         "color": "灰",
@@ -3615,7 +3933,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "げんしのちから", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "248":               {"dex":  248,"name": "バンギラス", "nameEn": "Tyranitar",
         "color": "緑",
@@ -3626,7 +3945,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "だいもんじ", "かみくだく", "ぶんまわす"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Johto"]
     },
     "248-mega":          {"dex":  248,"name": "メガバンギラス", "nameEn": "Mega Tyranitar",
         "color": "緑",
@@ -3637,7 +3957,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "だいもんじ", "かみくだく", "ぶんまわす"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Johto"]
     },
     "249":               {"dex":  249,"name": "ルギア", "nameEn": "Lugia",
         "color": "白",
@@ -3648,7 +3969,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "そらをとぶ", "だいちのちから", "ハイドロポンプ", "みらいよち"],
         "LegacyMove2": ["エアロブラスト", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Johto"]
     },
     "250":               {"dex":  250,"name": "ホウオウ", "nameEn": "Ho-Oh",
         "color": "赤",
@@ -3659,7 +3981,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "だいもんじ", "ソーラービーム"],
         "LegacyMove2": ["じしん", "せいなるほのお", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Johto"]
     },
     "251":               {"dex":  251,"name": "セレビィ", "nameEn": "Celebi",
         "color": "緑",
@@ -3670,7 +3993,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "はどうだん", "タネばくだん", "リーフストーム", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Johto"]
     },
     "252":               {"dex":  252,"name": "キモリ", "nameEn": "Treecko",
         "color": "緑",
@@ -3681,7 +4005,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エナジーボール", "くさむすび"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "253":               {"dex":  253,"name": "ジュプトル", "nameEn": "Grovyle",
         "color": "緑",
@@ -3692,7 +4017,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "リーフブレード", "くさむすび"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "254":               {"dex":  254,"name": "ジュカイン", "nameEn": "Sceptile",
         "color": "緑",
@@ -3703,7 +4029,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "じしん", "リーフブレード", "ドラゴンクロー", "ワイドブレイカー"],
         "LegacyMove2": ["ハードプラント", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "254-mega":          {"dex":  254,"name": "メガジュカイン", "nameEn": "Mega Sceptile",
         "color": "緑",
@@ -3714,7 +4041,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "じしん", "リーフブレード", "ドラゴンクロー", "ワイドブレイカー"],
         "LegacyMove2": ["ハードプラント", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "255":               {"dex":  255,"name": "アチャモ", "nameEn": "Torchic",
         "color": "赤",
@@ -3725,7 +4053,8 @@ const POKEMON_DATA = {
         "move2": ["がんせきふうじ", "かえんほうしゃ", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "256":               {"dex":  256,"name": "ワカシャモ", "nameEn": "Combusken",
         "color": "赤",
@@ -3736,7 +4065,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "かえんほうしゃ", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "257":               {"dex":  257,"name": "バシャーモ", "nameEn": "Blaziken",
         "color": "赤",
@@ -3747,7 +4077,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "はどうだん", "ブレイブバード", "オーバーヒート", "ブレイズキック"],
         "LegacyMove2": ["ストーンエッジ", "ブラストバーン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "257-mega":          {"dex":  257,"name": "メガバシャーモ", "nameEn": "Mega Blaziken",
         "color": "赤",
@@ -3758,7 +4089,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "はどうだん", "ブレイブバード", "オーバーヒート", "ブレイズキック"],
         "LegacyMove2": ["ストーンエッジ", "ブラストバーン", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "258":               {"dex":  258,"name": "ミズゴロウ", "nameEn": "Mudkip",
         "color": "青",
@@ -3769,7 +4101,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "ヘドロこうげき", "あなをほる"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "259":               {"dex":  259,"name": "ヌマクロー", "nameEn": "Marshtomp",
         "color": "青",
@@ -3780,7 +4113,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロこうげき", "どろばくだん", "なみのり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "260":               {"dex":  260,"name": "ラグラージ", "nameEn": "Swampert",
         "color": "青",
@@ -3791,7 +4125,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "ヘドロこうげき", "じしん", "なみのり", "だくりゅう"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "260-mega":          {"dex":  260,"name": "メガラグラージ", "nameEn": "Mega Swampert",
         "color": "青",
@@ -3802,7 +4137,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "ヘドロこうげき", "じしん", "なみのり", "だくりゅう"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "261":               {"dex":  261,"name": "ポチエナ", "nameEn": "Poochyena",
         "color": "灰",
@@ -3813,7 +4149,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "あなをほる", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "262":               {"dex":  262,"name": "グラエナ", "nameEn": "Mightyena",
         "color": "灰",
@@ -3824,7 +4161,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "かみくだく", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "263":               {"dex":  263,"name": "ジグザグマ", "nameEn": "Zigzagoon",
         "color": "茶",
@@ -3835,7 +4173,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "くさむすび", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "263-galarian":      {"dex":  263,"name": "ジグザグマ(ガラル)", "nameEn": "Zigzagoon (Galarian)",
         "color": "白",
@@ -3846,7 +4185,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "スピードスター", "あなをほる"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "264":               {"dex":  264,"name": "マッスグマ", "nameEn": "Linoone",
         "color": "白",
@@ -3857,7 +4197,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "あなをほる", "くさむすび", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "264-galarian":      {"dex":  264,"name": "マッスグマ(ガラル)", "nameEn": "Linoone (Galarian)",
         "color": "白",
@@ -3868,7 +4209,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ダストシュート", "あなをほる"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "265":               {"dex":  265,"name": "ケムッソ", "nameEn": "Wurmple",
         "color": "赤",
@@ -3879,7 +4221,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "266":               {"dex":  266,"name": "カラサリス", "nameEn": "Silcoon",
         "color": "白",
@@ -3890,7 +4233,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "267":               {"dex":  267,"name": "アゲハント", "nameEn": "Beautifly",
         "color": "黄",
@@ -3901,7 +4245,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "ぎんいろのかぜ", "むしのさざめき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "268":               {"dex":  268,"name": "マユルド", "nameEn": "Cascoon",
         "color": "紫",
@@ -3912,7 +4257,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "269":               {"dex":  269,"name": "ドクケイル", "nameEn": "Dustox",
         "color": "緑",
@@ -3923,7 +4269,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ぎんいろのかぜ", "むしのさざめき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "270":               {"dex":  270,"name": "ハスボー", "nameEn": "Lotad",
         "color": "緑",
@@ -3934,7 +4281,8 @@ const POKEMON_DATA = {
         "move2": ["バブルこうせん", "ねっとう", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "271":               {"dex":  271,"name": "ハスブレロ", "nameEn": "Lombre",
         "color": "緑",
@@ -3945,7 +4293,8 @@ const POKEMON_DATA = {
         "move2": ["バブルこうせん", "ねっとう", "くさむすび", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "272":               {"dex":  272,"name": "ルンパッパ", "nameEn": "Ludicolo",
         "color": "緑",
@@ -3956,7 +4305,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "ねっとう", "ウェザーボール(水)", "ソーラービーム", "エナジーボール", "リーフストーム", "ふぶき", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "273":               {"dex":  273,"name": "タネボー", "nameEn": "Seedot",
         "color": "茶",
@@ -3967,7 +4317,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "274":               {"dex":  274,"name": "コノハナ", "nameEn": "Nuzleaf",
         "color": "茶",
@@ -3978,7 +4329,8 @@ const POKEMON_DATA = {
         "move2": ["リーフブレード", "くさむすび", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "275":               {"dex":  275,"name": "ダーテング", "nameEn": "Shiftry",
         "color": "茶",
@@ -3989,7 +4341,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "リーフブレード", "グラスミキサー", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "276":               {"dex":  276,"name": "スバメ", "nameEn": "Taillow",
         "color": "青",
@@ -4000,7 +4353,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "277":               {"dex":  277,"name": "オオスバメ", "nameEn": "Swellow",
         "color": "青",
@@ -4011,7 +4365,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "ゴッドバード"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "278":               {"dex":  278,"name": "キャモメ", "nameEn": "Wingull",
         "color": "白",
@@ -4022,7 +4377,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "みずのはどう", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "279":               {"dex":  279,"name": "ペリッパー", "nameEn": "Pelipper",
         "color": "黄",
@@ -4033,7 +4389,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "ハイドロポンプ", "ウェザーボール(水)", "ふぶき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "280":               {"dex":  280,"name": "ラルトス", "nameEn": "Ralts",
         "color": "白",
@@ -4044,7 +4401,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "サイコショック", "チャームボイス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "281":               {"dex":  281,"name": "キルリア", "nameEn": "Kirlia",
         "color": "白",
@@ -4055,7 +4413,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "サイコキネシス", "トリプルアクセル", "チャームボイス", "ドレインキッス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "282":               {"dex":  282,"name": "サーナイト", "nameEn": "Gardevoir",
         "color": "白",
@@ -4066,7 +4425,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "トリプルアクセル", "マジカルシャイン"],
         "LegacyMove2": ["シンクロノイズ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "282-mega":          {"dex":  282,"name": "メガサーナイト", "nameEn": "Mega Gardevoir",
         "color": "白",
@@ -4077,7 +4437,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "トリプルアクセル", "マジカルシャイン"],
         "LegacyMove2": ["シンクロノイズ", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "283":               {"dex":  283,"name": "アメタマ", "nameEn": "Surskit",
         "color": "青",
@@ -4088,7 +4449,8 @@ const POKEMON_DATA = {
         "move2": ["シグナルビーム", "バブルこうせん", "アクアジェット"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "284":               {"dex":  284,"name": "アメモース", "nameEn": "Masquerain",
         "color": "青",
@@ -4099,7 +4461,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "ぎんいろのかぜ", "とびかかる", "あやしいかぜ", "バブルこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "285":               {"dex":  285,"name": "キノココ", "nameEn": "Shroomish",
         "color": "茶",
@@ -4110,7 +4473,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "くさむすび", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "286":               {"dex":  286,"name": "キノガッサ", "nameEn": "Breloom",
         "color": "緑",
@@ -4121,7 +4485,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "ヘドロばくだん", "タネばくだん"],
         "LegacyMove2": ["くさむすび"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "287":               {"dex":  287,"name": "ナマケロ", "nameEn": "Slakoth",
         "color": "茶",
@@ -4132,7 +4497,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "かわらわり", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "288":               {"dex":  288,"name": "ヤルキモノ", "nameEn": "Vigoroth",
         "color": "白",
@@ -4143,7 +4509,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "かわらわり", "じならし", "いわなだれ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "289":               {"dex":  289,"name": "ケッキング", "nameEn": "Slaking",
         "color": "茶",
@@ -4154,7 +4521,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "じしん", "じゃれつく"],
         "LegacyMove2": ["のしかかり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "290":               {"dex":  290,"name": "ツチニン", "nameEn": "Nincada",
         "color": "灰",
@@ -4165,7 +4533,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "むしのさざめき", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "291":               {"dex":  291,"name": "テッカニン", "nameEn": "Ninjask",
         "color": "黄",
@@ -4176,7 +4545,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "むしのさざめき", "シャドーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "292":               {"dex":  292,"name": "ヌケニン", "nameEn": "Shedinja",
         "color": "茶",
@@ -4187,7 +4557,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "あなをほる", "かげうち"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "293":               {"dex":  293,"name": "ゴニョニョ", "nameEn": "Whismur",
         "color": "桃",
@@ -4198,7 +4569,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "かえんほうしゃ", "チャームボイス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "294":               {"dex":  294,"name": "ドゴーム", "nameEn": "Loudred",
         "color": "青",
@@ -4209,7 +4581,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "かえんほうしゃ", "チャームボイス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "295":               {"dex":  295,"name": "バクオング", "nameEn": "Exploud",
         "color": "青",
@@ -4220,7 +4593,8 @@ const POKEMON_DATA = {
         "move2": ["ばくおんぱ", "だいもんじ", "かみくだく", "チャームボイス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "296":               {"dex":  296,"name": "マクノシタ", "nameEn": "Makuhita",
         "color": "黄",
@@ -4231,7 +4605,8 @@ const POKEMON_DATA = {
         "move2": ["ローキック", "クロスチョップ", "はやてがえし", "ヘビーボンバー"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "297":               {"dex":  297,"name": "ハリテヤマ", "nameEn": "Hariyama",
         "color": "茶",
@@ -4242,7 +4617,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ばくれつパンチ", "ばかぢから", "はやてがえし", "ヘビーボンバー", "ひやみず"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "298":               {"dex":  298,"name": "ルリリ", "nameEn": "Azurill",
         "color": "青",
@@ -4253,7 +4629,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "バブルこうせん", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "299":               {"dex":  299,"name": "ノズパス", "nameEn": "Nosepass",
         "color": "灰",
@@ -4264,7 +4641,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "いわなだれ", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "300":               {"dex":  300,"name": "エネコ", "nameEn": "Skitty",
         "color": "桃",
@@ -4275,7 +4653,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "ワイルドボルト", "チャームボイス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "301":               {"dex":  301,"name": "エネコロロ", "nameEn": "Delcatty",
         "color": "紫",
@@ -4286,7 +4665,8 @@ const POKEMON_DATA = {
         "move2": ["ワイルドボルト", "チャームボイス", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "302":               {"dex":  302,"name": "ヤミラミ", "nameEn": "Sableye",
         "color": "紫",
@@ -4297,7 +4677,8 @@ const POKEMON_DATA = {
         "move2": ["ドレインパンチ", "パワージェム", "かげうち", "イカサマ", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "302-mega":          {"dex":  302,"name": "メガヤミラミ", "nameEn": "Mega Sableye",
         "color": "紫",
@@ -4308,7 +4689,8 @@ const POKEMON_DATA = {
         "move2": ["ドレインパンチ", "パワージェム", "かげうち", "イカサマ", "マジカルシャイン", "ナイトヘッド+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "303":               {"dex":  303,"name": "クチート", "nameEn": "Mawile",
         "color": "黒",
@@ -4319,7 +4701,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "グロウパンチ", "アイアンヘッド", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "303-mega":          {"dex":  303,"name": "メガクチート", "nameEn": "Mega Mawile",
         "color": "黒",
@@ -4330,7 +4713,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "グロウパンチ", "アイアンヘッド", "じゃれつく"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "304":               {"dex":  304,"name": "ココドラ", "nameEn": "Aron",
         "color": "灰",
@@ -4341,7 +4725,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "がんせきふうじ", "アイアンヘッド"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "305":               {"dex":  305,"name": "コドラ", "nameEn": "Lairon",
         "color": "灰",
@@ -4352,7 +4737,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "いわなだれ", "がんせきふうじ", "ヘビーボンバー"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "306":               {"dex":  306,"name": "ボスゴドラ", "nameEn": "Aggron",
         "color": "灰",
@@ -4363,7 +4749,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ストーンエッジ", "がんせきふうじ", "メテオビーム", "ヘビーボンバー", "かみなり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "306-mega":          {"dex":  306,"name": "メガボスゴドラ", "nameEn": "Mega Aggron",
         "color": "灰",
@@ -4374,7 +4761,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ストーンエッジ", "がんせきふうじ", "メテオビーム", "ヘビーボンバー", "かみなり"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "307":               {"dex":  307,"name": "アサナン", "nameEn": "Meditite",
         "color": "青",
@@ -4385,7 +4773,8 @@ const POKEMON_DATA = {
         "move2": ["ローキック", "サイコショック", "れいとうパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "308":               {"dex":  308,"name": "チャーレム", "nameEn": "Medicham",
         "color": "赤",
@@ -4396,7 +4785,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "グロウパンチ", "サイコキネシス", "れいとうパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "308-mega":          {"dex":  308,"name": "メガチャーレム", "nameEn": "Mega Medicham",
         "color": "緑",
@@ -4407,7 +4797,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "グロウパンチ", "サイコキネシス", "れいとうパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "309":               {"dex":  309,"name": "ラクライ", "nameEn": "Electrike",
         "color": "黄",
@@ -4418,7 +4809,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ほうでん", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "310":               {"dex":  310,"name": "ライボルト", "nameEn": "Manectric",
         "color": "黄",
@@ -4429,7 +4821,8 @@ const POKEMON_DATA = {
         "move2": ["はじけるほのお", "オーバーヒート", "かみなり", "ワイルドボルト", "サイコファング"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "310-mega":          {"dex":  310,"name": "メガライボルト", "nameEn": "Mega Manectric",
         "color": "黄",
@@ -4440,7 +4833,8 @@ const POKEMON_DATA = {
         "move2": ["はじけるほのお", "オーバーヒート", "かみなり", "ワイルドボルト", "サイコファング", "ほうでん+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "311":               {"dex":  311,"name": "プラスル", "nameEn": "Plusle",
         "color": "黄",
@@ -4451,7 +4845,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "くさむすび", "10まんボルト", "ほうでん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "312":               {"dex":  312,"name": "マイナン", "nameEn": "Minun",
         "color": "黄",
@@ -4462,7 +4857,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "くさむすび", "10まんボルト", "ほうでん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "313":               {"dex":  313,"name": "バルビート", "nameEn": "Volbeat",
         "color": "灰",
@@ -4473,7 +4869,8 @@ const POKEMON_DATA = {
         "move2": ["シグナルビーム", "むしのさざめき", "とびかかる", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "314":               {"dex":  314,"name": "イルミーゼ", "nameEn": "Illumise",
         "color": "紫",
@@ -4484,7 +4881,8 @@ const POKEMON_DATA = {
         "move2": ["ぎんいろのかぜ", "むしのさざめき", "シャドーボール", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "315":               {"dex":  315,"name": "ロゼリア", "nameEn": "Roselia",
         "color": "緑",
@@ -4495,7 +4893,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "はなふぶき", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "316":               {"dex":  316,"name": "ゴクリン", "nameEn": "Gulpin",
         "color": "緑",
@@ -4506,7 +4905,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロこうげき", "ダストシュート", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "317":               {"dex":  317,"name": "マルノーム", "nameEn": "Swalot",
         "color": "紫",
@@ -4517,7 +4917,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "ヘドロばくだん", "アシッドボム", "ヘドロこうげき", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "318":               {"dex":  318,"name": "キバニア", "nameEn": "Carvanha",
         "color": "赤",
@@ -4528,7 +4929,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "アクアジェット", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "319":               {"dex":  319,"name": "サメハダー", "nameEn": "Sharpedo",
         "color": "青",
@@ -4539,7 +4941,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "ハイドロポンプ", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "319-mega":          {"dex":  319,"name": "メガサメハダー", "nameEn": "Mega Sharpedo",
         "color": "青",
@@ -4550,7 +4953,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "ハイドロポンプ", "かみくだく"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "320":               {"dex":  320,"name": "ホエルコ", "nameEn": "Wailmer",
         "color": "青",
@@ -4561,7 +4965,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ヘビーボンバー", "みずのはどう", "ねっとう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "321":               {"dex":  321,"name": "ホエルオー", "nameEn": "Wailord",
         "color": "青",
@@ -4572,7 +4977,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "なみのり", "ねっとう", "ふぶき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "322":               {"dex":  322,"name": "ドンメル", "nameEn": "Numel",
         "color": "黄",
@@ -4583,7 +4989,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "じならし", "ねっぷう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "323":               {"dex":  323,"name": "バクーダ", "nameEn": "Camerupt",
         "color": "赤",
@@ -4594,7 +5001,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "だいちのちから", "ねっさのだいち", "がんせきふうじ", "オーバーヒート", "ソーラービーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "323-mega":          {"dex":  323,"name": "メガバクーダ", "nameEn": "Mega Camerupt",
         "color": "赤",
@@ -4605,7 +5013,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "だいちのちから", "ねっさのだいち", "がんせきふうじ", "オーバーヒート", "ソーラービーム"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "324":               {"dex":  324,"name": "コータス", "nameEn": "Torkoal",
         "color": "茶",
@@ -4616,7 +5025,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "オーバーヒート", "かえんぐるま", "ソーラービーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "325":               {"dex":  325,"name": "バネブー", "nameEn": "Spoink",
         "color": "黒",
@@ -4627,7 +5037,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイケこうせん", "ミラーコート"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "326":               {"dex":  326,"name": "ブーピッグ", "nameEn": "Grumpig",
         "color": "紫",
@@ -4638,7 +5049,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "シャドーボール", "サイコキネシス", "ミラーコート"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "327":               {"dex":  327,"name": "パッチール", "nameEn": "Spinda",
         "color": "茶",
@@ -4649,7 +5061,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "がんせきふうじ", "こごえるかぜ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "328":               {"dex":  328,"name": "ナックラー", "nameEn": "Trapinch",
         "color": "茶",
@@ -4660,7 +5073,8 @@ const POKEMON_DATA = {
         "move2": ["すなじごく", "あなをほる", "ねっさのだいち", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "329":               {"dex":  329,"name": "ビブラーバ", "nameEn": "Vibrava",
         "color": "緑",
@@ -4671,7 +5085,8 @@ const POKEMON_DATA = {
         "move2": ["すなじごく", "じならし", "ねっさのだいち", "むしのさざめき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "330":               {"dex":  330,"name": "フライゴン", "nameEn": "Flygon",
         "color": "緑",
@@ -4682,7 +5097,8 @@ const POKEMON_DATA = {
         "move2": ["ばくおんぱ", "じしん", "ねっさのだいち", "すなじごく", "ストーンエッジ", "ドラゴンクロー", "たつまき"],
         "LegacyMove2": ["だいちのちから", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "331":               {"dex":  331,"name": "サボネア", "nameEn": "Cacnea",
         "color": "緑",
@@ -4693,7 +5109,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "くさむすび", "タネばくだん", "くさわけ", "しっぺがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "332":               {"dex":  332,"name": "ノクタス", "nameEn": "Cacturne",
         "color": "緑",
@@ -4704,7 +5121,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "くさむすび", "くさわけ", "あくのはどう", "しっぺがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "333":               {"dex":  333,"name": "チルット", "nameEn": "Swablu",
         "color": "青",
@@ -4715,7 +5133,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "れいとうビーム", "チャームボイス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "334":               {"dex":  334,"name": "チルタリス", "nameEn": "Altaria",
         "color": "青",
@@ -4726,7 +5145,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "かえんほうしゃ", "りゅうのはどう", "マジカルシャイン"],
         "LegacyMove2": ["ムーンフォース", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "334-mega":          {"dex":  334,"name": "メガチルタリス", "nameEn": "Mega Altaria",
         "color": "青",
@@ -4737,7 +5157,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "かえんほうしゃ", "りゅうのはどう", "マジカルシャイン"],
         "LegacyMove2": ["ムーンフォース", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "335":               {"dex":  335,"name": "ザングース", "nameEn": "Zangoose",
         "color": "白",
@@ -4748,7 +5169,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "あなをほる", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "336":               {"dex":  336,"name": "ハブネーク", "nameEn": "Seviper",
         "color": "黒",
@@ -4759,7 +5181,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "どくどくのキバ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "337":               {"dex":  337,"name": "ルナトーン", "nameEn": "Lunatone",
         "color": "黄",
@@ -4770,7 +5193,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "サイコキネシス", "ウェザーボール(氷)", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "338":               {"dex":  338,"name": "ソルロック", "nameEn": "Solrock",
         "color": "赤",
@@ -4781,7 +5205,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "ウェザーボール(炎)", "ソーラービーム", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "339":               {"dex":  339,"name": "ドジョッチ", "nameEn": "Barboach",
         "color": "灰",
@@ -4792,7 +5217,8 @@ const POKEMON_DATA = {
         "move2": ["どろばくだん", "アクアテール", "ねっとう", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "340":               {"dex":  340,"name": "ナマズン", "nameEn": "Whiscash",
         "color": "青",
@@ -4803,7 +5229,8 @@ const POKEMON_DATA = {
         "move2": ["どろばくだん", "みずのはどう", "ねっとう", "ふぶき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "341":               {"dex":  341,"name": "ヘイガニ", "nameEn": "Corphish",
         "color": "赤",
@@ -4814,7 +5241,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "バブルこうせん", "アクアジェット", "シェルブレード", "ねっとう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "342":               {"dex":  342,"name": "シザリガー", "nameEn": "Crawdaunt",
         "color": "赤",
@@ -4825,7 +5253,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "バブルこうせん", "クラブハンマー", "シェルブレード", "ねっとう", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "343":               {"dex":  343,"name": "ヤジロン", "nameEn": "Baltoy",
         "color": "茶",
@@ -4836,7 +5265,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "ジャイロボール", "サイケこうせん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "344":               {"dex":  344,"name": "ネンドール", "nameEn": "Claydol",
         "color": "黒",
@@ -4847,7 +5277,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "だいちのちから", "ねっさのだいち", "がんせきふうじ", "シャドーボール", "ジャイロボール", "サイコキネシス", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "345":               {"dex":  345,"name": "リリーラ", "nameEn": "Lileep",
         "color": "紫",
@@ -4858,7 +5289,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "くさむすび", "ミラーコート"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "346":               {"dex":  346,"name": "ユレイドル", "nameEn": "Cradily",
         "color": "緑",
@@ -4869,7 +5301,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "ストーンエッジ", "いわなだれ", "がんせきふうじ", "くさむすび"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "347":               {"dex":  347,"name": "アノプス", "nameEn": "Anorith",
         "color": "灰",
@@ -4880,7 +5313,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "げんしのちから", "アクアジェット"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "348":               {"dex":  348,"name": "アーマルド", "nameEn": "Armaldo",
         "color": "灰",
@@ -4891,7 +5325,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "ロックブラスト", "いわなだれ", "みずのはどう", "アクアブレイク"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "349":               {"dex":  349,"name": "ヒンバス", "nameEn": "Feebas",
         "color": "茶",
@@ -4902,7 +5337,8 @@ const POKEMON_DATA = {
         "move2": ["ミラーコート"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "350":               {"dex":  350,"name": "ミロカロス", "nameEn": "Milotic",
         "color": "桃",
@@ -4913,7 +5349,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "まきつく", "なみのり", "アクアテール", "ふぶき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "351":               {"dex":  351,"name": "ポワルン", "nameEn": "Castform",
         "color": "灰",
@@ -4924,7 +5361,8 @@ const POKEMON_DATA = {
         "move2": ["ウェザーボール(ノーマル)", "ぼうふう", "ウェザーボール(岩)", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "351-sunny":         {"dex":  351,"name": "ポワルン(たいよう)", "nameEn": "Castform (Sunny)",
         "color": "赤",
@@ -4935,7 +5373,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "ウェザーボール(炎)", "ソーラービーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "351-rainy":         {"dex":  351,"name": "ポワルン(あまみず)", "nameEn": "Castform (Rainy)",
         "color": "青",
@@ -4946,7 +5385,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "ウェザーボール(水)", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "351-snowy":         {"dex":  351,"name": "ポワルン(ゆきぐも)", "nameEn": "Castform (Snowy)",
         "color": "白",
@@ -4957,7 +5397,8 @@ const POKEMON_DATA = {
         "move2": ["ふぶき", "れいとうビーム", "ウェザーボール(氷)"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "352":               {"dex":  352,"name": "カクレオン", "nameEn": "Kecleon",
         "color": "緑",
@@ -4968,7 +5409,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "つばめがえし", "かげうち", "かえんほうしゃ", "かみなり", "かみなりパンチ", "れいとうビーム", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "353":               {"dex":  353,"name": "カゲボウズ", "nameEn": "Shuppet",
         "color": "黒",
@@ -4979,7 +5421,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "ナイトヘッド", "かげうち"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "354":               {"dex":  354,"name": "ジュペッタ", "nameEn": "Banette",
         "color": "黒",
@@ -4990,7 +5433,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "かみなり", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "354-mega":          {"dex":  354,"name": "メガジュペッタ", "nameEn": "Mega Banette",
         "color": "黒",
@@ -5001,7 +5445,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "かみなり", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "355":               {"dex":  355,"name": "ヨマワル", "nameEn": "Duskull",
         "color": "黒",
@@ -5012,7 +5457,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "ナイトヘッド", "かげうち"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "356":               {"dex":  356,"name": "サマヨール", "nameEn": "Dusclops",
         "color": "黒",
@@ -5023,7 +5469,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーパンチ", "ポルターガイスト", "ほのおのパンチ", "れいとうパンチ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "357":               {"dex":  357,"name": "トロピウス", "nameEn": "Tropius",
         "color": "緑",
@@ -5034,7 +5481,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "つばめがえし", "リーフブレード", "ぶんまわす"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "358":               {"dex":  358,"name": "チリーン", "nameEn": "Chimecho",
         "color": "青",
@@ -5045,7 +5493,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "エナジーボール", "サイコショック"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "358-mega":          {"dex":  358,"name": "メガチリーン", "nameEn": "Mega Chimecho",
         "color": "青",
@@ -5056,7 +5505,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "エナジーボール", "サイコショック"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "359":               {"dex":  359,"name": "アブソル", "nameEn": "Absol",
         "color": "白",
@@ -5067,7 +5517,8 @@ const POKEMON_DATA = {
         "move2": ["メガホーン", "かみなり", "あくのはどう", "しっぺがえし"],
         "LegacyMove2": ["ぶんまわす", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "359-mega":          {"dex":  359,"name": "メガアブソル", "nameEn": "Mega Absol",
         "color": "白",
@@ -5078,7 +5529,8 @@ const POKEMON_DATA = {
         "move2": ["メガホーン", "かみなり", "あくのはどう", "しっぺがえし"],
         "LegacyMove2": ["ぶんまわす", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "359-mega-z":        {"dex":  359,"name": "メガアブソルZ", "nameEn": "Mega Absol Z",
         "color": "黒",
@@ -5089,7 +5541,8 @@ const POKEMON_DATA = {
         "move2": ["メガホーン", "かみなり", "あくのはどう", "しっぺがえし"],
         "LegacyMove2": ["ぶんまわす", "おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "360":               {"dex":  360,"name": "ソーナノ", "nameEn": "Wynaut",
         "color": "青",
@@ -5100,7 +5553,8 @@ const POKEMON_DATA = {
         "move2": ["ミラーコート"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "361":               {"dex":  361,"name": "ユキワラシ", "nameEn": "Snorunt",
         "color": "灰",
@@ -5111,7 +5565,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "こごえるかぜ", "ゆきなだれ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "362":               {"dex":  362,"name": "オニゴーリ", "nameEn": "Glalie",
         "color": "灰",
@@ -5122,7 +5577,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ジャイロボール", "ゆきなだれ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "362-mega":          {"dex":  362,"name": "メガオニゴーリ", "nameEn": "Mega Glalie",
         "color": "灰",
@@ -5133,7 +5589,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ジャイロボール", "ゆきなだれ"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "363":               {"dex":  363,"name": "タマザラシ", "nameEn": "Spheal",
         "color": "青",
@@ -5144,7 +5601,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "みずのはどう", "オーロラビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "364":               {"dex":  364,"name": "トドグラー", "nameEn": "Sealeo",
         "color": "青",
@@ -5155,7 +5613,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "みずのはどう", "なみのり", "オーロラビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "365":               {"dex":  365,"name": "トドゼルガ", "nameEn": "Walrein",
         "color": "青",
@@ -5166,7 +5625,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "みずのはどう", "ふぶき"],
         "LegacyMove2": ["つららばり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "366":               {"dex":  366,"name": "パールル", "nameEn": "Clamperl",
         "color": "青",
@@ -5177,7 +5637,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "みずのはどう", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "367":               {"dex":  367,"name": "ハンテール", "nameEn": "Huntail",
         "color": "青",
@@ -5188,7 +5649,8 @@ const POKEMON_DATA = {
         "move2": ["アクアテール", "れいとうビーム", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "368":               {"dex":  368,"name": "サクラビス", "nameEn": "Gorebyss",
         "color": "桃",
@@ -5199,7 +5661,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "サイコキネシス", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "369":               {"dex":  369,"name": "ジーランス", "nameEn": "Relicanth",
         "color": "灰",
@@ -5210,7 +5673,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "アクアテール", "ハイドロポンプ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "370":               {"dex":  370,"name": "ラブカス", "nameEn": "Luvdisc",
         "color": "桃",
@@ -5221,7 +5685,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "アクアジェット", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "371":               {"dex":  371,"name": "タツベイ", "nameEn": "Bagon",
         "color": "青",
@@ -5232,7 +5697,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "たつまき", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "372":               {"dex":  372,"name": "コモルー", "nameEn": "Shelgon",
         "color": "白",
@@ -5243,7 +5709,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "りゅうのはどう", "たつまき", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "373":               {"dex":  373,"name": "ボーマンダ", "nameEn": "Salamence",
         "color": "青",
@@ -5254,7 +5721,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "だいもんじ", "ハイドロポンプ", "りゅうせいぐん", "かみくだく", "ぶんまわす"],
         "LegacyMove2": ["げきりん", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "373-mega":          {"dex":  373,"name": "メガボーマンダ", "nameEn": "Mega Salamence",
         "color": "青",
@@ -5265,7 +5733,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "だいもんじ", "ハイドロポンプ", "りゅうせいぐん", "かみくだく", "ぶんまわす"],
         "LegacyMove2": ["げきりん", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "374":               {"dex":  374,"name": "ダンバル", "nameEn": "Beldum",
         "color": "青",
@@ -5276,7 +5745,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド"],
         "LegacyMove2": ["おんがえし", "やつあたり"/*, "わるあがき"*/],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "375":               {"dex":  375,"name": "メタング", "nameEn": "Metang",
         "color": "青",
@@ -5287,7 +5757,8 @@ const POKEMON_DATA = {
         "move2": ["ジャイロボール", "サイコキネシス", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "376":               {"dex":  376,"name": "メタグロス", "nameEn": "Metagross",
         "color": "青",
@@ -5298,7 +5769,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ラスターカノン", "サイコキネシス"],
         "LegacyMove2": ["コメットパンチ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hoenn"]
     },
     "376-mega":          {"dex":  376,"name": "メガメタグロス", "nameEn": "Mega Metagross",
         "color": "青",
@@ -5309,7 +5781,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ラスターカノン", "サイコキネシス"],
         "LegacyMove2": ["コメットパンチ", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Hoenn"]
     },
     "377":               {"dex":  377,"name": "レジロック", "nameEn": "Regirock",
         "color": "茶",
@@ -5320,7 +5793,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ストーンエッジ", "メテオビーム", "でんじほう"],
         "LegacyMove2": ["じしん", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "378":               {"dex":  378,"name": "レジアイス", "nameEn": "Regice",
         "color": "青",
@@ -5331,7 +5805,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "じしん", "ふぶき", "れいとうビーム"],
         "LegacyMove2": ["かみなり", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "379":               {"dex":  379,"name": "レジスチル", "nameEn": "Registeel",
         "color": "灰",
@@ -5342,7 +5817,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "きあいだま", "ラスターカノン"],
         "LegacyMove2": ["でんじほう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "380":               {"dex":  380,"name": "ラティアス", "nameEn": "Latias",
         "color": "赤",
@@ -5353,7 +5829,8 @@ const POKEMON_DATA = {
         "move2": ["はどうだん", "かみなり", "サイコキネシス", "げきりん"],
         "LegacyMove2": ["ミストボール", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "380-mega":          {"dex":  380,"name": "メガラティアス", "nameEn": "Mega Latias",
         "color": "紫",
@@ -5364,7 +5841,8 @@ const POKEMON_DATA = {
         "move2": ["はどうだん", "かみなり", "サイコキネシス", "げきりん"],
         "LegacyMove2": ["ミストボール", "おんがえし"],
         "released": true,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Hoenn"]
     },
     "381":               {"dex":  381,"name": "ラティオス", "nameEn": "Latios",
         "color": "青",
@@ -5375,7 +5853,8 @@ const POKEMON_DATA = {
         "move2": ["はどうだん", "ソーラービーム", "サイコキネシス", "ドラゴンクロー"],
         "LegacyMove2": ["ラスターパージ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "381-mega":          {"dex":  381,"name": "メガラティオス", "nameEn": "Mega Latios",
         "color": "紫",
@@ -5386,7 +5865,8 @@ const POKEMON_DATA = {
         "move2": ["はどうだん", "ソーラービーム", "サイコキネシス", "ドラゴンクロー"],
         "LegacyMove2": ["ラスターパージ", "おんがえし"],
         "released": true,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Hoenn"]
     },
     "382":               {"dex":  382,"name": "カイオーガ", "nameEn": "Kyogre",
         "color": "青",
@@ -5397,7 +5877,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "なみのり", "かみなり", "ふぶき", "ゆきなだれ"],
         "LegacyMove2": ["こんげんのはどう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "382-mega":          {"dex":  382,"name": "ゲンシカイオーガ", "nameEn": "Primal Kyogre",
         "color": "青",
@@ -5408,7 +5889,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "なみのり", "かみなり", "ふぶき", "ゆきなだれ"],
         "LegacyMove2": ["こんげんのはどう", "おんがえし"],
         "released": true,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Hoenn"]
     },
     "383":               {"dex":  383,"name": "グラードン", "nameEn": "Groudon",
         "color": "赤",
@@ -5419,7 +5901,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "だいもんじ", "ソーラービーム"],
         "LegacyMove2": ["だんがいのつるぎ", "ほのおのパンチ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "383-mega":          {"dex":  383,"name": "ゲンシグラードン", "nameEn": "Primal Groudon",
         "color": "赤",
@@ -5430,7 +5913,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "だいもんじ", "ソーラービーム"],
         "LegacyMove2": ["だんがいのつるぎ", "ほのおのパンチ", "おんがえし"],
         "released": true,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Hoenn"]
     },
     "384":               {"dex":  384,"name": "レックウザ", "nameEn": "Rayquaza",
         "color": "緑",
@@ -5441,7 +5925,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "げんしのちから", "げきりん"],
         "LegacyMove2": ["ぼうふう", "ガリョウテンセイ", "ワイドブレイカー"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hoenn"]
     },
     "384-mega":          {"dex":  384,"name": "メガレックウザ", "nameEn": "Mega Rayquaza",
         "color": "緑",
@@ -5452,7 +5937,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "げんしのちから", "げきりん"],
         "LegacyMove2": ["ぼうふう", "ガリョウテンセイ", "ワイドブレイカー"],
         "released": true,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Hoenn"]
     },
     "385":               {"dex":  385,"name": "ジラーチ", "nameEn": "Jirachi",
         "color": "黄",
@@ -5463,7 +5949,8 @@ const POKEMON_DATA = {
         "move2": ["はどうだん", "はめつのねがい", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Hoenn"]
     },
     "386-normal":        {"dex":  386,"name": "デオキシス(ノーマル)", "nameEn": "Deoxys (Normal)",
         "color": "赤",
@@ -5474,7 +5961,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "10まんボルト", "サイコブースト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Hoenn"]
     },
     "386-attack":        {"dex":  386,"name": "デオキシス(アタック)", "nameEn": "Deoxys (Attack)",
         "color": "赤",
@@ -5485,7 +5973,8 @@ const POKEMON_DATA = {
         "move2": ["でんじほう", "サイコブースト", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Hoenn"]
     },
     "386-defense":       {"dex":  386,"name": "デオキシス(ディフェンス)", "nameEn": "Deoxys (Defense)",
         "color": "赤",
@@ -5496,7 +5985,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "10まんボルト", "サイコブースト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Hoenn"]
     },
     "386-speed":         {"dex":  386,"name": "デオキシス(スピード)", "nameEn": "Deoxys (Speed)",
         "color": "赤",
@@ -5507,7 +5997,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "10まんボルト", "サイコブースト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Hoenn"]
     },
     "387":               {"dex":  387,"name": "ナエトル", "nameEn": "Turtwig",
         "color": "緑",
@@ -5518,7 +6009,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "タネばくだん", "エナジーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "388":               {"dex":  388,"name": "ハヤシガメ", "nameEn": "Grotle",
         "color": "緑",
@@ -5529,7 +6021,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ソーラービーム", "エナジーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "389":               {"dex":  389,"name": "ドダイトス", "nameEn": "Torterra",
         "color": "緑",
@@ -5540,7 +6033,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "すなじごく", "ストーンエッジ", "ソーラービーム"],
         "LegacyMove2": ["ハードプラント", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "390":               {"dex":  390,"name": "ヒコザル", "nameEn": "Chimchar",
         "color": "茶",
@@ -5551,7 +6045,8 @@ const POKEMON_DATA = {
         "move2": ["かえんぐるま", "かえんほうしゃ", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "391":               {"dex":  391,"name": "モウカザル", "nameEn": "Monferno",
         "color": "茶",
@@ -5562,7 +6057,8 @@ const POKEMON_DATA = {
         "move2": ["ローキック", "かえんぐるま", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "392":               {"dex":  392,"name": "ゴウカザル", "nameEn": "Infernape",
         "color": "茶",
@@ -5573,7 +6069,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "かえんほうしゃ", "ソーラービーム"],
         "LegacyMove2": ["ブラストバーン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "393":               {"dex":  393,"name": "ポッチャマ", "nameEn": "Piplup",
         "color": "青",
@@ -5584,7 +6081,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "バブルこうせん", "こごえるかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "394":               {"dex":  394,"name": "ポッタイシ", "nameEn": "Prinplup",
         "color": "青",
@@ -5595,7 +6093,8 @@ const POKEMON_DATA = {
         "move2": ["バブルこうせん", "ハイドロポンプ", "こごえるかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "395":               {"dex":  395,"name": "エンペルト", "nameEn": "Empoleon",
         "color": "青",
@@ -5606,7 +6105,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "ラスターカノン", "ハイドロポンプ", "ふぶき"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "396":               {"dex":  396,"name": "ムックル", "nameEn": "Starly",
         "color": "茶",
@@ -5617,7 +6117,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "397":               {"dex":  397,"name": "ムクバード", "nameEn": "Staravia",
         "color": "茶",
@@ -5628,7 +6129,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ", "ねっぷう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "398":               {"dex":  398,"name": "ムクホーク", "nameEn": "Staraptor",
         "color": "茶",
@@ -5639,7 +6141,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ブレイブバード", "そらをとぶ", "ねっぷう", "ブレイズキック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "398-mega":          {"dex":  398,"name": "メガムクホーク", "nameEn": "Mega Staraptor",
         "color": "灰",
@@ -5650,7 +6153,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ブレイブバード", "そらをとぶ", "ねっぷう", "ブレイズキック", "ブレイブバード+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "399":               {"dex":  399,"name": "ビッパ", "nameEn": "Bidoof",
         "color": "茶",
@@ -5661,7 +6165,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "くさむすび", "かみくだく"],
         "LegacyMove2": ["ばかぢから", "シャドーボール", "10まんボルト", "れいとうビーム", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "400":               {"dex":  400,"name": "ビーダル", "nameEn": "Bibarel",
         "color": "茶",
@@ -5672,7 +6177,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "はかいこうせん", "なみのり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "401":               {"dex":  401,"name": "コロボーシ", "nameEn": "Kricketot",
         "color": "赤",
@@ -5683,7 +6189,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "402":               {"dex":  402,"name": "コロトック", "nameEn": "Kricketune",
         "color": "赤",
@@ -5694,7 +6201,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "シザークロス", "むしのさざめき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "403":               {"dex":  403,"name": "コリンク", "nameEn": "Shinx",
         "color": "青",
@@ -5705,7 +6213,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "10まんボルト", "ほうでん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "404":               {"dex":  404,"name": "ルクシオ", "nameEn": "Luxio",
         "color": "青",
@@ -5716,7 +6225,8 @@ const POKEMON_DATA = {
         "move2": ["10まんボルト", "ワイルドボルト", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "405":               {"dex":  405,"name": "レントラー", "nameEn": "Luxray",
         "color": "青",
@@ -5727,7 +6237,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ワイルドボルト", "かみくだく"],
         "LegacyMove2": ["サイコファング", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "406":               {"dex":  406,"name": "スボミー", "nameEn": "Budew",
         "color": "緑",
@@ -5738,7 +6249,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "407":               {"dex":  407,"name": "ロズレイド", "nameEn": "Roserade",
         "color": "緑",
@@ -5749,7 +6261,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ソーラービーム", "くさむすび", "リーフストーム", "マジカルシャイン"],
         "LegacyMove2": ["ウェザーボール(炎)"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "408":               {"dex":  408,"name": "ズガイドス", "nameEn": "Cranidos",
         "color": "青",
@@ -5760,7 +6273,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "げんしのちから", "がんせきふうじ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "409":               {"dex":  409,"name": "ラムパルド", "nameEn": "Rampardos",
         "color": "青",
@@ -5771,7 +6285,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "かえんほうしゃ", "げきりん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "410":               {"dex":  410,"name": "タテトプス", "nameEn": "Shieldon",
         "color": "灰",
@@ -5782,7 +6297,8 @@ const POKEMON_DATA = {
         "move2": ["がんせきふうじ", "げんしのちから", "ヘビーボンバー"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "411":               {"dex":  411,"name": "トリデプス", "nameEn": "Bastiodon",
         "color": "灰",
@@ -5793,7 +6309,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "ラスターカノン", "かえんほうしゃ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "412-plant":         {"dex":  412,"name": "ミノムッチ(くさき)", "nameEn": "Burmy (Plant)",
         "color": "緑",
@@ -5804,7 +6321,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "412-sandy":         {"dex":  412,"name": "ミノムッチ(すなち)", "nameEn": "Burmy (Sandy)",
         "color": "茶",
@@ -5815,7 +6333,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "412-trash":         {"dex":  412,"name": "ミノムッチ(ゴミ)", "nameEn": "Burmy (Trash)",
         "color": "赤",
@@ -5826,7 +6345,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "413-plant":         {"dex":  413,"name": "ミノマダム(くさき)", "nameEn": "Wormadam (Plant)",
         "color": "緑",
@@ -5837,7 +6357,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "エナジーボール", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "413-sandy":         {"dex":  413,"name": "ミノマダム(すなち)", "nameEn": "Wormadam (Sandy)",
         "color": "茶",
@@ -5848,7 +6369,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "むしのさざめき", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "413-trash":         {"dex":  413,"name": "ミノマダム(ゴミ)", "nameEn": "Wormadam (Trash)",
         "color": "赤",
@@ -5859,7 +6381,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "アイアンヘッド", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "414":               {"dex":  414,"name": "ガーメイル", "nameEn": "Mothim",
         "color": "黄",
@@ -5870,7 +6393,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "むしのさざめき", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "415":               {"dex":  415,"name": "ミツハニー", "nameEn": "Combee",
         "color": "黄",
@@ -5881,7 +6405,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "416":               {"dex":  416,"name": "ビークイン", "nameEn": "Vespiquen",
         "color": "黄",
@@ -5892,7 +6417,8 @@ const POKEMON_DATA = {
         "move2": ["パワージェム", "むしのさざめき", "シザークロス", "とどめばり", "シグナルビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "417":               {"dex":  417,"name": "パチリス", "nameEn": "Pachirisu",
         "color": "白",
@@ -5903,7 +6429,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "かみなり", "10まんボルト", "かみなりパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "418":               {"dex":  418,"name": "ブイゼル", "nameEn": "Buizel",
         "color": "茶",
@@ -5914,7 +6441,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "みずのはどう", "アクアジェット"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "419":               {"dex":  419,"name": "フローゼル", "nameEn": "Floatzel",
         "color": "茶",
@@ -5925,7 +6453,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "アクアジェット", "ハイドロポンプ", "アクアブレイク"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "420":               {"dex":  420,"name": "チェリンボ", "nameEn": "Cherubi",
         "color": "桃",
@@ -5936,7 +6465,8 @@ const POKEMON_DATA = {
         "move2": ["はなふぶき", "タネばくだん", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "421-nega":          {"dex":  421,"name": "チェリム(ネガ)", "nameEn": "Cherrim (Overcast)",
         "color": "紫",
@@ -5947,7 +6477,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ソーラービーム", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "421-posi":          {"dex":  421,"name": "チェリム(ポジ)", "nameEn": "Cherrim (Sunny)",
         "color": "桃",
@@ -5958,7 +6489,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ウェザーボール(炎)", "ソーラービーム", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "422-east":          {"dex":  422,"name": "カラナクシ(ひがし)", "nameEn": "Shellos (East Sea)",
         "color": "青",
@@ -5969,7 +6501,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "どろばくだん", "みずのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "422-west":          {"dex":  422,"name": "カラナクシ(にし)", "nameEn": "Shellos (West Sea)",
         "color": "紫",
@@ -5980,7 +6513,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "どろばくだん", "みずのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "423-east":          {"dex":  423,"name": "トリトドン(ひがし)", "nameEn": "Gastrodon (East Sea)",
         "color": "青",
@@ -5991,7 +6525,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "だいちのちから", "じしん", "みずのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "423-west":          {"dex":  423,"name": "トリトドン(にし)", "nameEn": "Gastrodon (West Sea)",
         "color": "紫",
@@ -6002,7 +6537,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "だいちのちから", "じしん", "みずのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "424":               {"dex":  424,"name": "エテボース", "nameEn": "Ambipom",
         "color": "紫",
@@ -6013,7 +6549,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ローキック", "つばめがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "425":               {"dex":  425,"name": "フワンテ", "nameEn": "Drifloon",
         "color": "紫",
@@ -6024,7 +6561,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "シャドーボール", "こごえるかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "426":               {"dex":  426,"name": "フワライド", "nameEn": "Drifblim",
         "color": "紫",
@@ -6035,7 +6573,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "シャドーボール", "マジカルフレイム", "こごえるかぜ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "427":               {"dex":  427,"name": "ミミロル", "nameEn": "Buneary",
         "color": "茶",
@@ -6046,7 +6585,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ほのおのパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "428":               {"dex":  428,"name": "ミミロップ", "nameEn": "Lopunny",
         "color": "茶",
@@ -6057,7 +6597,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "きあいだま", "シャドーボール", "ほのおのパンチ", "かみなりパンチ", "トリプルアクセル"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "428-mega":          {"dex":  428,"name": "メガミミロップ", "nameEn": "Mega Lopunny",
         "color": "茶",
@@ -6068,7 +6609,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "きあいだま", "シャドーボール", "ほのおのパンチ", "かみなりパンチ", "トリプルアクセル"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "429":               {"dex":  429,"name": "ムウマージ", "nameEn": "Mismagius",
         "color": "紫",
@@ -6079,7 +6621,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "マジカルフレイム", "あくのはどう", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "430":               {"dex":  430,"name": "ドンカラス", "nameEn": "Honchkrow",
         "color": "黒",
@@ -6090,7 +6633,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "ゴッドバード", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "431":               {"dex":  431,"name": "ニャルマー", "nameEn": "Glameow",
         "color": "灰",
@@ -6101,7 +6645,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "10まんボルト", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "432":               {"dex":  432,"name": "ブニャット", "nameEn": "Purugly",
         "color": "灰",
@@ -6112,7 +6657,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "かみなり", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "433":               {"dex":  433,"name": "リーシャン", "nameEn": "Chingling",
         "color": "黄",
@@ -6123,7 +6669,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "シャドーボール", "サイコショック"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "434":               {"dex":  434,"name": "スカンプー", "nameEn": "Stunky",
         "color": "紫",
@@ -6134,7 +6681,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "かえんほうしゃ", "くさわけ", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "435":               {"dex":  435,"name": "スカタンク", "nameEn": "Skuntank",
         "color": "紫",
@@ -6145,7 +6693,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "かえんほうしゃ", "くさわけ", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "436":               {"dex":  436,"name": "ドーミラー", "nameEn": "Bronzor",
         "color": "緑",
@@ -6156,7 +6705,8 @@ const POKEMON_DATA = {
         "move2": ["ジャイロボール", "ヘビーボンバー", "サイコショック", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "437":               {"dex":  437,"name": "ドータクン", "nameEn": "Bronzong",
         "color": "緑",
@@ -6167,7 +6717,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "ラスターカノン", "ヘビーボンバー", "ウェザーボール(水)", "サイコキネシス", "サイコショック", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "438":               {"dex":  438,"name": "ウソハチ", "nameEn": "Bonsly",
         "color": "茶",
@@ -6178,7 +6729,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "がんせきふうじ", "いわなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "439":               {"dex":  439,"name": "マネネ", "nameEn": "Mime Jr.",
         "color": "桃",
@@ -6189,7 +6741,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコキネシス", "サイコショック"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "440":               {"dex":  440,"name": "ピンプク", "nameEn": "Happiny",
         "color": "桃",
@@ -6200,7 +6753,8 @@ const POKEMON_DATA = {
         "move2": ["サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "441":               {"dex":  441,"name": "ペラップ", "nameEn": "Chatot",
         "color": "黒",
@@ -6211,7 +6765,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "ナイトヘッド", "ねっぷう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "442":               {"dex":  442,"name": "ミカルゲ", "nameEn": "Spiritomb",
         "color": "紫",
@@ -6222,7 +6777,8 @@ const POKEMON_DATA = {
         "move2": ["がんせきふうじ", "かげうち", "あやしいかぜ", "シャドーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "443":               {"dex":  443,"name": "フカマル", "nameEn": "Gible",
         "color": "青",
@@ -6233,7 +6789,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "あなをほる", "たつまき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "444":               {"dex":  444,"name": "ガバイト", "nameEn": "Gabite",
         "color": "青",
@@ -6244,7 +6801,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "かえんほうしゃ", "たつまき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "445":               {"dex":  445,"name": "ガブリアス", "nameEn": "Garchomp",
         "color": "青",
@@ -6255,7 +6813,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "すなじごく", "だいもんじ", "げきりん", "ワイドブレイカー", "たつまき"],
         "LegacyMove2": ["だいちのちから", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "445-mega":          {"dex":  445,"name": "メガガブリアス", "nameEn": "Mega Garchomp",
         "color": "青",
@@ -6266,7 +6825,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "すなじごく", "だいもんじ", "げきりん", "ワイドブレイカー", "たつまき"],
         "LegacyMove2": ["だいちのちから", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "445-mega-z":        {"dex":  445,"name": "メガガブリアスZ", "nameEn": "Mega Garchomp Z",
         "color": "青",
@@ -6277,7 +6837,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "すなじごく", "だいもんじ", "げきりん", "ワイドブレイカー", "たつまき"],
         "LegacyMove2": ["だいちのちから", "おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "446":               {"dex":  446,"name": "ゴンベ", "nameEn": "Munchlax",
         "color": "黒",
@@ -6288,7 +6849,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ダストシュート", "じならし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "447":               {"dex":  447,"name": "リオル", "nameEn": "Riolu",
         "color": "青",
@@ -6299,7 +6861,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ローキック", "クロスチョップ", "ブレイズキック", "かみなりパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "448":               {"dex":  448,"name": "ルカリオ", "nameEn": "Lucario",
         "color": "青",
@@ -6310,7 +6873,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "グロウパンチ", "はどうだん", "シャドーボール", "ラスターカノン", "コメットパンチ", "ブレイズキック", "かみなりパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "448-mega":          {"dex":  448,"name": "メガルカリオ", "nameEn": "Mega Lucario",
         "color": "青",
@@ -6321,7 +6885,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "グロウパンチ", "はどうだん", "シャドーボール", "ラスターカノン", "コメットパンチ", "ブレイズキック", "かみなりパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "448-mega-z":        {"dex":  448,"name": "メガルカリオZ", "nameEn": "Mega Lucario Z",
         "color": "灰",
@@ -6332,7 +6897,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "グロウパンチ", "はどうだん", "シャドーボール", "ラスターカノン", "コメットパンチ", "ブレイズキック", "かみなりパンチ"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "449":               {"dex":  449,"name": "ヒポポタス", "nameEn": "Hippopotas",
         "color": "茶",
@@ -6343,7 +6909,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "あなをほる", "がんせきふうじ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "450":               {"dex":  450,"name": "カバルドン", "nameEn": "Hippowdon",
         "color": "茶",
@@ -6354,7 +6921,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "じしん", "だいちのちから", "ねっさのだいち", "ストーンエッジ", "ウェザーボール(岩)", ],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "451":               {"dex":  451,"name": "スコルピ", "nameEn": "Skorupi",
         "color": "紫",
@@ -6365,7 +6933,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "ヘドロばくだん", "アクアテール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "452":               {"dex":  452,"name": "ドラピオン", "nameEn": "Drapion",
         "color": "紫",
@@ -6376,7 +6945,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "とどめばり", "アクアテール", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "453":               {"dex":  453,"name": "グレッグル", "nameEn": "Croagunk",
         "color": "青",
@@ -6387,7 +6957,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ローキック", "ヘドロばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "454":               {"dex":  454,"name": "ドクロッグ", "nameEn": "Toxicroak",
         "color": "青",
@@ -6398,7 +6969,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "ドレインパンチ", "ヘドロばくだん", "どろばくだん", "シャドーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "455":               {"dex":  455,"name": "マスキッパ", "nameEn": "Carnivine",
         "color": "緑",
@@ -6409,7 +6981,8 @@ const POKEMON_DATA = {
         "move2": ["パワーウィップ", "エナジーボール", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "456":               {"dex":  456,"name": "ケイコウオ", "nameEn": "Finneon",
         "color": "青",
@@ -6420,7 +6993,8 @@ const POKEMON_DATA = {
         "move2": ["ぎんいろのかぜ", "みずのはどう", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "457":               {"dex":  457,"name": "ネオラント", "nameEn": "Lumineon",
         "color": "青",
@@ -6431,7 +7005,8 @@ const POKEMON_DATA = {
         "move2": ["ぎんいろのかぜ", "みずのはどう", "アクアテール", "ふぶき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "458":               {"dex":  458,"name": "タマンタ", "nameEn": "Mantyke",
         "color": "青",
@@ -6442,7 +7017,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "みずのはどう", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "459":               {"dex":  459,"name": "ユキカブリ", "nameEn": "Snover",
         "color": "白",
@@ -6453,7 +7029,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "エナジーボール", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "460":               {"dex":  460,"name": "ユキノオー", "nameEn": "Abomasnow",
         "color": "白",
@@ -6464,7 +7041,8 @@ const POKEMON_DATA = {
         "move2": ["ひやみず", "エナジーボール", "ふぶき", "ウェザーボール(氷)", "こごえるかぜ", "げきりん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "460-mega":          {"dex":  460,"name": "メガユキノオー", "nameEn": "Mega Abomasnow",
         "color": "白",
@@ -6475,7 +7053,8 @@ const POKEMON_DATA = {
         "move2": ["ひやみず", "エナジーボール", "ふぶき", "ウェザーボール(氷)", "こごえるかぜ", "げきりん"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "461":               {"dex":  461,"name": "マニューラ", "nameEn": "Weavile",
         "color": "黒",
@@ -6486,7 +7065,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ゆきなだれ", "トリプルアクセル", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "462":               {"dex":  462,"name": "ジバコイル", "nameEn": "Magnezone",
         "color": "灰",
@@ -6497,7 +7077,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "ミラーショット", "でんじほう", "ワイルドボルト"],
         "LegacyMove2": ["マグネットボム", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "463":               {"dex":  463,"name": "ベロベルト", "nameEn": "Lickilicky",
         "color": "桃",
@@ -6508,7 +7089,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "じしん", "シャドーボール", "ソーラービーム"],
         "LegacyMove2": ["のしかかり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "464":               {"dex":  464,"name": "ドサイドン", "nameEn": "Rhyperior",
         "color": "灰",
@@ -6519,7 +7101,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "ばかぢから", "じしん", "ドリルライナー", "ストーンエッジ", "なみのり", "ワイドブレイカー"],
         "LegacyMove2": ["がんせきほう", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "465":               {"dex":  465,"name": "モジャンボ", "nameEn": "Tangrowth",
         "color": "青",
@@ -6530,7 +7113,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "げんしのちから", "いわなだれ", "ソーラービーム", "パワーウィップ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "466":               {"dex":  466,"name": "エレキブル", "nameEn": "Electivire",
         "color": "黄",
@@ -6541,7 +7125,8 @@ const POKEMON_DATA = {
         "move2": ["かみなりパンチ", "ワイルドボルト", "かみなり", "れいとうパンチ"],
         "LegacyMove2": ["かえんほうしゃ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "467":               {"dex":  467,"name": "ブーバーン", "nameEn": "Magmortar",
         "color": "赤",
@@ -6552,7 +7137,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ねっさのだいち", "ほのおのパンチ", "だいもんじ", "サイコキネシス"],
         "LegacyMove2": ["10まんボルト", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "468":               {"dex":  468,"name": "トゲキッス", "nameEn": "Togekiss",
         "color": "白",
@@ -6563,7 +7149,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "げんしのちから", "かえんほうしゃ", "サイコショック", "マジカルシャイン"],
         "LegacyMove2": ["はどうだん"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "469":               {"dex":  469,"name": "メガヤンマ", "nameEn": "Yanmega",
         "color": "緑",
@@ -6574,7 +7161,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "げんしのちから", "むしのさざめき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "470":               {"dex":  470,"name": "リーフィア", "nameEn": "Leafeon",
         "color": "緑",
@@ -6585,7 +7173,8 @@ const POKEMON_DATA = {
         "move2": ["ソーラービーム", "リーフブレード", "エナジーボール"],
         "LegacyMove2": ["とっておき"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "471":               {"dex":  471,"name": "グレイシア", "nameEn": "Glaceon",
         "color": "青",
@@ -6596,7 +7185,8 @@ const POKEMON_DATA = {
         "move2": ["ゆきなだれ", "こごえるかぜ", "れいとうビーム"],
         "LegacyMove2": ["とっておき", "みずのはどう"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "472":               {"dex":  472,"name": "グライオン", "nameEn": "Gliscor",
         "color": "紫",
@@ -6607,7 +7197,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "アクロバット", "じしん", "すなじごく", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "473":               {"dex":  473,"name": "マンムー", "nameEn": "Mamoswine",
         "color": "茶",
@@ -6618,7 +7209,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "10まんばりき", "ストーンエッジ", "ゆきなだれ", "つららばり"],
         "LegacyMove2": ["げんしのちから", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "474":               {"dex":  474,"name": "ポリゴンZ", "nameEn": "Porygon-Z",
         "color": "赤",
@@ -6629,7 +7221,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ソーラービーム", "でんじほう", "ふぶき"],
         "LegacyMove2": ["トライアタック", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "475":               {"dex":  475,"name": "エルレイド", "nameEn": "Gallade",
         "color": "白",
@@ -6640,7 +7233,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "せいなるつるぎ", "リーフブレード", "サイコキネシス"],
         "LegacyMove2": ["シンクロノイズ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "475-mega":          {"dex":  475,"name": "メガエルレイド", "nameEn": "Mega Gallade",
         "color": "白",
@@ -6651,7 +7245,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "せいなるつるぎ", "リーフブレード", "サイコキネシス"],
         "LegacyMove2": ["シンクロノイズ", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "476":               {"dex":  476,"name": "ダイノーズ", "nameEn": "Probopass",
         "color": "灰",
@@ -6662,7 +7257,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "マグネットボム", "10まんボルト", "でんじほう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "477":               {"dex":  477,"name": "ヨノワール", "nameEn": "Dusknoir",
         "color": "黒",
@@ -6673,7 +7269,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "あやしいかぜ", "ポルターガイスト", "シャドーパンチ", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": ["シャドーボール", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "478":               {"dex":  478,"name": "ユキメノコ", "nameEn": "Froslass",
         "color": "白",
@@ -6684,7 +7281,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ゆきなだれ", "トリプルアクセル", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "478-mega":          {"dex":  478,"name": "メガユキメノコ", "nameEn": "Mega Froslass",
         "color": "白",
@@ -6695,7 +7293,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ゆきなだれ", "トリプルアクセル", "かみくだく", "ウェザーボール+(氷)"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Sinnoh"]
     },
     "479":               {"dex":  479,"name": "ロトム", "nameEn": "Rotom",
         "color": "赤",
@@ -6706,7 +7305,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "10まんボルト", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "479-heat":          {"dex":  479,"name": "ロトム(ヒート)", "nameEn": "Rotom (Heat)",
         "color": "赤",
@@ -6717,7 +7317,8 @@ const POKEMON_DATA = {
         "move2": ["オーバーヒート", "10まんボルト", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "479-wash":          {"dex":  479,"name": "ロトム(ウォッシュ)", "nameEn": "Rotom (Wash)",
         "color": "赤",
@@ -6728,7 +7329,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "10まんボルト", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "479-frost":         {"dex":  479,"name": "ロトム(フロスト)", "nameEn": "Rotom (Frost)",
         "color": "赤",
@@ -6739,7 +7341,8 @@ const POKEMON_DATA = {
         "move2": ["ふぶき", "10まんボルト", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "479-fan":           {"dex":  479,"name": "ロトム(スピン)", "nameEn": "Rotom (Fan)",
         "color": "赤",
@@ -6750,7 +7353,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "10まんボルト", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "479-mow":           {"dex":  479,"name": "ロトム(カット)", "nameEn": "Rotom (Mow)",
         "color": "赤",
@@ -6761,7 +7365,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "リーフストーム", "10まんボルト", "かみなり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Sinnoh"]
     },
     "480":               {"dex":  480,"name": "ユクシー", "nameEn": "Uxie",
         "color": "黄",
@@ -6772,7 +7377,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "かみなり", "みらいよち"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "481":               {"dex":  481,"name": "エムリット", "nameEn": "Mesprit",
         "color": "桃",
@@ -6783,7 +7389,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "みらいよち", "ふぶき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "482":               {"dex":  482,"name": "アグノム", "nameEn": "Azelf",
         "color": "青",
@@ -6794,7 +7401,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "だいもんじ", "みらいよち"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "483":               {"dex":  483,"name": "ディアルガ", "nameEn": "Dialga",
         "color": "白",
@@ -6805,7 +7413,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド", "かみなり", "りゅうせいぐん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "483-origin":        {"dex":  483,"name": "ディアルガ(オリジン)", "nameEn": "Dialga (Origin)",
         "color": "青",
@@ -6816,7 +7425,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド", "かみなり", "りゅうせいぐん"],
         "LegacyMove2": ["ときのほうこう"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hisui"]
     },
     "484":               {"dex":  484,"name": "パルキア", "nameEn": "Palkia",
         "color": "紫",
@@ -6827,7 +7437,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "ハイドロポンプ", "アクアテール", "りゅうせいぐん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "484-origin":        {"dex":  484,"name": "パルキア(オリジン)", "nameEn": "Palkia (Origin)",
         "color": "紫",
@@ -6838,7 +7449,8 @@ const POKEMON_DATA = {
         "move2": ["だいもんじ", "ハイドロポンプ", "アクアテール", "りゅうせいぐん"],
         "LegacyMove2": ["あくうせつだん"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hisui"]
     },
     "485":               {"dex":  485,"name": "ヒードラン", "nameEn": "Heatran",
         "color": "茶",
@@ -6849,7 +7461,8 @@ const POKEMON_DATA = {
         "move2": ["だいちのちから", "ストーンエッジ", "アイアンヘッド", "だいもんじ", "かえんほうしゃ"],
         "LegacyMove2": ["マグマストーム", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "485-mega":          {"dex":  485,"name": "メガヒードラン", "nameEn": "Mega Heatran",
         "color": "茶",
@@ -6860,7 +7473,8 @@ const POKEMON_DATA = {
         "move2": ["だいちのちから", "ストーンエッジ", "アイアンヘッド", "だいもんじ", "かえんほうしゃ"],
         "LegacyMove2": ["マグマストーム", "おんがえし"],
         "released": false,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Sinnoh"]
     },
     "486":               {"dex":  486,"name": "レジギガス", "nameEn": "Regigigas",
         "color": "白",
@@ -6871,7 +7485,8 @@ const POKEMON_DATA = {
         "move2": ["ギガインパクト", "きあいだま", "かみなり"],
         "LegacyMove2": ["にぎりつぶす", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "487-altered":       {"dex":  487,"name": "ギラティナ(アナザー)", "nameEn": "Giratina (Altered)",
         "color": "黒",
@@ -6882,7 +7497,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "かげうち", "ドラゴンクロー"],
         "LegacyMove2": ["シャドーダイブ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "487-origin":        {"dex":  487,"name": "ギラティナ(オリジン)", "nameEn": "Giratina (Origin)",
         "color": "黒",
@@ -6893,7 +7509,8 @@ const POKEMON_DATA = {
         "move2": ["あやしいかぜ", "シャドーボール", "りゅうのはどう"],
         "LegacyMove2": ["シャドーダイブ"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "488":               {"dex":  488,"name": "クレセリア", "nameEn": "Cresselia",
         "color": "黄",
@@ -6904,7 +7521,8 @@ const POKEMON_DATA = {
         "move2": ["みらいよち", "オーロラビーム", "ムーンフォース"],
         "LegacyMove2": ["くさむすび", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Sinnoh"]
     },
     "489":               {"dex":  489,"name": "フィオネ", "nameEn": "Phione",
         "color": "青",
@@ -6915,7 +7533,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "490":               {"dex":  490,"name": "マナフィ", "nameEn": "Manaphy",
         "color": "青",
@@ -6926,7 +7545,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "491":               {"dex":  491,"name": "ダークライ", "nameEn": "Darkrai",
         "color": "黒",
@@ -6937,7 +7557,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "シャドーボール", "あくのはどう", "イカサマ"],
         "LegacyMove2": ["ヘドロばくだん", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "491-mega":          {"dex":  491,"name": "メガダークライ", "nameEn": "Mega Darkrai",
         "color": "黒",
@@ -6948,7 +7569,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "シャドーボール", "あくのはどう", "イカサマ"],
         "LegacyMove2": ["ヘドロばくだん", "おんがえし"],
         "released": false,
-        "category": ["mythical", "mega"]
+        "category": ["mythical", "mega"],
+        "region": ["Sinnoh"]
     },
     "492-land":          {"dex":  492,"name": "シェイミ(ランド)", "nameEn": "Shaymin (Land)",
         "color": "緑",
@@ -6959,7 +7581,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび", "ソーラービーム", "シードフレア"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "492-sky":           {"dex":  492,"name": "シェイミ(スカイ)", "nameEn": "Shaymin (Sky)",
         "color": "緑",
@@ -6970,7 +7593,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび", "ソーラービーム", "シードフレア"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-normal":        {"dex":  493,"name": "アルセウス(ノーマル)", "nameEn": "Arceus (Normal)",
         "color": "白",
@@ -6981,7 +7605,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-fire":          {"dex":  493,"name": "アルセウス(ほのお)", "nameEn": "Arceus (Fire)",
         "color": "白",
@@ -6992,7 +7617,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-water":         {"dex":  493,"name": "アルセウス(みず)", "nameEn": "Arceus (Water)",
         "color": "白",
@@ -7003,7 +7629,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-grass":         {"dex":  493,"name": "アルセウス(くさ)", "nameEn": "Arceus (Grass)",
         "color": "白",
@@ -7014,7 +7641,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-electric":      {"dex":  493,"name": "アルセウス(でんき)", "nameEn": "Arceus (Electric)",
         "color": "白",
@@ -7025,7 +7653,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-ice":           {"dex":  493,"name": "アルセウス(こおり)", "nameEn": "Arceus (Ice)",
         "color": "白",
@@ -7036,7 +7665,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-fighting":      {"dex":  493,"name": "アルセウス(かくとう)", "nameEn": "Arceus (Fighting)",
         "color": "白",
@@ -7047,7 +7677,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-poison":        {"dex":  493,"name": "アルセウス(どく)", "nameEn": "Arceus (Poison)",
         "color": "白",
@@ -7058,7 +7689,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-ground":        {"dex":  493,"name": "アルセウス(じめん)", "nameEn": "Arceus (Ground)",
         "color": "白",
@@ -7069,7 +7701,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-flying":        {"dex":  493,"name": "アルセウス(ひこう)", "nameEn": "Arceus (Flying)",
         "color": "白",
@@ -7080,7 +7713,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-psychic":       {"dex":  493,"name": "アルセウス(エスパー)", "nameEn": "Arceus (Psychic)",
         "color": "白",
@@ -7091,7 +7725,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-bug":           {"dex":  493,"name": "アルセウス(むし)", "nameEn": "Arceus (Bug)",
         "color": "白",
@@ -7102,7 +7737,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-rock":          {"dex":  493,"name": "アルセウス(いわ)", "nameEn": "Arceus (Rock)",
         "color": "白",
@@ -7113,7 +7749,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-ghost":         {"dex":  493,"name": "アルセウス(ゴースト)", "nameEn": "Arceus (Ghost)",
         "color": "白",
@@ -7124,7 +7761,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-dragon":        {"dex":  493,"name": "アルセウス(ドラゴン)", "nameEn": "Arceus (Dragon)",
         "color": "白",
@@ -7135,7 +7773,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-dark":          {"dex":  493,"name": "アルセウス(あく)", "nameEn": "Arceus (Dark)",
         "color": "白",
@@ -7146,7 +7785,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-steel":         {"dex":  493,"name": "アルセウス(はがね)", "nameEn": "Arceus (Steel)",
         "color": "白",
@@ -7157,7 +7797,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "493-fairy":         {"dex":  493,"name": "アルセウス(フェアリー)", "nameEn": "Arceus (Fairy)",
         "color": "白",
@@ -7168,7 +7809,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Sinnoh"]
     },
     "494":               {"dex":  494,"name": "ビクティニ", "nameEn": "Victini",
         "color": "黄",
@@ -7179,7 +7821,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "オーバーヒート", "Vジェネレート", "サイコキネシス", "サイコショック"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "495":               {"dex":  495,"name": "ツタージャ", "nameEn": "Snivy",
         "color": "緑",
@@ -7190,7 +7833,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "タネばくだん", "エナジーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "496":               {"dex":  496,"name": "ジャノビー", "nameEn": "Servine",
         "color": "緑",
@@ -7201,7 +7845,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "グラスミキサー", "くさむすび"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "497":               {"dex":  497,"name": "ジャローダ", "nameEn": "Serperior",
         "color": "緑",
@@ -7212,7 +7857,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "グラスミキサー", "くさむすび"],
         "LegacyMove2": ["ハードプラント", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "498":               {"dex":  498,"name": "ポカブ", "nameEn": "Tepig",
         "color": "赤",
@@ -7223,7 +7869,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "かえんほうしゃ", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "499":               {"dex":  499,"name": "チャオブー", "nameEn": "Pignite",
         "color": "赤",
@@ -7234,7 +7881,8 @@ const POKEMON_DATA = {
         "move2": ["がんせきふうじ", "かえんほうしゃ", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "500":               {"dex":  500,"name": "エンブオー", "nameEn": "Emboar",
         "color": "赤",
@@ -7245,7 +7893,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "いわなだれ", "ねっぷう", "ニトロチャージ"],
         "LegacyMove2": ["ブラストバーン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "500-mega":          {"dex":  500,"name": "メガエンブオー", "nameEn": "Mega Emboar",
         "color": "赤",
@@ -7256,7 +7905,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "いわなだれ", "ねっぷう", "ニトロチャージ"],
         "LegacyMove2": ["ブラストバーン", "おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "501":               {"dex":  501,"name": "ミジュマル", "nameEn": "Oshawott",
         "color": "青",
@@ -7267,7 +7917,8 @@ const POKEMON_DATA = {
         "move2": ["アクアテール", "みずのはどう", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "502":               {"dex":  502,"name": "フタチマル", "nameEn": "Dewott",
         "color": "青",
@@ -7278,7 +7929,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "みずのはどう", "アクアテール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "503":               {"dex":  503,"name": "ダイケンキ", "nameEn": "Samurott",
         "color": "青",
@@ -7289,7 +7941,8 @@ const POKEMON_DATA = {
         "move2": ["メガホーン", "ハイドロポンプ", "シェルブレード", "アクアブレイク", "ふぶき"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "503-hisuian":       {"dex":  503,"name": "ダイケンキ(ヒスイ)", "nameEn": "Samurott (Hisuian)",
         "color": "青",
@@ -7300,7 +7953,8 @@ const POKEMON_DATA = {
         "move2": ["せいなるつるぎ", "シザークロス", "シェルブレード", "こごえるかぜ", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "504":               {"dex":  504,"name": "ミネズミ", "nameEn": "Patrat",
         "color": "茶",
@@ -7311,7 +7965,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "あなをほる", "くさむすび"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "505":               {"dex":  505,"name": "ミルホッグ", "nameEn": "Watchog",
         "color": "茶",
@@ -7322,7 +7977,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "くさむすび", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "506":               {"dex":  506,"name": "ヨーテリー", "nameEn": "Lillipup",
         "color": "茶",
@@ -7333,7 +7989,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "がんせきふうじ", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "507":               {"dex":  507,"name": "ハーデリア", "nameEn": "Herdier",
         "color": "灰",
@@ -7344,7 +8001,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "10まんボルト", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "508":               {"dex":  508,"name": "ムーランド", "nameEn": "Stoutland",
         "color": "灰",
@@ -7355,7 +8013,8 @@ const POKEMON_DATA = {
         "move2": ["ワイルドボルト", "かみくだく", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "509":               {"dex":  509,"name": "チョロネコ", "nameEn": "Purrloin",
         "color": "紫",
@@ -7366,7 +8025,8 @@ const POKEMON_DATA = {
         "move2": ["つじぎり", "あくのはどう", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "510":               {"dex":  510,"name": "レパルダス", "nameEn": "Liepard",
         "color": "紫",
@@ -7377,7 +8037,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "あくのはどう", "しっぺがえし", "じゃれつく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "511":               {"dex":  511,"name": "ヤナップ", "nameEn": "Pansage",
         "color": "緑",
@@ -7388,7 +8049,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "512":               {"dex":  512,"name": "ヤナッキー", "nameEn": "Simisage",
         "color": "緑",
@@ -7399,7 +8061,8 @@ const POKEMON_DATA = {
         "move2": ["ソーラービーム", "くさむすび", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "513":               {"dex":  513,"name": "バオップ", "nameEn": "Pansear",
         "color": "赤",
@@ -7410,7 +8073,8 @@ const POKEMON_DATA = {
         "move2": ["はじけるほのお", "ニトロチャージ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "514":               {"dex":  514,"name": "バオッキー", "nameEn": "Simisear",
         "color": "赤",
@@ -7421,7 +8085,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "だいもんじ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "515":               {"dex":  515,"name": "ヒヤップ", "nameEn": "Panpour",
         "color": "青",
@@ -7432,7 +8097,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "みずのはどう", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "516":               {"dex":  516,"name": "ヒヤッキー", "nameEn": "Simipour",
         "color": "青",
@@ -7443,7 +8109,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "517":               {"dex":  517,"name": "ムンナ", "nameEn": "Munna",
         "color": "桃",
@@ -7454,7 +8121,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコショック", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "518":               {"dex":  518,"name": "ムシャーナ", "nameEn": "Musharna",
         "color": "桃",
@@ -7465,7 +8133,8 @@ const POKEMON_DATA = {
         "move2": ["みらいよち", "サイコショック", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "519":               {"dex":  519,"name": "マメパト", "nameEn": "Pidove",
         "color": "灰",
@@ -7476,7 +8145,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "ねっぷう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "520":               {"dex":  520,"name": "ハトーボー", "nameEn": "Tranquill",
         "color": "灰",
@@ -7487,7 +8157,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ゴッドバード", "ねっぷう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "521":               {"dex":  521,"name": "ケンホロウ", "nameEn": "Unfezant",
         "color": "灰",
@@ -7498,7 +8169,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ゴッドバード", "ねっぷう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "522":               {"dex":  522,"name": "シママ", "nameEn": "Blitzle",
         "color": "黒",
@@ -7509,7 +8181,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "ほうでん", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "523":               {"dex":  523,"name": "ゼブライカ", "nameEn": "Zebstrika",
         "color": "黒",
@@ -7520,7 +8193,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "ほうでん", "ワイルドボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "524":               {"dex":  524,"name": "ダンゴロ", "nameEn": "Roggenrola",
         "color": "青",
@@ -7531,7 +8205,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "ロックブラスト", "ストーンエッジ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "525":               {"dex":  525,"name": "ガントル", "nameEn": "Boldore",
         "color": "青",
@@ -7542,7 +8217,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "いわなだれ", "ストーンエッジ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "526":               {"dex":  526,"name": "ギガイアス", "nameEn": "Gigalith",
         "color": "青",
@@ -7553,7 +8229,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "いわなだれ", "ヘビーボンバー", "ソーラービーム"],
         "LegacyMove2": ["メテオビーム", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "527":               {"dex":  527,"name": "コロモリ", "nameEn": "Woobat",
         "color": "青",
@@ -7564,7 +8241,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "つばめがえし", "サイコショック"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "528":               {"dex":  528,"name": "ココロモリ", "nameEn": "Swoobat",
         "color": "青",
@@ -7575,7 +8253,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "そらをとぶ", "サイコキネシス", "みらいよち", "サイコファング"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "529":               {"dex":  529,"name": "モグリュー", "nameEn": "Drilbur",
         "color": "灰",
@@ -7586,7 +8265,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "ドリルライナー", "がんせきふうじ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "530":               {"dex":  530,"name": "ドリュウズ", "nameEn": "Excadrill",
         "color": "灰",
@@ -7597,7 +8277,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ドリルライナー", "ねっさのだいち", "いわなだれ", "アイアンヘッド"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "530-mega":          {"dex":  530,"name": "メガドリュウズ", "nameEn": "Mega Excadrill",
         "color": "灰",
@@ -7608,7 +8289,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ドリルライナー", "ねっさのだいち", "いわなだれ", "アイアンヘッド"],
         "LegacyMove2": ["おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "531":               {"dex":  531,"name": "タブンネ", "nameEn": "Audino",
         "color": "桃",
@@ -7619,7 +8301,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "のしかかり", "チャームボイス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "531-mega":          {"dex":  531,"name": "メガタブンネ", "nameEn": "Mega Audino",
         "color": "白",
@@ -7630,7 +8313,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "のしかかり", "チャームボイス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "532":               {"dex":  532,"name": "ドッコラー", "nameEn": "Timburr",
         "color": "灰",
@@ -7641,7 +8325,8 @@ const POKEMON_DATA = {
         "move2": ["ローキック", "かわらわり", "がんせきふうじ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "533":               {"dex":  533,"name": "ドテッコツ", "nameEn": "Gurdurr",
         "color": "灰",
@@ -7652,7 +8337,8 @@ const POKEMON_DATA = {
         "move2": ["ローキック", "かわらわり", "ストーンエッジ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "534":               {"dex":  534,"name": "ローブシン", "nameEn": "Conkeldurr",
         "color": "茶",
@@ -7663,7 +8349,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "きあいだま", "ストーンエッジ"],
         "LegacyMove2": ["ぶんまわす", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "535":               {"dex":  535,"name": "オタマロ", "nameEn": "Tympole",
         "color": "青",
@@ -7674,7 +8361,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "どろばくだん", "みずのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "536":               {"dex":  536,"name": "ガマガル", "nameEn": "Palpitoad",
         "color": "青",
@@ -7685,7 +8373,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "だいちのちから", "みずのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "537":               {"dex":  537,"name": "ガマゲロゲ", "nameEn": "Seismitoad",
         "color": "青",
@@ -7696,7 +8385,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "だいちのちから", "だくりゅう", "こごえるかぜ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "538":               {"dex":  538,"name": "ナゲキ", "nameEn": "Throh",
         "color": "赤",
@@ -7707,7 +8397,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "きあいだま", "ローキック", "かわらわり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "539":               {"dex":  539,"name": "ダゲキ", "nameEn": "Sawk",
         "color": "青",
@@ -7718,7 +8409,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "きあいだま", "ローキック", "かわらわり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "540":               {"dex":  540,"name": "クルミル", "nameEn": "Sewaddle",
         "color": "黄",
@@ -7729,7 +8421,8 @@ const POKEMON_DATA = {
         "move2": ["ぎんいろのかぜ", "タネばくだん", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "541":               {"dex":  541,"name": "クルマユ", "nameEn": "Swadloon",
         "color": "緑",
@@ -7740,7 +8433,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "ぎんいろのかぜ", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "542":               {"dex":  542,"name": "ハハコモリ", "nameEn": "Leavanny",
         "color": "黄",
@@ -7751,7 +8445,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "ぎんいろのかぜ", "リーフブレード", "リーフストーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "543":               {"dex":  543,"name": "フシデ", "nameEn": "Venipede",
         "color": "赤",
@@ -7762,7 +8457,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "シグナルビーム", "ジャイロボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "544":               {"dex":  544,"name": "ホイーガ", "nameEn": "Whirlipede",
         "color": "灰",
@@ -7773,7 +8469,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "シグナルビーム", "ジャイロボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "545":               {"dex":  545,"name": "ペンドラー", "nameEn": "Scolipede",
         "color": "赤",
@@ -7784,7 +8481,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "メガホーン", "シザークロス", "ジャイロボール", "アクアテール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "545-mega":          {"dex":  545,"name": "メガペンドラー", "nameEn": "Mega Scolipede",
         "color": "紫",
@@ -7795,7 +8493,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "メガホーン", "シザークロス", "ジャイロボール", "アクアテール"],
         "LegacyMove2": ["おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "546":               {"dex":  546,"name": "モンメン", "nameEn": "Cottonee",
         "color": "緑",
@@ -7806,7 +8505,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "547":               {"dex":  547,"name": "エルフーン", "nameEn": "Whimsicott",
         "color": "緑",
@@ -7817,7 +8517,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "くさむすび", "タネばくだん", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "548":               {"dex":  548,"name": "チュリネ", "nameEn": "Petilil",
         "color": "緑",
@@ -7828,7 +8529,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "549":               {"dex":  549,"name": "ドレディア", "nameEn": "Lilligant",
         "color": "緑",
@@ -7839,7 +8541,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "はなふぶき", "ソーラービーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "549-hisuian":       {"dex":  549,"name": "ドレディア(ヒスイ)", "nameEn": "Lilligant (Hisuian)",
         "color": "緑",
@@ -7850,7 +8553,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "はやてがえし", "はなふぶき", "ソーラービーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "550-red":           {"dex":  550,"name": "バスラオ(あかすじ)", "nameEn": "Basculin (Red Striped)",
         "color": "緑",
@@ -7861,7 +8565,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "アクアテール", "だくりゅう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "550-blue":          {"dex":  550,"name": "バスラオ(あおすじ)", "nameEn": "Basculin (Blue Striped)",
         "color": "緑",
@@ -7872,7 +8577,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "アクアテール", "だくりゅう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "550-white":         {"dex":  550,"name": "バスラオ(しろすじ)", "nameEn": "Basculin (White Striped)",
         "color": "緑",
@@ -7883,7 +8589,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "アクアテール", "だくりゅう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "551":               {"dex":  551,"name": "メグロコ", "nameEn": "Sandile",
         "color": "茶",
@@ -7894,7 +8601,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "じならし", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "552":               {"dex":  552,"name": "ワルビル", "nameEn": "Krokorok",
         "color": "茶",
@@ -7905,7 +8613,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "じならし", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "553":               {"dex":  553,"name": "ワルビアル", "nameEn": "Krookodile",
         "color": "赤",
@@ -7916,7 +8625,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "じしん", "すなじごく", "げきりん", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "554":               {"dex":  554,"name": "ダルマッカ", "nameEn": "Darumaka",
         "color": "赤",
@@ -7927,7 +8637,8 @@ const POKEMON_DATA = {
         "move2": ["ほのおのパンチ", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "554-galarian":      {"dex":  554,"name": "ダルマッカ(ガラル)", "nameEn": "Darumaka (Galarian)",
         "color": "白",
@@ -7938,7 +8649,8 @@ const POKEMON_DATA = {
         "move2": ["れいとうパンチ", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "555":               {"dex":  555,"name": "ヒヒダルマ", "nameEn": "Darmanitan",
         "color": "赤",
@@ -7949,7 +8661,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "いわなだれ", "オーバーヒート", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "555-zen":           {"dex":  555,"name": "ヒヒダルマ(ダルマ)", "nameEn": "Darmanitan (Zen)",
         "color": "青",
@@ -7960,7 +8673,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "555-galarian":      {"dex":  555,"name": "ヒヒダルマ(ガラル)", "nameEn": "Darmanitan (Galarian)",
         "color": "白",
@@ -7971,7 +8685,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "オーバーヒート", "ゆきなだれ", "れいとうパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "555-galarian-zen":  {"dex":  555,"name": "ヒヒダルマ(ガラル・ダルマ)", "nameEn": "Darmanitan (Galarian Zen)",
         "color": "白",
@@ -7982,7 +8697,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "556":               {"dex":  556,"name": "マラカッチ", "nameEn": "Maractus",
         "color": "緑",
@@ -7993,7 +8709,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "はなふぶき", "ソーラービーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "557":               {"dex":  557,"name": "イシズマイ", "nameEn": "Dwebble",
         "color": "赤",
@@ -8004,7 +8721,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "がんせきふうじ", "シザークロス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "558":               {"dex":  558,"name": "イワパレス", "nameEn": "Crustle",
         "color": "赤",
@@ -8015,7 +8733,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "いわなだれ", "がんせきほう", "シザークロス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "559":               {"dex":  559,"name": "ズルッグ", "nameEn": "Scraggy",
         "color": "黄",
@@ -8026,7 +8745,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "はやてがえし", "アシッドボム", "かみなりパンチ", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "560":               {"dex":  560,"name": "ズルズキン", "nameEn": "Scrafty",
         "color": "赤",
@@ -8037,7 +8757,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "はやてがえし", "アシッドボム", "かみなりパンチ", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "560-mega":          {"dex":  560,"name": "メガズルズキン", "nameEn": "Mega Scrafty",
         "color": "茶",
@@ -8048,7 +8769,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "はやてがえし", "アシッドボム", "かみなりパンチ", "イカサマ"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "561":               {"dex":  561,"name": "シンボラー", "nameEn": "Sigilyph",
         "color": "黒",
@@ -8059,7 +8781,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "げんしのちから", "シグナルビーム", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "562":               {"dex":  562,"name": "デスマス", "nameEn": "Yamask",
         "color": "黒",
@@ -8070,7 +8793,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "あやしいかぜ", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "562-galarian":      {"dex":  562,"name": "デスマス(ガラル)", "nameEn": "Yamask (Galarian)",
         "color": "黒",
@@ -8081,7 +8805,8 @@ const POKEMON_DATA = {
         "move2": ["がんせきふうじ", "ナイトヘッド"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "563":               {"dex":  563,"name": "デスカーン", "nameEn": "Cofagrigus",
         "color": "黄",
@@ -8092,7 +8817,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "エナジーボール", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "564":               {"dex":  564,"name": "プロトーガ", "nameEn": "Tirtouga",
         "color": "青",
@@ -8103,7 +8829,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "げんしのちから", "なみのり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "565":               {"dex":  565,"name": "アバゴーラ", "nameEn": "Carracosta",
         "color": "青",
@@ -8114,7 +8841,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "げんしのちから", "いわなだれ", "なみのり", "アクアブレイク"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "566":               {"dex":  566,"name": "アーケン", "nameEn": "Archen",
         "color": "黄",
@@ -8125,7 +8853,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "567":               {"dex":  567,"name": "アーケオス", "nameEn": "Archeops",
         "color": "黄",
@@ -8136,7 +8865,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "568":               {"dex":  568,"name": "ヤブクロン", "nameEn": "Trubbish",
         "color": "緑",
@@ -8147,7 +8877,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "タネばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "569":               {"dex":  569,"name": "ダストダス", "nameEn": "Garbodor",
         "color": "緑",
@@ -8158,7 +8889,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "アシッドボム", "ダストシュート", "タネばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "570":               {"dex":  570,"name": "ゾロア", "nameEn": "Zorua",
         "color": "灰",
@@ -8169,7 +8901,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ナイトヘッド", "イカサマ", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "570-hisuian":       {"dex":  570,"name": "ゾロア(ヒスイ)", "nameEn": "Zorua (Hisuian)",
         "color": "灰",
@@ -8180,7 +8913,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ナイトヘッド", "イカサマ", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "571":               {"dex":  571,"name": "ゾロアーク", "nameEn": "Zoroark",
         "color": "灰",
@@ -8191,7 +8925,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ナイトヘッド", "かえんほうしゃ", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "571-hisuian":       {"dex":  571,"name": "ゾロアーク(ヒスイ)", "nameEn": "Zoroark (Hisuian)",
         "color": "灰",
@@ -8202,7 +8937,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ヘドロばくだん", "シャドーボール", "かえんほうしゃ", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "572":               {"dex":  572,"name": "チラーミィ", "nameEn": "Minccino",
         "color": "灰",
@@ -8213,7 +8949,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "アクアテール", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "573":               {"dex":  573,"name": "チラチーノ", "nameEn": "Cinccino",
         "color": "灰",
@@ -8224,7 +8961,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "アクアテール", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "574":               {"dex":  574,"name": "ゴチム", "nameEn": "Gothita",
         "color": "紫",
@@ -8235,7 +8973,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコショック", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "575":               {"dex":  575,"name": "ゴチミル", "nameEn": "Gothorita",
         "color": "紫",
@@ -8246,7 +8985,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "みらいよち", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "576":               {"dex":  576,"name": "ゴチルゼル", "nameEn": "Gothitelle",
         "color": "紫",
@@ -8257,7 +8997,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "みらいよち", "サイコキネシス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "577":               {"dex":  577,"name": "ユニラン", "nameEn": "Solosis",
         "color": "緑",
@@ -8268,7 +9009,8 @@ const POKEMON_DATA = {
         "move2": ["ナイトヘッド", "かみなり", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "578":               {"dex":  578,"name": "ダブラン", "nameEn": "Duosion",
         "color": "緑",
@@ -8279,7 +9021,8 @@ const POKEMON_DATA = {
         "move2": ["ナイトヘッド", "かみなり", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "579":               {"dex":  579,"name": "ランクルス", "nameEn": "Reuniclus",
         "color": "緑",
@@ -8290,7 +9033,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "かみなり", "みらいよち", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "580":               {"dex":  580,"name": "コアルヒー", "nameEn": "Ducklett",
         "color": "青",
@@ -8301,7 +9045,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "バブルこうせん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "581":               {"dex":  581,"name": "スワンナ", "nameEn": "Swanna",
         "color": "白",
@@ -8312,7 +9057,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "そらをとぶ", "バブルこうせん", "アクアジェット", "れいとうビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "582":               {"dex":  582,"name": "バニプッチ", "nameEn": "Vanillite",
         "color": "白",
@@ -8323,7 +9069,8 @@ const POKEMON_DATA = {
         "move2": ["シグナルビーム", "れいとうビーム", "こごえるかぜ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "583":               {"dex":  583,"name": "バニリッチ", "nameEn": "Vanillish",
         "color": "白",
@@ -8334,7 +9081,8 @@ const POKEMON_DATA = {
         "move2": ["シグナルビーム", "れいとうビーム", "こごえるかぜ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "584":               {"dex":  584,"name": "バイバニラ", "nameEn": "Vanilluxe",
         "color": "白",
@@ -8345,7 +9093,8 @@ const POKEMON_DATA = {
         "move2": ["シグナルビーム", "ラスターカノン", "ふぶき"],
         "LegacyMove2": ["ゆきなだれ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "585-spring":        {"dex":  585,"name": "シキジカ(春)", "nameEn": "Deerling (Spring)",
         "color": "桃",
@@ -8356,7 +9105,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "585-summer":        {"dex":  585,"name": "シキジカ(夏)", "nameEn": "Deerling (Summer)",
         "color": "緑",
@@ -8367,7 +9117,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "585-autumn":        {"dex":  585,"name": "シキジカ(秋)", "nameEn": "Deerling (Autumn)",
         "color": "赤",
@@ -8378,7 +9129,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "585-winter":        {"dex":  585,"name": "シキジカ(冬)", "nameEn": "Deerling (Winter)",
         "color": "茶",
@@ -8389,7 +9141,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "586-spring":        {"dex":  586,"name": "メブキジカ(春)", "nameEn": "Sawsbuck (Spring)",
         "color": "茶",
@@ -8400,7 +9153,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "メガホーン", "ソーラービーム", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "586-summer":        {"dex":  586,"name": "メブキジカ(夏)", "nameEn": "Sawsbuck (Summer)",
         "color": "茶",
@@ -8411,7 +9165,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "メガホーン", "ソーラービーム", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "586-autumn":        {"dex":  586,"name": "メブキジカ(秋)", "nameEn": "Sawsbuck (Autumn)",
         "color": "茶",
@@ -8422,7 +9177,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "メガホーン", "ソーラービーム", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "586-winter":        {"dex":  586,"name": "メブキジカ(冬)", "nameEn": "Sawsbuck (Winter)",
         "color": "茶",
@@ -8433,7 +9189,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "メガホーン", "ソーラービーム", "くさわけ", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "587":               {"dex":  587,"name": "エモンガ", "nameEn": "Emolga",
         "color": "白",
@@ -8444,7 +9201,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "アクロバット", "ほうでん", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "588":               {"dex":  588,"name": "カブルモ", "nameEn": "Karrablast",
         "color": "青",
@@ -8455,7 +9213,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ドリルライナー", "シグナルビーム", "シザークロス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "589":               {"dex":  589,"name": "シュバルゴ", "nameEn": "Escavalier",
         "color": "灰",
@@ -8466,7 +9225,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "アシッドボム", "ドリルライナー", "メガホーン"],
         "LegacyMove2": ["シェルブレード", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "590":               {"dex":  590,"name": "タマゲタケ", "nameEn": "Foongus",
         "color": "白",
@@ -8477,7 +9237,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "エナジーボール", "くさむすび"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "591":               {"dex":  591,"name": "モロバレル", "nameEn": "Amoonguss",
         "color": "白",
@@ -8488,7 +9249,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "くさむすび", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "592-male":          {"dex":  592,"name": "プルリル(オス)", "nameEn": "Frillish (Male)",
         "color": "白",
@@ -8499,7 +9261,8 @@ const POKEMON_DATA = {
         "move2": ["ナイトヘッド", "あやしいかぜ", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "592-female":        {"dex":  592,"name": "プルリル(メス)", "nameEn": "Frillish (Female)",
         "color": "白",
@@ -8510,7 +9273,8 @@ const POKEMON_DATA = {
         "move2": ["ナイトヘッド", "あやしいかぜ", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "593-male":          {"dex":  593,"name": "ブルンゲル(オス)", "nameEn": "Jellicent (Male)",
         "color": "白",
@@ -8521,7 +9285,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "バブルこうせん", "なみのり", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "593-female":        {"dex":  593,"name": "ブルンゲル(メス)", "nameEn": "Jellicent (Female)",
         "color": "白",
@@ -8532,7 +9297,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "バブルこうせん", "なみのり", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "594":               {"dex":  594,"name": "ママンボウ", "nameEn": "Alomomola",
         "color": "桃",
@@ -8543,7 +9309,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "サイコキネシス", "ふぶき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "595":               {"dex":  595,"name": "バチュル", "nameEn": "Joltik",
         "color": "黄",
@@ -8554,7 +9321,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "むしのさざめき", "ほうでん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "596":               {"dex":  596,"name": "デンチュラ", "nameEn": "Galvantula",
         "color": "黄",
@@ -8565,7 +9333,8 @@ const POKEMON_DATA = {
         "move2": ["クロスポイズン", "むしのさざめき", "とびかかる", "エナジーボール", "ほうでん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "597":               {"dex":  597,"name": "テッシード", "nameEn": "Ferroseed",
         "color": "灰",
@@ -8576,7 +9345,8 @@ const POKEMON_DATA = {
         "move2": ["ジャイロボール", "ラスターカノン", "アイアンヘッド"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "598":               {"dex":  598,"name": "ナットレイ", "nameEn": "Ferrothorn",
         "color": "灰",
@@ -8587,7 +9357,8 @@ const POKEMON_DATA = {
         "move2": ["アシッドボム", "ラスターカノン", "ミラーショット", "パワーウィップ", "かみなり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "599":               {"dex":  599,"name": "ギアル", "nameEn": "Klink",
         "color": "灰",
@@ -8598,7 +9369,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "ほうでん", "でんじほう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "600":               {"dex":  600,"name": "ギギアル", "nameEn": "Klang",
         "color": "灰",
@@ -8609,7 +9381,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "10まんボルト", "でんじほう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "601":               {"dex":  601,"name": "ギギギアル", "nameEn": "Klinklang",
         "color": "灰",
@@ -8620,7 +9393,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ラスターカノン", "ミラーショット", "でんじほう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "602":               {"dex":  602,"name": "シビシラス", "nameEn": "Tynamo",
         "color": "白",
@@ -8631,7 +9405,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "603":               {"dex":  603,"name": "シビビール", "nameEn": "Eelektrik",
         "color": "青",
@@ -8642,7 +9417,8 @@ const POKEMON_DATA = {
         "move2": ["とびかかる", "アクアテール", "10まんボルト", "ほうでん", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "604":               {"dex":  604,"name": "シビルドン", "nameEn": "Eelektross",
         "color": "青",
@@ -8653,7 +9429,8 @@ const POKEMON_DATA = {
         "move2": ["アシッドボム", "とびかかる", "アクアブレイク", "10まんボルト", "サイコファング", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "604-mega":          {"dex":  604,"name": "メガシビルドン", "nameEn": "Mega Eelektross",
         "color": "青",
@@ -8664,7 +9441,8 @@ const POKEMON_DATA = {
         "move2": ["アシッドボム", "アクアブレイク", "とびかかる", "10まんボルト", "サイコファング", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "605":               {"dex":  605,"name": "リグレー", "nameEn": "Elgyem",
         "color": "青",
@@ -8675,7 +9453,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "606":               {"dex":  606,"name": "オーベム", "nameEn": "Beheeyem",
         "color": "茶",
@@ -8686,7 +9465,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "607":               {"dex":  607,"name": "ヒトモシ", "nameEn": "Litwick",
         "color": "白",
@@ -8697,7 +9477,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "はじけるほのお", "ねっぷう", "マジカルフレイム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "608":               {"dex":  608,"name": "ランプラー", "nameEn": "Lampent",
         "color": "黒",
@@ -8708,7 +9489,8 @@ const POKEMON_DATA = {
         "move2": ["はじけるほのお", "ねっぷう", "エナジーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "609":               {"dex":  609,"name": "シャンデラ", "nameEn": "Chandelure",
         "color": "黒",
@@ -8719,7 +9501,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "オーバーヒート", "ニトロチャージ", "エナジーボール"],
         "LegacyMove2": ["ポルターガイスト", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "609-mega":          {"dex":  609,"name": "メガシャンデラ", "nameEn": "Mega Chandelure",
         "color": "黒",
@@ -8730,7 +9513,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "オーバーヒート", "ニトロチャージ", "エナジーボール", "あやしいかぜ+"],
         "LegacyMove2": ["ポルターガイスト", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "610":               {"dex":  610,"name": "キバゴ", "nameEn": "Axew",
         "color": "緑",
@@ -8741,7 +9525,8 @@ const POKEMON_DATA = {
         "move2": ["アクアテール", "ドラゴンクロー", "りゅうのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "611":               {"dex":  611,"name": "オノンド", "nameEn": "Fraxure",
         "color": "緑",
@@ -8752,7 +9537,8 @@ const POKEMON_DATA = {
         "move2": ["アクアテール", "ドラゴンクロー", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "612":               {"dex":  612,"name": "オノノクス", "nameEn": "Haxorus",
         "color": "黄",
@@ -8763,7 +9549,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "なみのり", "ドラゴンクロー", "つじぎり"],
         "LegacyMove2": ["ワイドブレイカー", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "613":               {"dex":  613,"name": "クマシュン", "nameEn": "Cubchoo",
         "color": "白",
@@ -8774,7 +9561,8 @@ const POKEMON_DATA = {
         "move2": ["れいとうパンチ", "こごえるかぜ", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "614":               {"dex":  614,"name": "ツンベアー", "nameEn": "Beartic",
         "color": "白",
@@ -8785,7 +9573,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "なみのり", "アクアブレイク", "れいとうパンチ", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "615":               {"dex":  615,"name": "フリージオ", "nameEn": "Cryogonal",
         "color": "青",
@@ -8796,7 +9585,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "ソーラービーム", "オーロラビーム", "トリプルアクセル", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "616":               {"dex":  616,"name": "チョボマキ", "nameEn": "Shelmet",
         "color": "赤",
@@ -8807,7 +9597,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "むしのさざめき", "シグナルビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "617":               {"dex":  617,"name": "アギルダー", "nameEn": "Accelgor",
         "color": "赤",
@@ -8818,7 +9609,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "アシッドボム", "むしのさざめき", "シグナルビーム"],
         "LegacyMove2": ["エナジーボール", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "618":               {"dex":  618,"name": "マッギョ", "nameEn": "Stunfisk",
         "color": "茶",
@@ -8829,7 +9621,8 @@ const POKEMON_DATA = {
         "move2": ["どろばくだん", "だくりゅう", "ほうでん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "618-galarian":      {"dex":  618,"name": "マッギョ(ガラル)", "nameEn": "Stunfisk (Galarian)",
         "color": "緑",
@@ -8840,7 +9633,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "いわなだれ", "ラスターカノン", "だくりゅう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "619":               {"dex":  619,"name": "コジョフー", "nameEn": "Mienfoo",
         "color": "黄",
@@ -8851,7 +9645,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ローキック", "きあいだま", "ドレインパンチ"],
         "LegacyMove2": ["とびひざげり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "620":               {"dex":  620,"name": "コジョンド", "nameEn": "Mienshao",
         "color": "紫",
@@ -8862,7 +9657,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ドレインパンチ", "ストーンエッジ", "ブレイズキック", "くさむすび", "ぶんまわす"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "621":               {"dex":  621,"name": "クリムガン", "nameEn": "Druddigon",
         "color": "赤",
@@ -8873,7 +9669,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "がんせきふうじ", "ドラゴンクロー", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "622":               {"dex":  622,"name": "ゴビット", "nameEn": "Golett",
         "color": "緑",
@@ -8884,7 +9681,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "シャドーパンチ", "ナイトヘッド"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "623":               {"dex":  623,"name": "ゴルーグ", "nameEn": "Golurk",
         "color": "緑",
@@ -8895,7 +9693,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "だいちのちから", "シャドーパンチ", "ポルターガイスト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "623-mega":          {"dex":  623,"name": "メガゴルーグ", "nameEn": "Mega Golurk",
         "color": "緑",
@@ -8906,7 +9705,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "だいちのちから", "シャドーパンチ", "ポルターガイスト"],
         "LegacyMove2": ["おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Unova"]
     },
     "624":               {"dex":  624,"name": "コマタナ", "nameEn": "Pawniard",
         "color": "赤",
@@ -8917,7 +9717,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "アイアンヘッド", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "625":               {"dex":  625,"name": "キリキザン", "nameEn": "Bisharp",
         "color": "赤",
@@ -8928,7 +9729,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "シザークロス", "アイアンヘッド", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "626":               {"dex":  626,"name": "バッフロン", "nameEn": "Bouffalant",
         "color": "茶",
@@ -8939,7 +9741,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "ふみつけ", "じしん", "メガホーン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "627":               {"dex":  627,"name": "ワシボン", "nameEn": "Rufflet",
         "color": "白",
@@ -8950,7 +9753,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ", "がんせきふうじ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "628":               {"dex":  628,"name": "ウォーグル", "nameEn": "Braviary",
         "color": "赤",
@@ -8961,7 +9765,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ブレイブバード", "そらをとぶ", "いわなだれ", "ねっぷう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "628-hisuian":       {"dex":  628,"name": "ウォーグル(ヒスイ)", "nameEn": "Braviary (Hisuian)",
         "color": "白",
@@ -8972,7 +9777,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "そらをとぶ", "あやしいかぜ", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "629":               {"dex":  629,"name": "バルチャイ", "nameEn": "Vullaby",
         "color": "茶",
@@ -8983,7 +9789,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "あくのはどう", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "630":               {"dex":  630,"name": "バルジーナ", "nameEn": "Mandibuzz",
         "color": "茶",
@@ -8994,7 +9801,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "シャドーボール", "あくのはどう", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "631":               {"dex":  631,"name": "クイタラン", "nameEn": "Heatmor",
         "color": "赤",
@@ -9005,7 +9813,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "かえんほうしゃ", "かみなりパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "632":               {"dex":  632,"name": "アイアント", "nameEn": "Durant",
         "color": "灰",
@@ -9016,7 +9825,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "シザークロス", "アイアンヘッド"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "633":               {"dex":  633,"name": "モノズ", "nameEn": "Deino",
         "color": "青",
@@ -9027,7 +9837,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "りゅうのはどう", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "634":               {"dex":  634,"name": "ジヘッド", "nameEn": "Zweilous",
         "color": "青",
@@ -9038,7 +9849,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "りゅうのはどう", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "635":               {"dex":  635,"name": "サザンドラ", "nameEn": "Hydreigon",
         "color": "青",
@@ -9049,7 +9861,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "ラスターカノン", "りゅうのはどう", "あくのはどう"],
         "LegacyMove2": ["ぶんまわす", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "636":               {"dex":  636,"name": "メラルバ", "nameEn": "Larvesta",
         "color": "白",
@@ -9060,7 +9873,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "ニトロチャージ", "かえんぐるま"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "637":               {"dex":  637,"name": "ウルガモス", "nameEn": "Volcarona",
         "color": "白",
@@ -9071,7 +9885,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "むしのさざめき", "オーバーヒート", "ソーラービーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Unova"]
     },
     "638":               {"dex":  638,"name": "コバルオン", "nameEn": "Cobalion",
         "color": "青",
@@ -9082,7 +9897,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ストーンエッジ", "アイアンヘッド"],
         "LegacyMove2": ["せいなるつるぎ"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "639":               {"dex":  639,"name": "テラキオン", "nameEn": "Terrakion",
         "color": "灰",
@@ -9093,7 +9909,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "じしん", "いわなだれ"],
         "LegacyMove2": ["せいなるつるぎ"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "640":               {"dex":  640,"name": "ビリジオン", "nameEn": "Virizion",
         "color": "緑",
@@ -9104,7 +9921,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ストーンエッジ", "リーフブレード"],
         "LegacyMove2": ["せいなるつるぎ"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "641-incarnate":     {"dex":  641,"name": "トルネロス(けしん)", "nameEn": "Tornadus (Incarnate)",
         "color": "緑",
@@ -9115,7 +9933,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ぼうふう", "くさむすび", "あくのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"/*, "こがらしあらし"*/],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "641-therian":       {"dex":  641,"name": "トルネロス(れいじゅう)", "nameEn": "Tornadus (Therian)",
         "color": "緑",
@@ -9126,7 +9945,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ぼうふう", "ねっぷう", "サイコキネシス"],
         "LegacyMove2": ["こがらしあらし"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "642-incarnate":     {"dex":  642,"name": "ボルトロス(けしん)", "nameEn": "Thundurus (Incarnate)",
         "color": "青",
@@ -9137,7 +9957,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "かみなり", "かみなりパンチ", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"/*, "かみなりあらし"*/],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "642-therian":       {"dex":  642,"name": "ボルトロス(れいじゅう)", "nameEn": "Thundurus (Therian)",
         "color": "青",
@@ -9148,7 +9969,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ヘドロウェーブ", "かみなり", "10まんボルト"],
         "LegacyMove2": ["かみなりあらし"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "643":               {"dex":  643,"name": "レシラム", "nameEn": "Reshiram",
         "color": "白",
@@ -9159,7 +9981,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "オーバーヒート", "りゅうせいぐん", "かみくだく"],
         "LegacyMove2": ["クロスフレイム", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "644":               {"dex":  644,"name": "ゼクロム", "nameEn": "Zekrom",
         "color": "黒",
@@ -9170,7 +9993,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "ワイルドボルト", "げきりん", "かみくだく"],
         "LegacyMove2": ["クロスサンダー", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "645-incarnate":     {"dex":  645,"name": "ランドロス(けしん)", "nameEn": "Landorus (Incarnate)",
         "color": "茶",
@@ -9181,7 +10005,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "だいちのちから", "いわなだれ", "げきりん"],
         "LegacyMove2": ["おんがえし", "やつあたり"/*"ねっさのあらし"*/],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "645-therian":       {"dex":  645,"name": "ランドロス(れいじゅう)", "nameEn": "Landorus (Therian)",
         "color": "茶",
@@ -9192,7 +10017,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "じしん", "じならし", "ストーンエッジ"],
         "LegacyMove2": ["ねっさのあらし"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "646":               {"dex":  646,"name": "キュレム", "nameEn": "Kyurem",
         "color": "灰",
@@ -9203,7 +10029,8 @@ const POKEMON_DATA = {
         "move2": ["ふぶき", "ドラゴンクロー", "りゅうせいぐん"],
         "LegacyMove2": ["こごえるせかい"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "646-white":         {"dex":  646,"name": "ホワイトキュレム", "nameEn": "Kyurem (White)",
         "color": "灰",
@@ -9214,7 +10041,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "げんしのちから", "クロスフレイム", "ふぶき", "りゅうのはどう"],
         "LegacyMove2": ["コールドフレア"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "646-black":         {"dex":  646,"name": "ブラックキュレム", "nameEn": "Kyurem (Black)",
         "color": "灰",
@@ -9225,7 +10053,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "アイアンヘッド", "クロスサンダー", "ふぶき", "げきりん"],
         "LegacyMove2": ["フリーズボルト"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Unova"]
     },
     "647-ordinary":      {"dex":  647,"name": "ケルディオ(いつも)", "nameEn": "Keldeo (Ordinary)",
         "color": "黄",
@@ -9236,7 +10065,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "せいなるつるぎ", "シザークロス", "アクアジェット", "ハイドロポンプ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "647-resolute":      {"dex":  647,"name": "ケルディオ(かくご)", "nameEn": "Keldeo (Resolute)",
         "color": "黄",
@@ -9247,7 +10077,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "せいなるつるぎ", "シザークロス", "アクアジェット", "ハイドロポンプ"],
         "LegacyMove2": ["しんぴのつるぎ"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "648-aria":          {"dex":  648,"name": "メロエッタ(ボイス)", "nameEn": "Meloetta (Aria)",
         "color": "白",
@@ -9258,7 +10089,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "10まんボルト", "サイコショック", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "648-pirouette":     {"dex":  648,"name": "メロエッタ(ステップ)", "nameEn": "Meloetta (Pirouette)",
         "color": "白",
@@ -9269,7 +10101,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "649":               {"dex":  649,"name": "ゲノセクト", "nameEn": "Genesect",
         "color": "紫",
@@ -9280,7 +10113,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "シザークロス", "マグネットボム"],
         "LegacyMove2": ["テクノバスター(普)"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "649-shock":         {"dex":  649,"name": "ゲノセクト(イナズマ)", "nameEn": "Genesect (Shock)",
         "color": "紫",
@@ -9291,7 +10125,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "マグネットボム", "でんじほう"],
         "LegacyMove2": ["テクノバスター(電)"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "649-burn":          {"dex":  649,"name": "ゲノセクト(ブレイズ)", "nameEn": "Genesect (Burn)",
         "color": "紫",
@@ -9302,7 +10137,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "マグネットボム", "かえんほうしゃ"],
         "LegacyMove2": ["テクノバスター(炎)"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "649-chill":         {"dex":  649,"name": "ゲノセクト(フリーズ)", "nameEn": "Genesect (Chill)",
         "color": "紫",
@@ -9313,7 +10149,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "マグネットボム", "れいとうビーム"],
         "LegacyMove2": ["テクノバスター(氷)"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "649-douse":         {"dex":  649,"name": "ゲノセクト(アクア)", "nameEn": "Genesect (Douse)",
         "color": "紫",
@@ -9324,7 +10161,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "シザークロス", "マグネットボム"],
         "LegacyMove2": ["テクノバスター(水)"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unova"]
     },
     "650":               {"dex":  650,"name": "ハリマロン", "nameEn": "Chespin",
         "color": "緑",
@@ -9335,7 +10173,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ジャイロボール", "タネばくだん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "651":               {"dex":  651,"name": "ハリボーグ", "nameEn": "Quilladin",
         "color": "緑",
@@ -9346,7 +10185,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ジャイロボール", "エナジーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "652":               {"dex":  652,"name": "ブリガロン", "nameEn": "Chesnaught",
         "color": "緑",
@@ -9357,7 +10197,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "ジャイロボール", "エナジーボール", "ソーラービーム", "かみなりパンチ"],
         "LegacyMove2": ["ハードプラント", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "652-mega":          {"dex":  652,"name": "メガブリガロン", "nameEn": "Mega Chesnaught",
         "color": "白",
@@ -9368,7 +10209,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "ジャイロボール", "エナジーボール", "ソーラービーム", "かみなりパンチ", "タネばくだん+"],
         "LegacyMove2": ["おんがえし", "ハードプラント"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "653":               {"dex":  653,"name": "フォッコ", "nameEn": "Fennekin",
         "color": "赤",
@@ -9379,7 +10221,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "ニトロチャージ", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "654":               {"dex":  654,"name": "テールナー", "nameEn": "Braixen",
         "color": "赤",
@@ -9390,7 +10233,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "ニトロチャージ", "サイコショック"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "655":               {"dex":  655,"name": "マフォクシー", "nameEn": "Delphox",
         "color": "赤",
@@ -9401,7 +10245,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "ニトロチャージ", "だいもんじ", "マジカルフレイム", "サイコキネシス", "サイコショック"],
         "LegacyMove2": ["ブラストバーン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "655-mega":          {"dex":  655,"name": "メガマフォクシー", "nameEn": "Mega Delphox",
         "color": "赤",
@@ -9412,7 +10257,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "ニトロチャージ", "だいもんじ", "マジカルフレイム", "サイコキネシス", "サイコショック", "マジカルフレイム+"],
         "LegacyMove2": ["ブラストバーン", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "656":               {"dex":  656,"name": "ケロマツ", "nameEn": "Froakie",
         "color": "青",
@@ -9423,7 +10269,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "みずのはどう", "なみのり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "657":               {"dex":  657,"name": "ゲコガシラ", "nameEn": "Frogadier",
         "color": "青",
@@ -9434,7 +10281,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "みずのはどう", "なみのり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "658":               {"dex":  658,"name": "ゲッコウガ", "nameEn": "Greninja",
         "color": "青",
@@ -9445,7 +10293,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "なみのり", "ハイドロポンプ", "つじぎり", "ぶんまわす"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "658-mega":          {"dex":  658,"name": "メガゲッコウガ", "nameEn": "Mega Greninja",
         "color": "黒",
@@ -9456,7 +10305,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "なみのり", "ハイドロポンプ", "つじぎり", "ぶんまわす", "なみのり+"],
         "LegacyMove2": ["ハイドロカノン", "おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "659":               {"dex":  659,"name": "ホルビー", "nameEn": "Bunnelby",
         "color": "茶",
@@ -9467,7 +10317,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "じならし", "じしん"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "660":               {"dex":  660,"name": "ホルード", "nameEn": "Diggersby",
         "color": "茶",
@@ -9478,7 +10329,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "あなをほる", "じしん", "ねっさのだいち", "ほのおのパンチ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "661":               {"dex":  661,"name": "ヤヤコマ", "nameEn": "Fletchling",
         "color": "赤",
@@ -9489,7 +10341,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "つばめがえし", "そらをとぶ", "ねっぷう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "662":               {"dex":  662,"name": "ヒノヤコマ", "nameEn": "Fletchinder",
         "color": "赤",
@@ -9500,7 +10353,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "そらをとぶ", "ねっぷう", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "663":               {"dex":  663,"name": "ファイアロー", "nameEn": "Talonflame",
         "color": "赤",
@@ -9511,7 +10365,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "ぼうふう", "そらをとぶ", "だいもんじ", "ニトロチャージ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "664":               {"dex":  664,"name": "コフキムシ", "nameEn": "Scatterbug",
         "color": "黒",
@@ -9522,7 +10377,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "665":               {"dex":  665,"name": "コフーライ", "nameEn": "Spewpa",
         "color": "黒",
@@ -9533,7 +10389,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Icy":               {"dex":  666,"name": "ビビヨン(ひょうせつ)", "nameEn": "Vivillon (Icy Snow)",
         "color": "白",
@@ -9544,7 +10401,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Polar":               {"dex":  666,"name": "ビビヨン(ゆきぐに)", "nameEn": "Vivillon (Polar)",
         "color": "青",
@@ -9555,7 +10413,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Tundra":               {"dex":  666,"name": "ビビヨン(せつげん)", "nameEn": "Vivillon (Tundra)",
         "color": "青",
@@ -9566,7 +10425,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Continental":               {"dex":  666,"name": "ビビヨン(たいりく)", "nameEn": "Vivillon (Continental)",
         "color": "黄",
@@ -9577,7 +10437,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Garden":               {"dex":  666,"name": "ビビヨン(ていえん)", "nameEn": "Vivillon (Garden)",
         "color": "緑",
@@ -9588,7 +10449,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Elegant":               {"dex":  666,"name": "ビビヨン(みやび)", "nameEn": "Vivillon (Elegant)",
         "color": "紫",
@@ -9599,7 +10461,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Meadow":               {"dex":  666,"name": "ビビヨン(はなぞの)", "nameEn": "Vivillon (Meadow)",
         "color": "桃",
@@ -9610,7 +10473,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Modern":               {"dex":  666,"name": "ビビヨン(モダン)", "nameEn": "Vivillon (Modern)",
         "color": "赤",
@@ -9621,7 +10485,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Marine":               {"dex":  666,"name": "ビビヨン(マリン)", "nameEn": "Vivillon (Marine)",
         "color": "青",
@@ -9632,7 +10497,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Archipelago":               {"dex":  666,"name": "ビビヨン(ぐんとう)", "nameEn": "Vivillon (Archipelago)",
         "color": "茶",
@@ -9643,7 +10509,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Plains":               {"dex":  666,"name": "ビビヨン(こうや)", "nameEn": "Vivillon (High Plains)",
         "color": "茶",
@@ -9654,7 +10521,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Sandstorm":               {"dex":  666,"name": "ビビヨン(さじん)", "nameEn": "Vivillon (Sandstorm)",
         "color": "茶",
@@ -9665,7 +10533,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-River":               {"dex":  666,"name": "ビビヨン(たいが)", "nameEn": "Vivillon (River)",
         "color": "茶",
@@ -9676,7 +10545,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Monsoon":               {"dex":  666,"name": "ビビヨン(スコール)", "nameEn": "Vivillon (Monsoon)",
         "color": "灰",
@@ -9687,7 +10557,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Savanna":               {"dex":  666,"name": "ビビヨン(サバンナ)", "nameEn": "Vivillon (Savanna)",
         "color": "緑",
@@ -9698,7 +10569,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Sun":               {"dex":  666,"name": "ビビヨン(たいよう)", "nameEn": "Vivillon (Sun)",
         "color": "赤",
@@ -9709,7 +10581,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Ocean":               {"dex":  666,"name": "ビビヨン(オーシャン)", "nameEn": "Vivillon (Ocean)",
         "color": "赤",
@@ -9720,7 +10593,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Jungle":               {"dex":  666,"name": "ビビヨン(ジャングル)", "nameEn": "Vivillon (Jungle)",
         "color": "緑",
@@ -9731,7 +10605,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Fancy":               {"dex":  666,"name": "ビビヨン(ファンシー)", "nameEn": "Vivillon (Fancy)",
         "color": "桃",
@@ -9742,7 +10617,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "666-Ball":               {"dex":  666,"name": "ビビヨン(ボール)", "nameEn": "Vivillon (Poké Ball)",
         "color": "赤",
@@ -9753,7 +10629,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ぼうふう", "むしのさざめき", "エナジーボール"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "667":               {"dex":  667,"name": "シシコ", "nameEn": "Litleo",
         "color": "茶",
@@ -9764,7 +10641,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ニトロチャージ", "かえんほうしゃ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "668":               {"dex":  668,"name": "カエンジシ", "nameEn": "Pyroar",
         "color": "茶",
@@ -9775,7 +10653,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ニトロチャージ", "オーバーヒート", "ソーラービーム", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "668-mega":          {"dex":  668,"name": "メガカエンジシ", "nameEn": "Mega Pyroar",
         "color": "茶",
@@ -9786,7 +10665,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "ニトロチャージ", "オーバーヒート", "ソーラービーム", "あくのはどう"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "669":               {"dex":  669,"name": "フラベベ", "nameEn": "Flabébé",
         "color": "白",
@@ -9797,7 +10677,8 @@ const POKEMON_DATA = {
         "move2": ["はなふぶき", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "670":               {"dex":  670,"name": "フラエッテ", "nameEn": "Floette",
         "color": "白",
@@ -9808,7 +10689,8 @@ const POKEMON_DATA = {
         "move2": ["はなふぶき", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "670-eternal":       {"dex":  670,"name": "フラエッテ(えいえん)", "nameEn": "Floette (Eternal)",
         "color": "白",
@@ -9819,7 +10701,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "670-mega":          {"dex":  670,"name": "メガフラエッテ", "nameEn": "Mega Floette",
         "color": "白",
@@ -9830,7 +10713,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "671":               {"dex":  671,"name": "フラージェス", "nameEn": "Florges",
         "color": "白",
@@ -9841,7 +10725,8 @@ const POKEMON_DATA = {
         "move2": ["はなふぶき", "くさわけ", "サイコキネシス", "ムーンフォース", "チャームボイス"],
         "LegacyMove2": ["ひやみず"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "672":               {"dex":  672,"name": "メェークル", "nameEn": "Skiddo",
         "color": "茶",
@@ -9852,7 +10737,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "673":               {"dex":  673,"name": "ゴーゴート", "nameEn": "Gogoat",
         "color": "茶",
@@ -9863,7 +10749,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "いわなだれ", "リーフブレード", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "674":               {"dex":  674,"name": "ヤンチャム", "nameEn": "Pancham",
         "color": "白",
@@ -9874,7 +10761,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ローキック", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "675":               {"dex":  675,"name": "ゴロンダ", "nameEn": "Pangoro",
         "color": "白",
@@ -9885,7 +10773,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "アイアンヘッド", "いわなだれ", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "676":               {"dex":  676,"name": "トリミアン", "nameEn": "Furfrou",
         "color": "白",
@@ -9896,7 +10785,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "くさむすび", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "677":               {"dex":  677,"name": "ニャスパー", "nameEn": "Espurr",
         "color": "灰",
@@ -9907,7 +10797,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "サイコショック", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "678-male":          {"dex":  678,"name": "ニャオニクス(オス)", "nameEn": "Meowstic (Male)",
         "color": "青",
@@ -9918,7 +10809,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "10まんボルト", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "678-female":        {"dex":  678,"name": "ニャオニクス(メス)", "nameEn": "Meowstic (Female)",
         "color": "白",
@@ -9929,7 +10821,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "エナジーボール", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "678-mega-male":     {"dex":  678,"name": "メガニャオニクス(オス)", "nameEn": "Mega Meowstic (Male)",
         "color": "白",
@@ -9940,7 +10833,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "10まんボルト", "サイコキネシス"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "678-mega-female":   {"dex":  678,"name": "メガニャオニクス(メス)", "nameEn": "Mega Meowstic (Female)",
         "color": "白",
@@ -9951,7 +10845,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "エナジーボール", "サイコキネシス"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "679":               {"dex":  679,"name": "ヒトツキ", "nameEn": "Honedge",
         "color": "茶",
@@ -9962,7 +10857,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド", "ジャイロボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "680":               {"dex":  680,"name": "ニダンギル", "nameEn": "Doublade",
         "color": "茶",
@@ -9973,7 +10869,8 @@ const POKEMON_DATA = {
         "move2": ["せいなるつるぎ", "ジャイロボール", "アイアンヘッド"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "681-shield":        {"dex":  681,"name": "ギルガルド(シールド)", "nameEn": "Aegislash (Shield)",
         "color": "茶",
@@ -9984,7 +10881,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ジャイロボール", "ラスターカノン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "681-blade":         {"dex":  681,"name": "ギルガルド(ブレード)", "nameEn": "Aegislash (Blade)",
         "color": "茶",
@@ -9995,7 +10893,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ジャイロボール", "ラスターカノン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "682":               {"dex":  682,"name": "シュシュプ", "nameEn": "Spritzee",
         "color": "桃",
@@ -10006,7 +10905,8 @@ const POKEMON_DATA = {
         "move2": ["10まんボルト", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "683":               {"dex":  683,"name": "フレフワン", "nameEn": "Aromatisse",
         "color": "桃",
@@ -10017,7 +10917,8 @@ const POKEMON_DATA = {
         "move2": ["10まんボルト", "サイコキネシス", "サイコショック", "ムーンフォース", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "684":               {"dex":  684,"name": "ペロッパフ", "nameEn": "Swirlix",
         "color": "白",
@@ -10028,7 +10929,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "685":               {"dex":  685,"name": "ペロリーム", "nameEn": "Slurpuff",
         "color": "白",
@@ -10039,7 +10941,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "エナジーボール", "じゃれつく", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "686":               {"dex":  686,"name": "マーイーカ", "nameEn": "Inkay",
         "color": "青",
@@ -10050,7 +10953,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "つじぎり"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "687":               {"dex":  687,"name": "カラマネロ", "nameEn": "Malamar",
         "color": "青",
@@ -10061,7 +10965,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ばかぢから", "サイケこうせん", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "687-mega":          {"dex":  687,"name": "メガカラマネロ", "nameEn": "Mega Malamar",
         "color": "青",
@@ -10072,7 +10977,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ばかぢから", "サイケこうせん", "イカサマ", "サイケこうせん+"],
         "LegacyMove2": ["おんがえし"],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "688":               {"dex":  688,"name": "カメテテ", "nameEn": "Binacle",
         "color": "茶",
@@ -10083,7 +10989,8 @@ const POKEMON_DATA = {
         "move2": ["クロスチョップ", "あなをほる", "げんしのちから"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "689":               {"dex":  689,"name": "ガメノデス", "nameEn": "Barbaracle",
         "color": "茶",
@@ -10094,7 +11001,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "クロスチョップ", "ストーンエッジ", "シェルブレード", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "689-mega":          {"dex":  689,"name": "メガガメノデス", "nameEn": "Mega Barbaracle",
         "color": "茶",
@@ -10105,7 +11013,8 @@ const POKEMON_DATA = {
         "move2": ["ロケットずつき", "クロスチョップ", "ストーンエッジ", "シェルブレード", "くさむすび"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "690":               {"dex":  690,"name": "クズモー", "nameEn": "Skrelp",
         "color": "茶",
@@ -10116,7 +11025,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "アクアテール", "みずのはどう", "たつまき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "691":               {"dex":  691,"name": "ドラミドロ", "nameEn": "Dragalge",
         "color": "茶",
@@ -10127,7 +11037,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ダストシュート", "ヘドロばくだん", "ハイドロポンプ", "アクアテール", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "691-mega":          {"dex":  691,"name": "メガドラミドロ", "nameEn": "Mega Dragalge",
         "color": "茶",
@@ -10138,7 +11049,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ダストシュート", "ヘドロばくだん", "ハイドロポンプ", "アクアテール", "げきりん"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "692":               {"dex":  692,"name": "ウデッポウ", "nameEn": "Clauncher",
         "color": "青",
@@ -10149,7 +11061,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "クラブハンマー", "アクアジェット"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "693":               {"dex":  693,"name": "ブロスター", "nameEn": "Clawitzer",
         "color": "青",
@@ -10160,7 +11073,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "クラブハンマー", "れいとうビーム", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "694":               {"dex":  694,"name": "エリキテル", "nameEn": "Helioptile",
         "color": "黄",
@@ -10171,7 +11085,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "パラボラチャージ", "10まんボルト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "695":               {"dex":  695,"name": "エレザード", "nameEn": "Heliolisk",
         "color": "黄",
@@ -10182,7 +11097,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "くさむすび", "パラボラチャージ", "10まんボルト", "ワイドブレイカー"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "696":               {"dex":  696,"name": "チゴラス", "nameEn": "Tyrunt",
         "color": "茶",
@@ -10193,7 +11109,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "げんしのちから", "がんせきふうじ", "サイコファング", "ドラゴンクロー"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "697":               {"dex":  697,"name": "ガチゴラス", "nameEn": "Tyrantrum",
         "color": "赤",
@@ -10204,7 +11121,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "ストーンエッジ", "メテオビーム", "がんせきふうじ", "げきりん", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "698":               {"dex":  698,"name": "アマルス", "nameEn": "Amaura",
         "color": "青",
@@ -10215,7 +11133,8 @@ const POKEMON_DATA = {
         "move2": ["げんしのちから", "10まんボルト", "ウェザーボール(氷)", "オーロラビーム"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "699":               {"dex":  699,"name": "アマルルガ", "nameEn": "Aurorus",
         "color": "青",
@@ -10226,7 +11145,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "げんしのちから", "メテオビーム", "10まんボルト", "ウェザーボール(氷)", "ふぶき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "700":               {"dex":  700,"name": "ニンフィア", "nameEn": "Sylveon",
         "color": "桃",
@@ -10237,7 +11157,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ムーンフォース", "マジカルシャイン", "ドレインキッス"],
         "LegacyMove2": ["とっておき", "サイコショック"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "701":               {"dex":  701,"name": "ルチャブル", "nameEn": "Hawlucha",
         "color": "緑",
@@ -10248,7 +11169,8 @@ const POKEMON_DATA = {
         "move2": ["フライングプレス", "グロウパンチ", "つばめがえし", "シザークロス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "701-mega":          {"dex":  701,"name": "メガルチャブル", "nameEn": "Mega Hawlucha",
         "color": "黄",
@@ -10259,7 +11181,8 @@ const POKEMON_DATA = {
         "move2": ["フライングプレス", "グロウパンチ", "つばめがえし", "シザークロス"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Kalos"]
     },
     "702":               {"dex":  702,"name": "デデンネ", "nameEn": "Dedenne",
         "color": "黄",
@@ -10270,7 +11193,8 @@ const POKEMON_DATA = {
         "move2": ["ほうでん", "パラボラチャージ", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "703":               {"dex":  703,"name": "メレシー", "nameEn": "Carbink",
         "color": "灰",
@@ -10281,7 +11205,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "パワージェム", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "704":               {"dex":  704,"name": "ヌメラ", "nameEn": "Goomy",
         "color": "紫",
@@ -10292,7 +11217,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "だくりゅう", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "705":               {"dex":  705,"name": "ヌメイル", "nameEn": "Sliggoo",
         "color": "紫",
@@ -10303,7 +11229,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ヘドロウェーブ", "だくりゅう", "みずのはどう", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "705-hisuian":       {"dex":  705,"name": "ヌメイル(ヒスイ)", "nameEn": "Sliggoo (Hisuian)",
         "color": "紫",
@@ -10314,7 +11241,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "ヘビーボンバー", "みずのはどう", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "706":               {"dex":  706,"name": "ヌメルゴン", "nameEn": "Goodra",
         "color": "紫",
@@ -10325,7 +11253,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "だくりゅう", "アクアテール", "パワーウィップ", "りゅうせいぐん"],
         "LegacyMove2": ["かみなりパンチ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "706-hisuian":       {"dex":  706,"name": "ヌメルゴン(ヒスイ)", "nameEn": "Goodra (Hisuian)",
         "color": "紫",
@@ -10336,7 +11265,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "ヘビーボンバー", "ハイドロポンプ", "りゅうせいぐん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "707":               {"dex":  707,"name": "クレッフィ", "nameEn": "Klefki",
         "color": "灰",
@@ -10347,7 +11277,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "イカサマ", "じゃれつく", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "708":               {"dex":  708,"name": "ボクレー", "nameEn": "Phantump",
         "color": "茶",
@@ -10358,7 +11289,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "タネばくだん", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "709":               {"dex":  709,"name": "オーロット", "nameEn": "Trevenant",
         "color": "茶",
@@ -10369,7 +11301,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "タネばくだん", "イカサマ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "710-medium":        {"dex":  710,"name": "バケッチャ(ちゅうだましゅ)", "nameEn": "Pumpkaboo (Average)",
         "color": "茶",
@@ -10380,7 +11313,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "くさむすび", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "710-small":         {"dex":  710,"name": "バケッチャ(こだましゅ)", "nameEn": "Pumpkaboo (Small)",
         "color": "茶",
@@ -10391,7 +11325,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "くさむすび", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "710-large":         {"dex":  710,"name": "バケッチャ(おおだましゅ)", "nameEn": "Pumpkaboo (Large)",
         "color": "茶",
@@ -10402,7 +11337,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "くさむすび", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "710-jumbo":         {"dex":  711,"name": "バケッチャ(ギガだましゅ)", "nameEn": "Pumpkaboo (Super)",
         "color": "茶",
@@ -10413,7 +11349,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "くさむすび", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "711-medium":        {"dex":  711,"name": "パンプジン(ちゅうだましゅ)", "nameEn": "Gourgeist (Average)",
         "color": "茶",
@@ -10424,7 +11361,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ポルターガイスト", "だいもんじ", "タネばくだん", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "711-small":         {"dex":  711,"name": "パンプジン(こだましゅ)", "nameEn": "Gourgeist (Small)",
         "color": "茶",
@@ -10435,7 +11373,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ポルターガイスト", "だいもんじ", "タネばくだん", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "711-large":         {"dex":  711,"name": "パンプジン(おおだましゅ)", "nameEn": "Gourgeist (Large)",
         "color": "茶",
@@ -10446,7 +11385,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ポルターガイスト", "だいもんじ", "タネばくだん", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "711-jumbo":         {"dex":  712,"name": "パンプジン(ギガだましゅ)", "nameEn": "Gourgeist (Super)",
         "color": "茶",
@@ -10457,7 +11397,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ポルターガイスト", "だいもんじ", "タネばくだん", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "712":               {"dex":  713,"name": "カチコール", "nameEn": "Bergmite",
         "color": "青",
@@ -10468,7 +11409,8 @@ const POKEMON_DATA = {
         "move2": ["ミラーコート", "こごえるかぜ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "713":               {"dex":  713,"name": "クレベース", "nameEn": "Avalugg",
         "color": "青",
@@ -10479,7 +11421,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "じしん", "ひやみず", "ミラーコート", "ゆきなだれ", "こごえるかぜ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "713-hisuian":       {"dex":  714,"name": "クレベース(ヒスイ)", "nameEn": "Avalugg (Hisuian)",
         "color": "青",
@@ -10490,7 +11433,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "ふぶき", "こごえるかぜ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "714":               {"dex":  715,"name": "オンバット", "nameEn": "Noibat",
         "color": "紫",
@@ -10501,7 +11445,8 @@ const POKEMON_DATA = {
         "move2": ["エアカッター", "ねっぷう", "りゅうのはどう"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "715":               {"dex":  716,"name": "オンバーン", "nameEn": "Noivern",
         "color": "紫",
@@ -10512,7 +11457,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "ねっぷう", "サイコキネシス", "りゅうせいぐん"],
         "LegacyMove2": ["ばくおんぱ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Kalos"]
     },
     "716":               {"dex":  717,"name": "ゼルネアス", "nameEn": "Xerneas",
         "color": "青",
@@ -10523,7 +11469,8 @@ const POKEMON_DATA = {
         "move2": ["ギガインパクト", "インファイト", "メガホーン", "かみなり", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kalos"]
     },
     "717":               {"dex":  718,"name": "イベルタル", "nameEn": "Yveltal",
         "color": "赤",
@@ -10534,7 +11481,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "きあいだま", "ぼうふう", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": ["デスウイング"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kalos"]
     },
     "718-ten":           {"dex":  718,"name": "ジガルデ(10%)", "nameEn": "Zygarde (10%)",
         "color": "黒",
@@ -10545,7 +11493,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "じならし", "じしん", "げきりん", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kalos"]
     },
     "718-fifty":         {"dex":  718,"name": "ジガルデ(50%)", "nameEn": "Zygarde (50%)",
         "color": "緑",
@@ -10556,7 +11505,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "じならし", "じしん", "げきりん", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kalos"]
     },
     "718-complete":      {"dex":  718,"name": "ジガルデ(パーフェクト)", "nameEn": "Zygarde (Complete)",
         "color": "黒",
@@ -10567,7 +11517,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "じならし", "じしん", "げきりん", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Kalos"]
     },
     "718-mega":          {"dex":  719,"name": "メガジガルデ", "nameEn": "Mega Zygarde",
         "color": "緑",
@@ -10578,7 +11529,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "じならし", "じしん", "げきりん", "かみくだく"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary", "mega"]
+        "category": ["legendary", "mega"],
+        "region": ["Kalos"]
     },
     "719":               {"dex":  719,"name": "ディアンシー", "nameEn": "Diancie",
         "color": "桃",
@@ -10589,7 +11541,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "パワージェム", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Kalos"]
     },
     "719-mega":          {"dex":  719,"name": "メガディアンシー", "nameEn": "Mega Diancie",
         "color": "桃",
@@ -10600,7 +11553,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "パワージェム", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical", "mega"]
+        "category": ["mythical", "mega"],
+        "region": ["Kalos"]
     },
     "720-confined":      {"dex":  720,"name": "フーパ(戒)", "nameEn": "Hoopa (Confined)",
         "color": "紫",
@@ -10611,7 +11565,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイケこうせん", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Kalos"]
     },
     "720-unbound":       {"dex":  720,"name": "フーパ(解)", "nameEn": "Hoopa (Unbound)",
         "color": "紫",
@@ -10622,7 +11577,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Kalos"]
     },
     "721":               {"dex":  721,"name": "ボルケニオン", "nameEn": "Volcanion",
         "color": "茶",
@@ -10633,7 +11589,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "だいちのちから", "オーバーヒート", "ハイドロポンプ", "ねっとう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Kalos"]
     },
     "722":               {"dex":  722,"name": "モクロー", "nameEn": "Rowlet",
         "color": "茶",
@@ -10644,7 +11601,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "723":               {"dex":  723,"name": "フクスロー", "nameEn": "Dartrix",
         "color": "茶",
@@ -10655,7 +11613,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "エナジーボール", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "724":               {"dex":  724,"name": "ジュナイパー", "nameEn": "Decidueye",
         "color": "茶",
@@ -10666,7 +11625,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "かげうち", "かげぬい", "エナジーボール"],
         "LegacyMove2": ["ハードプラント"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "724-hisuian":       {"dex":  724,"name": "ジュナイパー(ヒスイ)", "nameEn": "Decidueye (Hisuian)",
         "color": "茶",
@@ -10677,7 +11637,8 @@ const POKEMON_DATA = {
         "move2": ["はどうだん", "つばめがえし", "ナイトヘッド", "くさわけ", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "725":               {"dex":  725,"name": "ニャビー", "nameEn": "Litten",
         "color": "赤",
@@ -10688,7 +11649,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "ニトロチャージ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "726":               {"dex":  726,"name": "ニャヒート", "nameEn": "Torracat",
         "color": "赤",
@@ -10699,7 +11661,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "ニトロチャージ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "727":               {"dex":  727,"name": "ガオガエン", "nameEn": "Incineroar",
         "color": "赤",
@@ -10710,7 +11673,8 @@ const POKEMON_DATA = {
         "move2": ["ドレインパンチ", "だいもんじ", "ニトロチャージ", "ブレイズキック", "あくのはどう", "DDラリアット", "ぶんまわす"],
         "LegacyMove2": ["ブラストバーン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "728":               {"dex":  728,"name": "アシマリ", "nameEn": "Popplio",
         "color": "青",
@@ -10721,7 +11685,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "みずのはどう", "アクアテール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "729":               {"dex":  729,"name": "オシャマリ", "nameEn": "Brionne",
         "color": "青",
@@ -10732,7 +11697,8 @@ const POKEMON_DATA = {
         "move2": ["アクアジェット", "みずのはどう", "チャームボイス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "730":               {"dex":  730,"name": "アシレーヌ", "nameEn": "Primarina",
         "color": "青",
@@ -10743,7 +11709,8 @@ const POKEMON_DATA = {
         "move2": ["ハイドロポンプ", "うたかたのアリア", "サイコキネシス", "ムーンフォース", "チャームボイス"],
         "LegacyMove2": ["ハイドロカノン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "731":               {"dex":  731,"name": "ツツケラ", "nameEn": "Pikipek",
         "color": "黒",
@@ -10754,7 +11721,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "つばめがえし", "ゴッドバード"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "732":               {"dex":  732,"name": "ケララッパ", "nameEn": "Trumbeak",
         "color": "黒",
@@ -10765,7 +11733,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "ゴッドバード", "ロックブラスト"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "733":               {"dex":  733,"name": "ドデカバシ", "nameEn": "Toucannon",
         "color": "黒",
@@ -10776,7 +11745,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルくちばし", "ロックブラスト", "ラスターカノン"],
         "LegacyMove2": ["くちばしキャノン", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "734":               {"dex":  734,"name": "ヤングース", "nameEn": "Yungoos",
         "color": "茶",
@@ -10787,7 +11757,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "がんせきふうじ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "735":               {"dex":  735,"name": "デカグース", "nameEn": "Gumshoos",
         "color": "茶",
@@ -10798,7 +11769,8 @@ const POKEMON_DATA = {
         "move2": ["ひっさつまえば", "がんせきふうじ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "736":               {"dex":  736,"name": "アゴジムシ", "nameEn": "Grubbin",
         "color": "灰",
@@ -10809,7 +11781,8 @@ const POKEMON_DATA = {
         "move2": ["はさむ", "シザークロス", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "737":               {"dex":  737,"name": "デンヂムシ", "nameEn": "Charjabug",
         "color": "緑",
@@ -10820,7 +11793,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "ほうでん", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "738":               {"dex":  738,"name": "クワガノン", "nameEn": "Vikavolt",
         "color": "青",
@@ -10831,7 +11805,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "シザークロス", "ほうでん", "かみくだく"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "739":               {"dex":  739,"name": "マケンカニ", "nameEn": "Crabrawler",
         "color": "紫",
@@ -10842,7 +11817,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "かわらわり", "クラブハンマー", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "740":               {"dex":  740,"name": "ケケンカニ", "nameEn": "Crabominable",
         "color": "白",
@@ -10853,7 +11829,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "かわらわり", "クラブハンマー", "れいとうパンチ", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "740-mega":          {"dex":  740,"name": "メガケケンカニ", "nameEn": "Mega Crabominable",
         "color": "白",
@@ -10864,7 +11841,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "かわらわり", "クラブハンマー", "れいとうパンチ", "しっぺがえし"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Alola"]
     },
     "741-baile":         {"dex":  741,"name": "オドリドリ(めらめら)", "nameEn": "Oricorio (Baile)",
         "color": "赤",
@@ -10875,7 +11853,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "ぼうふう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "741-pom":           {"dex":  741,"name": "オドリドリ(ぱちぱち)", "nameEn": "Oricorio (Pom-Pom)",
         "color": "黄",
@@ -10886,7 +11865,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "ぼうふう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "741-pau":           {"dex":  741,"name": "オドリドリ(ふらふら)", "nameEn": "Oricorio (Pa'u)",
         "color": "桃",
@@ -10897,7 +11877,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "ぼうふう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "741-sensu":         {"dex":  741,"name": "オドリドリ(まいまい)", "nameEn": "Oricorio (Sensu)",
         "color": "紫",
@@ -10908,7 +11889,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "エアカッター", "ぼうふう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "742":               {"dex":  742,"name": "アブリー", "nameEn": "Cutiefly",
         "color": "黄",
@@ -10919,7 +11901,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "743":               {"dex":  743,"name": "アブリボン", "nameEn": "Ribombee",
         "color": "黄",
@@ -10930,7 +11913,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "マジカルシャイン", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "744":               {"dex":  744,"name": "イワンコ", "nameEn": "Rockruff",
         "color": "茶",
@@ -10941,7 +11925,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "がんせきふうじ", "くさわけ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "745-midday":        {"dex":  745,"name": "ルガルガン(まひる)", "nameEn": "Lycanroc (Midday)",
         "color": "茶",
@@ -10952,7 +11937,8 @@ const POKEMON_DATA = {
         "move2": ["ドリルライナー", "ストーンエッジ", "くさわけ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "745-midnight":      {"dex":  745,"name": "ルガルガン(まよなか)", "nameEn": "Lycanroc (Midnight)",
         "color": "赤",
@@ -10963,7 +11949,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "くさわけ", "サイコファング", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "745-dusk":          {"dex":  745,"name": "ルガルガン(たそがれ)", "nameEn": "Lycanroc (Dusk)",
         "color": "茶",
@@ -10974,7 +11961,8 @@ const POKEMON_DATA = {
         "move2": ["ストーンエッジ", "アイアンヘッド", "くさわけ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "746-solo":          {"dex":  746,"name": "ヨワシ(たんどくのすがた)", "nameEn": "Wishiwashi (Solo)",
         "color": "青",
@@ -10985,7 +11973,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "746-school":        {"dex":  746,"name": "ヨワシ(むれたすがた)", "nameEn": "Wishiwashi (School)",
         "color": "青",
@@ -10996,7 +11985,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "747":               {"dex":  747,"name": "ヒドイデ", "nameEn": "Mareanie",
         "color": "青",
@@ -11007,7 +11997,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "ヘドロウェーブ", "しおみず"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "748":               {"dex":  748,"name": "ドヒドイデ", "nameEn": "Toxapex",
         "color": "青",
@@ -11018,7 +12009,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "ヘドロウェーブ", "しおみず"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "749":               {"dex":  749,"name": "ドロバンコ", "nameEn": "Mudbray",
         "color": "茶",
@@ -11029,7 +12021,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "じならし", "じしん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "750":               {"dex":  750,"name": "バンバドロ", "nameEn": "Mudsdale",
         "color": "茶",
@@ -11040,7 +12033,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "じならし", "じしん", "ヘビーボンバー"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "751":               {"dex":  751,"name": "シズクモ", "nameEn": "Dewpider",
         "color": "緑",
@@ -11051,7 +12045,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "バブルこうせん", "ミラーコート"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "752":               {"dex":  752,"name": "オニシズクモ", "nameEn": "Araquanid",
         "color": "緑",
@@ -11062,7 +12057,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "バブルこうせん", "みずのはどう", "ミラーコート"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "753":               {"dex":  753,"name": "カリキリ", "nameEn": "Fomantis",
         "color": "桃",
@@ -11073,7 +12069,8 @@ const POKEMON_DATA = {
         "move2": ["リーフブレード", "エナジーボール", "くさむすび", "くさわけ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "754":               {"dex":  754,"name": "ラランテス", "nameEn": "Lurantis",
         "color": "桃",
@@ -11084,7 +12081,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "シザークロス", "リーフブレード", "リーフストーム", "くさわけ"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "755":               {"dex":  755,"name": "ネマシュ", "nameEn": "Morelull",
         "color": "紫",
@@ -11095,7 +12093,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "マジカルシャイン"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "756":               {"dex":  756,"name": "マシェード", "nameEn": "Shiinotic",
         "color": "紫",
@@ -11106,7 +12105,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "タネばくだん", "ムーンフォース"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "757":               {"dex":  757,"name": "ヤトウモリ", "nameEn": "Salandit",
         "color": "黒",
@@ -11117,7 +12117,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "かえんほうしゃ", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "758":               {"dex":  758,"name": "エンニュート", "nameEn": "Salazzle",
         "color": "黒",
@@ -11128,7 +12129,8 @@ const POKEMON_DATA = {
         "move2": ["どくどくのキバ", "ヘドロウェーブ", "だいもんじ", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "759":               {"dex":  759,"name": "ヌイコグマ", "nameEn": "Stufful",
         "color": "桃",
@@ -11139,7 +12141,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "かわらわり", "ばかぢから"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "760":               {"dex":  760,"name": "キテルグマ", "nameEn": "Bewear",
         "color": "桃",
@@ -11150,7 +12153,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "ばかぢから", "しっぺがえし"],
         "LegacyMove2": ["ドレインパンチ", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "761":               {"dex":  761,"name": "アマカジ", "nameEn": "Bounsweet",
         "color": "紫",
@@ -11161,7 +12165,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "762":               {"dex":  762,"name": "アママイコ", "nameEn": "Steenee",
         "color": "紫",
@@ -11172,7 +12177,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび", "トリプルアクセル", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "763":               {"dex":  763,"name": "アマージョ", "nameEn": "Tsareena",
         "color": "紫",
@@ -11183,7 +12189,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "エナジーボール", "くさむすび", "トリプルアクセル", "ドレインキッス"],
         "LegacyMove2": ["とびひざげり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "764":               {"dex":  764,"name": "キュワワー", "nameEn": "Comfey",
         "color": "緑",
@@ -11194,7 +12201,8 @@ const POKEMON_DATA = {
         "move2": ["はなふぶき", "くさむすび", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "765":               {"dex":  765,"name": "ヤレユータン", "nameEn": "Oranguru",
         "color": "白",
@@ -11205,7 +12213,8 @@ const POKEMON_DATA = {
         "move2": ["くさわけ", "サイコキネシス", "みらいよち", "イカサマ", "ぶんまわす"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "766":               {"dex":  766,"name": "ナゲツケサル", "nameEn": "Passimian",
         "color": "白",
@@ -11216,7 +12225,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "インファイト", "ばかぢから", "ドレインパンチ", "ぶんまわす"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "767":               {"dex":  767,"name": "コソクムシ", "nameEn": "Wimpod",
         "color": "灰",
@@ -11227,7 +12237,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "768":               {"dex":  768,"name": "グソクムシャ", "nameEn": "Golisopod",
         "color": "灰",
@@ -11238,7 +12249,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "シザークロス", "アクアジェット", "アクアブレイク", "シェルブレード"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "768-mega":          {"dex":  768,"name": "メガグソクムシャ", "nameEn": "Mega Golisopod",
         "color": "灰",
@@ -11249,7 +12261,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "シザークロス", "アクアジェット", "アクアブレイク", "シェルブレード"],
         "LegacyMove2": ["おんがえし"],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Alola"]
     },
     "769":               {"dex":  769,"name": "スナバァ", "nameEn": "Sandygast",
         "color": "茶",
@@ -11260,7 +12273,8 @@ const POKEMON_DATA = {
         "move2": ["すなじごく", "だいちのちから", "ねっさのだいち", "シャドーボール"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "770":               {"dex":  770,"name": "シロデスナ", "nameEn": "Palossand",
         "color": "茶",
@@ -11271,7 +12285,8 @@ const POKEMON_DATA = {
         "move2": ["すなじごく", "だいちのちから", "ねっさのだいち", "シャドーボール", "ひやみず"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "771":               {"dex":  771,"name": "ナマコブシ", "nameEn": "Pyukumuku",
         "color": "黒",
@@ -11282,7 +12297,8 @@ const POKEMON_DATA = {
         "move2": ["ミラーコート"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "772":               {"dex":  772,"name": "タイプ:ヌル", "nameEn": "Type: Null",
         "color": "灰",
@@ -11293,7 +12309,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-normal":        {"dex":  773,"name": "シルヴァディ(ノーマル)", "nameEn": "Silvally (Normal)",
         "color": "灰",
@@ -11304,7 +12321,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(普)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-fire":          {"dex":  773,"name": "シルヴァディ(ほのお)", "nameEn": "Silvally (Fire)",
         "color": "灰",
@@ -11315,7 +12333,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(普)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-water":         {"dex":  773,"name": "シルヴァディ(みず)", "nameEn": "Silvally (Water)",
         "color": "灰",
@@ -11326,7 +12345,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(普)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-grass":         {"dex":  773,"name": "シルヴァディ(くさ)", "nameEn": "Silvally (Grass)",
         "color": "灰",
@@ -11337,7 +12357,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(草)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-electric":      {"dex":  773,"name": "シルヴァディ(でんき)", "nameEn": "Silvally (Electric)",
         "color": "灰",
@@ -11348,7 +12369,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(電)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-ice":           {"dex":  773,"name": "シルヴァディ(こおり)", "nameEn": "Silvally (Ice)",
         "color": "灰",
@@ -11359,7 +12381,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(氷)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-fighting":      {"dex":  773,"name": "シルヴァディ(かくとう)", "nameEn": "Silvally (Fighting)",
         "color": "灰",
@@ -11370,7 +12393,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(格)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-poison":        {"dex":  773,"name": "シルヴァディ(どく)", "nameEn": "Silvally (Poison)",
         "color": "灰",
@@ -11381,7 +12405,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(毒)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-ground":        {"dex":  773,"name": "シルヴァディ(じめん)", "nameEn": "Silvally (Ground)",
         "color": "灰",
@@ -11392,7 +12417,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(地)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-flying":        {"dex":  773,"name": "シルヴァディ(ひこう)", "nameEn": "Silvally (Flying)",
         "color": "灰",
@@ -11403,7 +12429,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(飛)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-psychic":       {"dex":  773,"name": "シルヴァディ(エスパー)", "nameEn": "Silvally (Psychic)",
         "color": "灰",
@@ -11414,7 +12441,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(超)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-bug":           {"dex":  773,"name": "シルヴァディ(むし)", "nameEn": "Silvally (Bug)",
         "color": "灰",
@@ -11425,7 +12453,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(虫)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-rock":          {"dex":  773,"name": "シルヴァディ(いわ)", "nameEn": "Silvally (Rock)",
         "color": "灰",
@@ -11436,7 +12465,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(岩)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-ghost":         {"dex":  773,"name": "シルヴァディ(ゴースト)", "nameEn": "Silvally (Ghost)",
         "color": "灰",
@@ -11447,7 +12477,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(霊)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-dragon":        {"dex":  773,"name": "シルヴァディ(ドラゴン)", "nameEn": "Silvally (Dragon)",
         "color": "灰",
@@ -11458,7 +12489,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(竜)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-dark":          {"dex":  773,"name": "シルヴァディ(あく)", "nameEn": "Silvally (Dark)",
         "color": "灰",
@@ -11469,7 +12501,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(悪)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-steel":         {"dex":  773,"name": "シルヴァディ(はがね)", "nameEn": "Silvally (Steel)",
         "color": "灰",
@@ -11480,7 +12513,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(鋼)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "773-fairy":         {"dex":  773,"name": "シルヴァディ(フェアリー)", "nameEn": "Silvally (Fairy)",
         "color": "灰",
@@ -11491,7 +12525,8 @@ const POKEMON_DATA = {
         "move2": ["トライアタック", "いわなだれ", "つばめがえし", "どくどくのキバ", "シザークロス", "シャドーボール", "アイアンヘッド", "かえんほうしゃ", "なみのり", "10まんボルト", "サイコファング", "れいとうビーム", "ドラゴンクロー", "かみくだく"],
         "LegacyMove2": ["マルチアタック(妖)"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "774-meteor":        {"dex":  774,"name": "メテノ(りゅうせい)", "nameEn": "Minior (Meteor)",
         "color": "茶",
@@ -11502,7 +12537,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "774-core-red":          {"dex":  774,"name": "メテノ(あかいろ)", "nameEn": "Minior (Red)",
         "color": "赤",
@@ -11513,7 +12549,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "774-core-orange":          {"dex":  774,"name": "メテノ(だいだいいろ)", "nameEn": "Minior (Orange)",
         "color": "赤",
@@ -11524,7 +12561,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "774-core-yellow":          {"dex":  774,"name": "メテノ(きいろ)", "nameEn": "Minior (Yellow)",
         "color": "黄",
@@ -11535,7 +12573,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "774-core-green":          {"dex":  774,"name": "メテノ(みどりいろ)", "nameEn": "Minior (Green)",
         "color": "緑",
@@ -11546,7 +12585,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "774-core-blue":          {"dex":  774,"name": "メテノ(みずいろ)", "nameEn": "Minior (Blue)",
         "color": "青",
@@ -11557,7 +12597,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "774-core-indigo":          {"dex":  774,"name": "メテノ(あおいろ)", "nameEn": "Minior (Indigo)",
         "color": "青",
@@ -11568,7 +12609,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "774-core-violet":          {"dex":  774,"name": "メテノ(むらさきいろ)", "nameEn": "Minior (Violet)",
         "color": "紫",
@@ -11579,7 +12621,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "げんしのちから", "パワージェム"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "775":               {"dex":  775,"name": "ネッコアラ", "nameEn": "Komala",
         "color": "青",
@@ -11590,7 +12633,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "しっぺがえし", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "776":               {"dex":  776,"name": "バクガメス", "nameEn": "Turtonator",
         "color": "赤",
@@ -11601,7 +12645,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "オーバーヒート", "かえんほうしゃ", "りゅうのはどう", "ドラゴンクロー", "ぶんまわす"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "777":               {"dex":  777,"name": "トゲデマル", "nameEn": "Togedemaru",
         "color": "灰",
@@ -11612,7 +12657,8 @@ const POKEMON_DATA = {
         "move2": ["とどめばり", "ジャイロボール", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "778-disguised":     {"dex":  778,"name": "ミミッキュ(ばけた)", "nameEn": "Mimikyu (Disguised)",
         "color": "黄",
@@ -11623,7 +12669,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "かみなり", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "778-busted":        {"dex":  778,"name": "ミミッキュ(ばれた)", "nameEn": "Mimikyu (Busted)",
         "color": "黄",
@@ -11634,7 +12681,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "かみなり", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "779":               {"dex":  779,"name": "ハギギシリ", "nameEn": "Bruxish",
         "color": "桃",
@@ -11645,7 +12693,8 @@ const POKEMON_DATA = {
         "move2": ["アクアテール", "サイコファング", "サイコショック", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "780":               {"dex":  780,"name": "ジジーロン", "nameEn": "Drampa",
         "color": "白",
@@ -11656,7 +12705,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "そらをとぶ", "ねっぷう", "げきりん", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "780-mega":          {"dex":  780,"name": "メガジジーロン", "nameEn": "Mega Drampa",
         "color": "黒",
@@ -11667,7 +12717,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "そらをとぶ", "ねっぷう", "げきりん", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Alola"]
     },
     "781":               {"dex":  781,"name": "ダダリン", "nameEn": "Dhelmise",
         "color": "緑",
@@ -11678,7 +12729,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "シャドーボール", "ヘビーボンバー", "パワーウィップ", "ぶんまわす"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "782":               {"dex":  782,"name": "ジャラコ", "nameEn": "Jangmo-o",
         "color": "灰",
@@ -11689,7 +12741,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ドラゴンクロー", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "783":               {"dex":  783,"name": "ジャランゴ", "nameEn": "Hakamo-o",
         "color": "灰",
@@ -11700,7 +12753,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "がんせきふうじ", "ドラゴンクロー", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "784":               {"dex":  784,"name": "ジャラランガ", "nameEn": "Kommo-o",
         "color": "灰",
@@ -11711,7 +12765,8 @@ const POKEMON_DATA = {
         "move2": ["ばくおんぱ", "インファイト", "かわらわり", "はやてがえし", "かえんほうしゃ", "ドラゴンクロー"],
         "LegacyMove2": ["スケイルノイズ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Alola"]
     },
     "785":               {"dex":  785,"name": "カプ・コケコ", "nameEn": "Tapu Koko",
         "color": "黄",
@@ -11722,7 +12777,8 @@ const POKEMON_DATA = {
         "move2": ["ブレイブバード", "10まんボルト", "かみなり", "マジカルシャイン"],
         "LegacyMove2": ["しぜんのいかり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "786":               {"dex":  786,"name": "カプ・テテフ", "nameEn": "Tapu Lele",
         "color": "桃",
@@ -11733,7 +12789,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "サイコショック", "みらいよち", "ムーンフォース", "ドレインキッス"],
         "LegacyMove2": ["しぜんのいかり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "787":               {"dex":  787,"name": "カプ・ブルル", "nameEn": "Tapu Bulu",
         "color": "赤",
@@ -11744,7 +12801,8 @@ const POKEMON_DATA = {
         "move2": ["メガホーン", "くさむすび", "ソーラービーム", "マジカルシャイン"],
         "LegacyMove2": ["しぜんのいかり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "788":               {"dex":  788,"name": "カプ・レヒレ", "nameEn": "Tapu Fini",
         "color": "紫",
@@ -11755,7 +12813,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "れいとうビーム", "ムーンフォース"],
         "LegacyMove2": ["しぜんのいかり"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "789":               {"dex":  789,"name": "コスモッグ", "nameEn": "Cosmog",
         "color": "青",
@@ -11766,7 +12825,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "790":               {"dex":  790,"name": "コスモウム", "nameEn": "Cosmoem",
         "color": "青",
@@ -11777,7 +12837,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "791":               {"dex":  791,"name": "ソルガレオ", "nameEn": "Solgaleo",
         "color": "白",
@@ -11788,7 +12849,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド", "かえんほうしゃ", "ソーラービーム", "サイコファング"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "792":               {"dex":  792,"name": "ルナアーラ", "nameEn": "Lunala",
         "color": "紫",
@@ -11799,7 +12861,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "みらいよち", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Alola"]
     },
     "793":               {"dex":  793,"name": "ウツロイド", "nameEn": "Nihilego",
         "color": "白",
@@ -11810,7 +12873,8 @@ const POKEMON_DATA = {
         "move2": ["ダストシュート", "ヘドロばくだん", "パワージェム", "いわなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "794":               {"dex":  794,"name": "マッシブーン", "nameEn": "Buzzwole",
         "color": "赤",
@@ -11821,7 +12885,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "ばかぢから", "とどめばり", "とびかかる"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "795":               {"dex":  795,"name": "フェローチェ", "nameEn": "Pheromosa",
         "color": "白",
@@ -11832,7 +12897,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "インファイト", "むしのさざめき", "とびかかる"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "796":               {"dex":  796,"name": "デンジュモク", "nameEn": "Xurkitree",
         "color": "黒",
@@ -11843,7 +12909,8 @@ const POKEMON_DATA = {
         "move2": ["パワーウィップ", "ほうでん", "かみなり", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "797":               {"dex":  797,"name": "テッカグヤ", "nameEn": "Celesteela",
         "color": "緑",
@@ -11854,7 +12921,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "じならし", "アイアンヘッド", "ヘビーボンバー"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "798":               {"dex":  798,"name": "カミツルギ", "nameEn": "Kartana",
         "color": "白",
@@ -11865,7 +12933,8 @@ const POKEMON_DATA = {
         "move2": ["せいなるつるぎ", "つばめがえし", "シザークロス", "リーフブレード", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "799":               {"dex":  799,"name": "アクジキング", "nameEn": "Guzzlord",
         "color": "黒",
@@ -11876,7 +12945,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ドラゴンクロー", "ぶんまわす", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "800":               {"dex":  800,"name": "ネクロズマ", "nameEn": "Necrozma",
         "color": "黒",
@@ -11887,7 +12957,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド", "みらいよち", "げきりん", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary", "ub"]
+        "category": ["legendary", "ub"],
+        "region": ["Alola"]
     },
     "800-dusk":          {"dex":  800,"name": "ネクロズマ(たそがれ)", "nameEn": "Necrozma (Dusk Mane)",
         "color": "黄",
@@ -11898,7 +12969,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド", "みらいよち", "げきりん", "あくのはどう"],
         "LegacyMove2": ["メテオドライブ"],
         "released": true,
-        "category": ["legendary", "ub"]
+        "category": ["legendary", "ub"],
+        "region": ["Alola"]
     },
     "800-dawn":          {"dex":  800,"name": "ネクロズマ(あかつき)", "nameEn": "Necrozma (Dawn Wings)",
         "color": "青",
@@ -11909,7 +12981,8 @@ const POKEMON_DATA = {
         "move2": ["アイアンヘッド", "みらいよち", "げきりん", "あくのはどう"],
         "LegacyMove2": ["シャドーレイ"],
         "released": true,
-        "category": ["legendary", "ub"]
+        "category": ["legendary", "ub"],
+        "region": ["Alola"]
     },
     "800-ultra":         {"dex":  800,"name": "ネクロズマ(ウルトラ)", "nameEn": "Necrozma (Ultra)",
         "color": "黄",
@@ -11920,7 +12993,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": ["フォトンゲイザー"],
         "released": true,
-        "category": ["legendary", "ub"]
+        "category": ["legendary", "ub"],
+        "region": ["Alola"]
     },
     "801":               {"dex":  801,"name": "マギアナ", "nameEn": "Magearna",
         "color": "灰",
@@ -11931,7 +13005,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Alola"]
     },
     "801-original":               {"dex":  801,"name": "マギアナ(500ねんまえ)", "nameEn": "Magearna (Oiginal Color)",
         "color": "赤",
@@ -11942,7 +13017,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Alola"]
     },
     "801-mega":          {"dex":  801,"name": "メガマギアナ", "nameEn": "Mega Magearna",
         "color": "赤",
@@ -11953,7 +13029,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical", "mega"]
+        "category": ["mythical", "mega"],
+        "region": ["Alola"]
     },
     "802":               {"dex":  802,"name": "マーシャドー", "nameEn": "Marshadow",
         "color": "灰",
@@ -11964,7 +13041,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "いわなだれ", "ほのおのパンチ", "かみなりパンチ", "れいとうパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Alola"]
     },
     "803":               {"dex":  803,"name": "ベベノム", "nameEn": "Poipole",
         "color": "紫",
@@ -11975,7 +13053,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "ヘドロウェーブ", "とどめばり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "804":               {"dex":  804,"name": "アーゴヨン", "nameEn": "Naganadel",
         "color": "紫",
@@ -11986,7 +13065,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "ヘドロばくだん", "とどめばり", "りゅうのはどう", "ドラゴンクロー"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "805":               {"dex":  805,"name": "ツンデツンデ", "nameEn": "Stakataka",
         "color": "灰",
@@ -11997,7 +13077,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "ストーンエッジ", "ラスターカノン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "806":               {"dex":  806,"name": "ズガドーン", "nameEn": "Blacephalon",
         "color": "白",
@@ -12008,7 +13089,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "マジカルフレイム", "オーバーヒート"],
         "LegacyMove2": ["ビックリヘッド"],
         "released": true,
-        "category": ["ub"]
+        "category": ["ub"],
+        "region": ["Alola"]
     },
     "807":               {"dex":  807,"name": "ゼラオラ", "nameEn": "Zeraora",
         "color": "黄",
@@ -12019,7 +13101,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "かみなりパンチ", "ほうでん", "ワイルドボルト", "プラズマフィスト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Alola"]
     },
     "807-mega":          {"dex":  807,"name": "メガゼラオラ", "nameEn": "Mega Zeraora",
         "color": "黒",
@@ -12030,7 +13113,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "かみなりパンチ", "ほうでん", "ワイルドボルト", "プラズマフィスト"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical", "mega"]
+        "category": ["mythical", "mega"],
+        "region": ["Alola"]
     },
     "808":               {"dex":  808,"name": "メルタン", "nameEn": "Meltan",
         "color": "灰",
@@ -12041,7 +13125,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unknown"]
     },
     "809":               {"dex":  809,"name": "メルメタル", "nameEn": "Melmetal",
         "color": "灰",
@@ -12052,7 +13137,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ばかぢから", "ばくれつパンチ", "いわなだれ", "ラスターカノン", "10まんボルト"],
         "LegacyMove2": ["ダブルパンツァー"],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Unknown"]
     },
     "810":               {"dex":  810,"name": "サルノリ", "nameEn": "Grookey",
         "color": "緑",
@@ -12063,7 +13149,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "811":               {"dex":  811,"name": "バチンキー", "nameEn": "Thwackey",
         "color": "緑",
@@ -12074,7 +13161,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "812":               {"dex":  812,"name": "ゴリランダー", "nameEn": "Rillaboom",
         "color": "緑",
@@ -12085,7 +13173,8 @@ const POKEMON_DATA = {
         "move2": ["だいちのちから", "エナジーボール", "くさむすび", "ドラムアタック"],
         "LegacyMove2": ["ハードプラント"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "813":               {"dex":  813,"name": "ヒバニー", "nameEn": "Scorbunny",
         "color": "白",
@@ -12096,7 +13185,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "かえんほうしゃ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "814":               {"dex":  814,"name": "ラビフット", "nameEn": "Raboot",
         "color": "灰",
@@ -12107,7 +13197,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "かえんほうしゃ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "815":               {"dex":  815,"name": "エースバーン", "nameEn": "Cinderace",
         "color": "白",
@@ -12118,7 +13209,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "ニトロチャージ", "かえんほうしゃ", "かえんボール"],
         "LegacyMove2": ["ブラストバーン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "816":               {"dex":  816,"name": "メッソン", "nameEn": "Sobble",
         "color": "青",
@@ -12129,7 +13221,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "なみのり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "817":               {"dex":  817,"name": "ジメレオン", "nameEn": "Drizzile",
         "color": "青",
@@ -12140,7 +13233,8 @@ const POKEMON_DATA = {
         "move2": ["みずのはどう", "なみのり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "818":               {"dex":  818,"name": "インテレオン", "nameEn": "Inteleon",
         "color": "青",
@@ -12151,7 +13245,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "みずのはどう", "なみのり", "ねらいうち"],
         "LegacyMove2": ["ハイドロカノン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "819":               {"dex":  819,"name": "ホシガリス", "nameEn": "Skwovet",
         "color": "茶",
@@ -12162,7 +13257,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "くさわけ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "820":               {"dex":  820,"name": "ヨクバリス", "nameEn": "Greedent",
         "color": "茶",
@@ -12173,7 +13269,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "くさわけ", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "821":               {"dex":  821,"name": "ココガラ", "nameEn": "Rookidee",
         "color": "青",
@@ -12184,7 +13281,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "しっぺがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "822":               {"dex":  822,"name": "アオガラス", "nameEn": "Corvisquire",
         "color": "青",
@@ -12195,7 +13293,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "しっぺがえし"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "823":               {"dex":  823,"name": "アーマーガア", "nameEn": "Corviknight",
         "color": "紫",
@@ -12206,7 +13305,8 @@ const POKEMON_DATA = {
         "move2": ["ゴッドバード", "しっぺがえし"],
         "LegacyMove2": ["エアカッター", "アイアンヘッド", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "824":               {"dex":  824,"name": "サッチムシ", "nameEn": "Blipbug",
         "color": "青",
@@ -12217,7 +13317,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "825":               {"dex":  825,"name": "レドームシ", "nameEn": "Dottler",
         "color": "黄",
@@ -12228,7 +13329,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "826":               {"dex":  826,"name": "イオルブ", "nameEn": "Orbeetle",
         "color": "赤",
@@ -12239,7 +13341,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "サイコキネシス", "サイコショック"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "827":               {"dex":  827,"name": "クスネ", "nameEn": "Nickit",
         "color": "茶",
@@ -12250,7 +13353,8 @@ const POKEMON_DATA = {
         "move2": ["つじぎり", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "828":               {"dex":  828,"name": "フォクスライ", "nameEn": "Thievul",
         "color": "茶",
@@ -12261,7 +13365,8 @@ const POKEMON_DATA = {
         "move2": ["つじぎり", "じゃれつく"],
         "LegacyMove2": ["こごえるかぜ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "829":               {"dex":  829,"name": "ヒメンカ", "nameEn": "Gossifleur",
         "color": "緑",
@@ -12272,7 +13377,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "830":               {"dex":  830,"name": "ワタシラガ", "nameEn": "Eldegoss",
         "color": "緑",
@@ -12283,7 +13389,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "831":               {"dex":  831,"name": "ウールー", "nameEn": "Wooloo",
         "color": "白",
@@ -12294,7 +13401,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "ワイルドボルト", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "832":               {"dex":  832,"name": "バイウールー", "nameEn": "Dubwool",
         "color": "白",
@@ -12305,7 +13413,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ワイルドボルト", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "833":               {"dex":  833,"name": "カムカメ", "nameEn": "Chewtle",
         "color": "緑",
@@ -12316,7 +13425,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "834":               {"dex":  834,"name": "カジリガメ", "nameEn": "Drednaw",
         "color": "緑",
@@ -12327,7 +13437,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "835":               {"dex":  835,"name": "ワンパチ", "nameEn": "Yamper",
         "color": "黄",
@@ -12338,7 +13449,8 @@ const POKEMON_DATA = {
         "move2": ["かみなり", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "836":               {"dex":  836,"name": "パルスワン", "nameEn": "Boltund",
         "color": "黄",
@@ -12349,7 +13461,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "かみなり", "サイコファング", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "837":               {"dex":  837,"name": "タンドン", "nameEn": "Rolycoly",
         "color": "黒",
@@ -12360,7 +13473,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "いわなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "838":               {"dex":  838,"name": "トロッゴン", "nameEn": "Carkol",
         "color": "黒",
@@ -12371,7 +13485,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "いわなだれ", "ニトロチャージ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "839":               {"dex":  839,"name": "セキタンザン", "nameEn": "Coalossal",
         "color": "黒",
@@ -12382,7 +13497,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "いわなだれ", "ニトロチャージ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "840":               {"dex":  840,"name": "カジッチュ", "nameEn": "Applin",
         "color": "緑",
@@ -12393,7 +13509,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "841":               {"dex":  841,"name": "アップリュー", "nameEn": "Flapple",
         "color": "緑",
@@ -12404,7 +13521,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "タネばくだん", "りゅうのはどう", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "842":               {"dex":  842,"name": "タルップル", "nameEn": "Appletun",
         "color": "緑",
@@ -12415,7 +13533,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "タネばくだん", "りゅうのはどう", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "843":               {"dex":  843,"name": "スナヘビ", "nameEn": "Silicobra",
         "color": "緑",
@@ -12426,7 +13545,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "あなをほる", "じならし", "だいちのちから"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "844":               {"dex":  844,"name": "サダイジャ", "nameEn": "Sandaconda",
         "color": "緑",
@@ -12437,7 +13557,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "あなをほる", "じならし", "だいちのちから"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "845":               {"dex":  845,"name": "ウッウ", "nameEn": "Cramorant",
         "color": "青",
@@ -12448,7 +13569,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "ダイビング", "ハイドロポンプ", "なみのり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "846":               {"dex":  846,"name": "サシカマス", "nameEn": "Arrokuda",
         "color": "茶",
@@ -12459,7 +13581,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "アクアジェット", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "847":               {"dex":  847,"name": "カマスジョー", "nameEn": "Barraskewda",
         "color": "茶",
@@ -12470,7 +13593,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "アクアジェット", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "848":               {"dex":  848,"name": "エレズン", "nameEn": "Toxel",
         "color": "紫",
@@ -12481,7 +13605,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "849-amped":         {"dex":  849,"name": "ストリンダー(ハイ)", "nameEn": "Toxtricity (Amped)",
         "color": "紫",
@@ -12492,7 +13617,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "グロウパンチ", "アシッドボム", "ほうでん", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "849-low":           {"dex":  849,"name": "ストリンダー(ロー)", "nameEn": "Toxtricity (Low Key)",
         "color": "紫",
@@ -12503,7 +13629,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "グロウパンチ", "アシッドボム", "ほうでん", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "850":               {"dex":  850,"name": "ヤクデ", "nameEn": "Sizzlipede",
         "color": "赤",
@@ -12514,7 +13641,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "ねっぷう", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "851":               {"dex":  851,"name": "マルヤクデ", "nameEn": "Centiskorch",
         "color": "赤",
@@ -12525,7 +13653,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "とびかかる", "ねっぷう", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "852":               {"dex":  852,"name": "タタッコ", "nameEn": "Clobbopus",
         "color": "茶",
@@ -12536,7 +13665,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ばかぢから", "れいとうパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "853":               {"dex":  853,"name": "オトスパス", "nameEn": "Grapploct",
         "color": "青",
@@ -12547,7 +13677,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ばかぢから", "なみのり", "れいとうパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "854":               {"dex":  854,"name": "ヤバチャ", "nameEn": "Sinistea",
         "color": "紫",
@@ -12558,7 +13689,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "855":               {"dex":  855,"name": "ポットデス", "nameEn": "Polteageist",
         "color": "紫",
@@ -12569,7 +13701,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "856":               {"dex":  856,"name": "ミブリム", "nameEn": "Hatenna",
         "color": "桃",
@@ -12580,7 +13713,8 @@ const POKEMON_DATA = {
         "move2": ["サイコショック", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "857":               {"dex":  857,"name": "テブリム", "nameEn": "Hattrem",
         "color": "桃",
@@ -12591,7 +13725,8 @@ const POKEMON_DATA = {
         "move2": ["サイコショック", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "858":               {"dex":  858,"name": "ブリムオン", "nameEn": "Hatterene",
         "color": "桃",
@@ -12602,7 +13737,8 @@ const POKEMON_DATA = {
         "move2": ["パワーウィップ", "サイコショック", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "859":               {"dex":  859,"name": "ベロバー", "nameEn": "Impidimp",
         "color": "桃",
@@ -12613,7 +13749,8 @@ const POKEMON_DATA = {
         "move2": ["イカサマ", "あくのはどう", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "860":               {"dex":  860,"name": "ギモー", "nameEn": "Morgrem",
         "color": "桃",
@@ -12624,7 +13761,8 @@ const POKEMON_DATA = {
         "move2": ["イカサマ", "あくのはどう", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "861":               {"dex":  861,"name": "オーロンゲ", "nameEn": "Grimmsnarl",
         "color": "紫",
@@ -12635,7 +13773,8 @@ const POKEMON_DATA = {
         "move2": ["グロウパンチ", "イカサマ", "あくのはどう", "じゃれつく", "ドレインキッス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "862":               {"dex":  862,"name": "タチフサグマ", "nameEn": "Obstagoon",
         "color": "灰",
@@ -12646,7 +13785,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "クロスチョップ", "ダストシュート", "つじぎり"],
         "LegacyMove2": ["ブロッキング", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "863":               {"dex":  863,"name": "ニャイキング", "nameEn": "Perrserker",
         "color": "茶",
@@ -12657,7 +13797,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "アイアンヘッド", "くさわけ", "イカサマ", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "864":               {"dex":  864,"name": "サニゴーン", "nameEn": "Cursola",
         "color": "白",
@@ -12668,7 +13809,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "パワージェム", "ナイトヘッド"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "865":               {"dex":  865,"name": "ネギガナイト", "nameEn": "Sirfetch'd",
         "color": "白",
@@ -12679,7 +13821,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ブレイブバード", "リーフブレード", "つじぎり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "866":               {"dex":  866,"name": "バリコオル", "nameEn": "Mr. Rime",
         "color": "紫",
@@ -12690,7 +13833,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコキネシス", "れいとうパンチ", "こごえるかぜ", "トリプルアクセル"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "867":               {"dex":  867,"name": "デスバーン", "nameEn": "Runerigus",
         "color": "灰",
@@ -12701,7 +13845,8 @@ const POKEMON_DATA = {
         "move2": ["すなじごく", "がんせきふうじ", "シャドーボール", "ぶんまわす"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "868":               {"dex":  868,"name": "マホミル", "nameEn": "Milcery",
         "color": "白",
@@ -12712,7 +13857,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-vanilla":               {"dex":  869,"name": "マホイップ(ミルキィバニラ)", "nameEn": "Alcremie (Vanilla Cream)",
         "color": "白",
@@ -12723,7 +13869,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-ruby-cream":               {"dex":  869,"name": "マホイップ(ミルキィルビー)", "nameEn": "Alcremie (Ruby Cream)",
         "color": "桃",
@@ -12734,7 +13881,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-matcha":               {"dex":  869,"name": "マホイップ(ミルキィまっちゃ)", "nameEn": "Alcremie (Matcha Cream)",
         "color": "緑",
@@ -12745,7 +13893,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-mint":               {"dex":  869,"name": "マホイップ(ミルキィミント)", "nameEn": "Alcremie (Mint Cream)",
         "color": "青",
@@ -12756,7 +13905,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-lemon":               {"dex":  869,"name": "マホイップ(ミルキィレモン)", "nameEn": "Alcremie (Lemon Cream)",
         "color": "黄",
@@ -12767,7 +13917,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-salted":               {"dex":  869,"name": "マホイップ(ミルキィソルト)", "nameEn": "Alcremie (Salted Cream)",
         "color": "白",
@@ -12778,7 +13929,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-ruby-swirl":               {"dex":  869,"name": "マホイップ(ルビーミックス)", "nameEn": "Alcremie (Ruby Swirl)",
         "color": "黄",
@@ -12789,7 +13941,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-caramel":               {"dex":  869,"name": "マホイップ(キャラメルミックス)", "nameEn": "Alcremie (Caramel Swirl)",
         "color": "茶",
@@ -12800,7 +13953,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "869-rainbow":               {"dex":  869,"name": "マホイップ(トリプルミックス)", "nameEn": "Alcremie (Rainbow Swirl)",
         "color": "黄",
@@ -12811,7 +13965,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "870":               {"dex":  870,"name": "タイレーツ", "nameEn": "Falinks",
         "color": "黄",
@@ -12822,7 +13977,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "かわらわり", "メガホーン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "870-mega":          {"dex":  870,"name": "メガタイレーツ", "nameEn": "Mega Falinks",
         "color": "黄",
@@ -12833,7 +13989,8 @@ const POKEMON_DATA = {
         "move2": ["ばかぢから", "かわらわり", "メガホーン", "かわらわり+"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Galar"]
     },
     "871":               {"dex":  871,"name": "バチンウニ", "nameEn": "Pincurchin",
         "color": "紫",
@@ -12844,7 +14001,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "872":               {"dex":  872,"name": "ユキハミ", "nameEn": "Snom",
         "color": "白",
@@ -12855,7 +14013,8 @@ const POKEMON_DATA = {
         "move2": ["むしのさざめき", "こごえるかぜ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "873":               {"dex":  873,"name": "モスノウ", "nameEn": "Frosmoth",
         "color": "白",
@@ -12866,7 +14025,8 @@ const POKEMON_DATA = {
         "move2": ["ぼうふう", "むしのさざめき", "こごえるかぜ", "れいとうビーム"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "874":               {"dex":  874,"name": "イシヘンジン", "nameEn": "Stonjourner",
         "color": "灰",
@@ -12877,7 +14037,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "いわなだれ", "ストーンエッジ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "875-ice":           {"dex":  875,"name": "コオリッポ(アイス)", "nameEn": "Eiscue (Ice)",
         "color": "青",
@@ -12888,7 +14049,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "875-noice":         {"dex":  875,"name": "コオリッポ(ナイス)", "nameEn": "Eiscue (Noice)",
         "color": "青",
@@ -12899,7 +14061,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "876-male":          {"dex":  876,"name": "イエッサン(オス)", "nameEn": "Indeedee (Male)",
         "color": "紫",
@@ -12910,7 +14073,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "サイコキネシス", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "876-female":        {"dex":  876,"name": "イエッサン(メス)", "nameEn": "Indeedee (Female)",
         "color": "紫",
@@ -12921,7 +14085,8 @@ const POKEMON_DATA = {
         "move2": ["エナジーボール", "サイコキネシス", "サイケこうせん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "877-full":          {"dex":  877,"name": "モルペコ(まんぷく)", "nameEn": "Morpeko (Full Belly)",
         "color": "黄",
@@ -12932,7 +14097,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "オーラぐるま(電)", "サイコファング", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "877-hangry":        {"dex":  877,"name": "モルペコ(はらぺこ)", "nameEn": "Morpeko (Hangry)",
         "color": "紫",
@@ -12943,7 +14109,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "オーラぐるま(悪)", "サイコファング", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "878":               {"dex":  878,"name": "ゾウドウ", "nameEn": "Cufant",
         "color": "黄",
@@ -12954,7 +14121,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "879":               {"dex":  879,"name": "ダイオウドウ", "nameEn": "Copperajah",
         "color": "緑",
@@ -12965,7 +14133,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "880":               {"dex":  880,"name": "パッチラゴン", "nameEn": "Dracozolt",
         "color": "緑",
@@ -12976,7 +14145,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "881":               {"dex":  881,"name": "パッチルドン", "nameEn": "Arctozolt",
         "color": "青",
@@ -12987,7 +14157,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "882":               {"dex":  882,"name": "ウオノラゴン", "nameEn": "Dracovish",
         "color": "緑",
@@ -12998,7 +14169,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "883":               {"dex":  883,"name": "ウオチルドン", "nameEn": "Arctovish",
         "color": "青",
@@ -13009,7 +14181,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "884":               {"dex":  884,"name": "ジュラルドン", "nameEn": "Duraludon",
         "color": "白",
@@ -13020,7 +14193,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ラスターカノン", "ドラゴンクロー"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "885":               {"dex":  885,"name": "ドラメシヤ", "nameEn": "Dreepy",
         "color": "緑",
@@ -13031,7 +14205,8 @@ const POKEMON_DATA = {
         "move2": ["わるあがき"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "886":               {"dex":  886,"name": "ドロンチ", "nameEn": "Drakloak",
         "color": "緑",
@@ -13042,7 +14217,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "りゅうのはどう", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "887":               {"dex":  887,"name": "ドラパルト", "nameEn": "Dragapult",
         "color": "緑",
@@ -13053,7 +14229,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "りゅうのはどう", "げきりん", "ワイドブレイカー"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Galar"]
     },
     "888-hero":          {"dex":  888,"name": "ザシアン(れきせん)", "nameEn": "Zacian (Hero)",
         "color": "青",
@@ -13064,7 +14241,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "アイアンヘッド", "ワイルドボルト", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "888-crowned":       {"dex":  888,"name": "ザシアン(けんのおう)", "nameEn": "Zacian (Crowned Sword)",
         "color": "青",
@@ -13075,7 +14253,8 @@ const POKEMON_DATA = {
         "move2": ["ギガインパクト", "インファイト", "じゃれつく"],
         "LegacyMove2": ["きょじゅうざん"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "889-hero":          {"dex":  889,"name": "ザマゼンタ(れきせん)", "nameEn": "Zamazenta (Hero)",
         "color": "赤",
@@ -13086,7 +14265,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "アイアンヘッド", "かみくだく", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "889-crowned":       {"dex":  889,"name": "ザマゼンタ(たてのおう)", "nameEn": "Zamazenta (Crowned Shield)",
         "color": "赤",
@@ -13097,7 +14277,8 @@ const POKEMON_DATA = {
         "move2": ["ギガインパクト", "インファイト", "ムーンフォース"],
         "LegacyMove2": ["きょじゅうだん"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "890":               {"dex":  890,"name": "ムゲンダイナ", "nameEn": "Eternatus",
         "color": "紫",
@@ -13108,7 +14289,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "かえんほうしゃ", "りゅうのはどう"],
         "LegacyMove2": ["ダイマックスほう"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "890-eternamax":     {"dex":  890,"name": "ムゲンダイナ(ムゲンダイマックス)", "nameEn": "Eternatus (Eternamax)",
         "color": "紫",
@@ -13119,7 +14301,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "ヘドロばくだん", "かえんほうしゃ"],
         "LegacyMove2": ["ダイマックスほう"],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "891":               {"dex":  891,"name": "ダクマ", "nameEn": "Kubfu",
         "color": "灰",
@@ -13130,7 +14313,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ばくれつパンチ", "インファイト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "892-single":        {"dex":  892,"name": "ウーラオス(いちげき)", "nameEn": "Urshifu (Single Strike)",
         "color": "灰",
@@ -13141,7 +14325,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ばくれつパンチ", "インファイト", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "892-rapid":         {"dex":  892,"name": "ウーラオス(れんげき)", "nameEn": "Urshifu (Rapid Strike)",
         "color": "灰",
@@ -13152,7 +14337,8 @@ const POKEMON_DATA = {
         "move2": ["かわらわり", "ばくれつパンチ", "インファイト", "アクアジェット"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "893":               {"dex":  893,"name": "ザルード", "nameEn": "Zarude",
         "color": "黒",
@@ -13163,7 +14349,8 @@ const POKEMON_DATA = {
         "move2": ["パワーウィップ", "エナジーボール", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Galar"]
     },
     "894":               {"dex":  894,"name": "レジエレキ", "nameEn": "Regieleki",
         "color": "黄",
@@ -13174,7 +14361,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "かみなり", "でんじほう"],
         "LegacyMove2": ["サンダープリズン"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "895":               {"dex":  895,"name": "レジドラゴ", "nameEn": "Regidrago",
         "color": "緑",
@@ -13185,7 +14373,8 @@ const POKEMON_DATA = {
         "move2": ["はかいこうせん", "はさむ", "げきりん", "りゅうのはどう", "ワイドブレイカー"],
         "LegacyMove2": ["ドラゴンエナジー"],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "896":               {"dex":  896,"name": "ブリザポス", "nameEn": "Glastrier",
         "color": "白",
@@ -13196,7 +14385,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "897":               {"dex":  897,"name": "レイスポス", "nameEn": "Spectrier",
         "color": "黒",
@@ -13207,7 +14397,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "898":               {"dex":  898,"name": "バドレックス", "nameEn": "Calyrex",
         "color": "緑",
@@ -13218,7 +14409,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "898-ice":           {"dex":  898,"name": "バドレックス(はくば)", "nameEn": "Calyrex (Ice Rider)",
         "color": "白",
@@ -13229,7 +14421,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "898-shadow":        {"dex":  898,"name": "バドレックス(こくば)", "nameEn": "Calyrex (Shadow Rider)",
         "color": "黒",
@@ -13240,7 +14433,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Galar"]
     },
     "899":               {"dex":  899,"name": "アヤシシ", "nameEn": "Wyrdeer",
         "color": "灰",
@@ -13251,7 +14445,8 @@ const POKEMON_DATA = {
         "move2": ["ふみつけ", "メガホーン", "ワイルドボルト", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "900":               {"dex":  900,"name": "バサギリ", "nameEn": "Kleavor",
         "color": "茶",
@@ -13262,7 +14457,8 @@ const POKEMON_DATA = {
         "move2": ["いわなだれ", "ストーンエッジ", "シザークロス", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "901":               {"dex":  901,"name": "ガチグマ", "nameEn": "Ursaluna",
         "color": "茶",
@@ -13273,7 +14469,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "つばめがえし", "ほのおのパンチ", "くさわけ", "かみなりパンチ", "れいとうパンチ", "じゃれつく"],
         "LegacyMove2": ["10まんばりき", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "901-blood":         {"dex":  901,"name": "ガチグマ(アカツキ)", "nameEn": "Ursaluna (Bloodmoon)",
         "color": "茶",
@@ -13284,7 +14481,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea", "Kitakami"]
     },
     "902-male":          {"dex":  902,"name": "イダイトウ(オス)", "nameEn": "Basculegion (Male)",
         "color": "緑",
@@ -13295,7 +14493,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "902-female":        {"dex":  902,"name": "イダイトウ(メス)", "nameEn": "Basculegion (Female)",
         "color": "緑",
@@ -13306,7 +14505,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "903":               {"dex":  903,"name": "オオニューラ", "nameEn": "Sneasler",
         "color": "青",
@@ -13317,7 +14517,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "つばめがえし", "シザークロス"],
         "LegacyMove2": ["おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "904":               {"dex":  904,"name": "ハリーマン", "nameEn": "Overqwil",
         "color": "黒",
@@ -13328,7 +14529,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "シャドーボール", "アクアテール", "れいとうビーム", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Hisui"]
     },
     "905-incarnate":     {"dex":  905,"name": "ラブトロス(けしん)", "nameEn": "Enamorus (Incarnate)",
         "color": "桃",
@@ -13339,7 +14541,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "くさむすび", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hisui"]
     },
     "905-therian":       {"dex":  905,"name": "ラブトロス(れいじゅう)", "nameEn": "Enamorus (Therian)",
         "color": "桃",
@@ -13350,7 +14553,8 @@ const POKEMON_DATA = {
         "move2": ["そらをとぶ", "だいちのちから", "マジカルフレイム", "ムーンフォース"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Hisui"]
     },
     "906":               {"dex":  906,"name": "ニャオハ", "nameEn": "Sprigatito",
         "color": "緑",
@@ -13361,7 +14565,8 @@ const POKEMON_DATA = {
         "move2": ["くさむすび", "エナジーボール", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "907":               {"dex":  907,"name": "ニャローテ", "nameEn": "Floragato",
         "color": "緑",
@@ -13372,7 +14577,8 @@ const POKEMON_DATA = {
         "move2": ["くさむすび", "エナジーボール", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "908":               {"dex":  908,"name": "マスカーニャ", "nameEn": "Meowscarada",
         "color": "緑",
@@ -13383,7 +14589,8 @@ const POKEMON_DATA = {
         "move2": ["くさむすび", "エナジーボール", "トリックフラワー", "つじぎり", "じゃれつく"],
         "LegacyMove2": ["ハードプラント"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "909":               {"dex":  909,"name": "ホゲータ", "nameEn": "Fuecoco",
         "color": "赤",
@@ -13394,7 +14601,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "かみくだく", "チャームボイス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "910":               {"dex":  910,"name": "アチゲータ", "nameEn": "Crocalor",
         "color": "赤",
@@ -13405,7 +14613,8 @@ const POKEMON_DATA = {
         "move2": ["かえんほうしゃ", "かみくだく", "チャームボイス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "911":               {"dex":  911,"name": "ラウドボーン", "nameEn": "Skeledirge",
         "color": "赤",
@@ -13416,7 +14625,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "かえんほうしゃ", "フレアソング", "かみくだく", "チャームボイス"],
         "LegacyMove2": ["ブラストバーン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "912":               {"dex":  912,"name": "クワッス", "nameEn": "Quaxly",
         "color": "青",
@@ -13427,7 +14637,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "アクアジェット", "アクアブレイク"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "913":               {"dex":  913,"name": "ウェルカモ", "nameEn": "Quaxwell",
         "color": "青",
@@ -13438,7 +14649,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "アクアジェット", "アクアブレイク"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "914":               {"dex":  914,"name": "ウェーニバル", "nameEn": "Quaquaval",
         "color": "青",
@@ -13449,7 +14661,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "つばめがえし", "アクアジェット", "アクアブレイク", "アクアステップ"],
         "LegacyMove2": ["ハイドロカノン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "915":               {"dex":  915,"name": "グルトン", "nameEn": "Lechonk",
         "color": "灰",
@@ -13460,7 +14673,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "あなをほる", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "916-male":          {"dex":  916,"name": "パフュートン(オス)", "nameEn": "Oinkologne (Male)",
         "color": "灰",
@@ -13471,7 +14685,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "あなをほる", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "916-female":        {"dex":  916,"name": "パフュートン(メス)", "nameEn": "Oinkologne (Female)",
         "color": "茶",
@@ -13482,7 +14697,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "あなをほる", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "917":               {"dex":  917,"name": "タマンチュラ", "nameEn": "Tarountula",
         "color": "白",
@@ -13493,7 +14709,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "とびかかる", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "918":               {"dex":  918,"name": "ワナイダー", "nameEn": "Spidops",
         "color": "緑",
@@ -13504,7 +14721,8 @@ const POKEMON_DATA = {
         "move2": ["がんせきふうじ", "シザークロス", "とびかかる", "くさむすび"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "919":               {"dex":  919,"name": "マメバッタ", "nameEn": "Nymble",
         "color": "灰",
@@ -13515,7 +14733,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "むしのさざめき", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "920":               {"dex":  920,"name": "エクスレッグ", "nameEn": "Lokix",
         "color": "灰",
@@ -13526,7 +14745,8 @@ const POKEMON_DATA = {
         "move2": ["シザークロス", "むしのさざめき", "くさわけ", "あくのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "921":               {"dex":  921,"name": "パモ", "nameEn": "Pawmi",
         "color": "黄",
@@ -13537,7 +14757,8 @@ const POKEMON_DATA = {
         "move2": ["10まんボルト", "ほうでん", "ワイルドボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "922":               {"dex":  922,"name": "パモット", "nameEn": "Pawmo",
         "color": "黄",
@@ -13548,7 +14769,8 @@ const POKEMON_DATA = {
         "move2": ["10まんボルト", "ほうでん", "ワイルドボルト", "かみなりパンチ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "923":               {"dex":  923,"name": "パーモット", "nameEn": "Pawmot",
         "color": "黄",
@@ -13559,7 +14781,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "10まんボルト", "ほうでん", "ワイルドボルト", "かみなりパンチ"],
         "LegacyMove2": ["かわらわり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "924":               {"dex":  924,"name": "ワッカネズミ", "nameEn": "Tandemaus",
         "color": "白",
@@ -13570,7 +14793,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "かみくだく", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "925":               {"dex":  925,"name": "イッカネズミ", "nameEn": "Maushold",
         "color": "白",
@@ -13581,7 +14805,8 @@ const POKEMON_DATA = {
         "move2": ["スピードスター", "かみくだく", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "926":               {"dex":  926,"name": "パピモッチ", "nameEn": "Fidough",
         "color": "黄",
@@ -13592,7 +14817,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "サイコファング", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "927":               {"dex":  927,"name": "バウッツェル", "nameEn": "Dachsbun",
         "color": "茶",
@@ -13603,7 +14829,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "サイコファング", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "928":               {"dex":  928,"name": "ミニーブ", "nameEn": "Smoliv",
         "color": "緑",
@@ -13614,7 +14841,8 @@ const POKEMON_DATA = {
         "move2": ["だいちのちから", "タネばくだん", "エナジーボール", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "929":               {"dex":  929,"name": "オリーニョ", "nameEn": "Dolliv",
         "color": "緑",
@@ -13625,7 +14853,8 @@ const POKEMON_DATA = {
         "move2": ["だいちのちから", "タネばくだん", "エナジーボール", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "930":               {"dex":  930,"name": "オリーヴァ", "nameEn": "Arboliva",
         "color": "緑",
@@ -13636,7 +14865,8 @@ const POKEMON_DATA = {
         "move2": ["だいちのちから", "タネばくだん", "エナジーボール", "くさわけ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "931-green":               {"dex":  931,"name": "イキリンコ (グリーン)", "nameEn": "Squawkabilly (Green)",
         "color": "緑",
@@ -13647,7 +14877,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "931-blue":               {"dex":  931,"name": "イキリンコ (ブルー)", "nameEn": "Squawkabilly (Blue)",
         "color": "青",
@@ -13658,7 +14889,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "931-yellow":               {"dex":  931,"name": "イキリンコ (イエロー)", "nameEn": "Squawkabilly (Yellow)",
         "color": "黄",
@@ -13669,7 +14901,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "931-white":               {"dex":  931,"name": "イキリンコ (ホワイト)", "nameEn": "Squawkabilly (White)",
         "color": "白",
@@ -13680,7 +14913,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "ブレイブバード", "そらをとぶ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "932":               {"dex":  932,"name": "コジオ", "nameEn": "Nacli",
         "color": "茶",
@@ -13691,7 +14925,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "がんせきふうじ", "げんしのちから"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "933":               {"dex":  933,"name": "ジオヅム", "nameEn": "Naclstack",
         "color": "茶",
@@ -13702,7 +14937,8 @@ const POKEMON_DATA = {
         "move2": ["ロックブラスト", "がんせきふうじ", "げんしのちから"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "934":               {"dex":  934,"name": "キョジオーン", "nameEn": "Garganacl",
         "color": "茶",
@@ -13713,7 +14949,8 @@ const POKEMON_DATA = {
         "move2": ["ばくれつパンチ", "ロックブラスト", "がんせきふうじ", "げんしのちから"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "935":               {"dex":  935,"name": "カルボウ", "nameEn": "Charcadet",
         "color": "赤",
@@ -13724,7 +14961,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "ねっぷう", "かえんほうしゃ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "936":               {"dex":  936,"name": "グレンアルマ", "nameEn": "Armarouge",
         "color": "赤",
@@ -13735,7 +14973,8 @@ const POKEMON_DATA = {
         "move2": ["ニトロチャージ", "ねっぷう", "かえんほうしゃ", "サイコショック"],
         "LegacyMove2": ["アーマーキャノン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "937":               {"dex":  937,"name": "ソウブレイズ", "nameEn": "Ceruledge",
         "color": "紫",
@@ -13746,7 +14985,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ニトロチャージ", "ねっぷう", "かえんほうしゃ"],
         "LegacyMove2": ["むねんのつるぎ"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "938":               {"dex":  938,"name": "ズピカ", "nameEn": "Tadbulb",
         "color": "黄",
@@ -13757,7 +14997,8 @@ const POKEMON_DATA = {
         "move2": ["パラボラチャージ", "ほうでん", "でんじほう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "939":               {"dex":  939,"name": "ハラバリー", "nameEn": "Bellibolt",
         "color": "緑",
@@ -13768,7 +15009,8 @@ const POKEMON_DATA = {
         "move2": ["パラボラチャージ", "ほうでん", "でんじほう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "940":               {"dex":  940,"name": "カイデン", "nameEn": "Wattrel",
         "color": "黒",
@@ -13779,7 +15021,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "つばめがえし", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "941":               {"dex":  941,"name": "タイカイデン", "nameEn": "Kilowattrel",
         "color": "黄",
@@ -13790,7 +15033,8 @@ const POKEMON_DATA = {
         "move2": ["アクロバット", "つばめがえし", "10まんボルト"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "942":               {"dex":  942,"name": "オラチフ", "nameEn": "Maschiff",
         "color": "茶",
@@ -13801,7 +15045,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "サイコファング", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "943":               {"dex":  943,"name": "マフィティフ", "nameEn": "Mabosstiff",
         "color": "灰",
@@ -13812,7 +15057,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "サイコファング", "かみくだく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "944":               {"dex":  944,"name": "シルシュルー", "nameEn": "Shroodle",
         "color": "灰",
@@ -13823,7 +15069,8 @@ const POKEMON_DATA = {
         "move2": ["アシッドボム", "どくどくのキバ", "ヘドロばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "945":               {"dex":  945,"name": "タギングル", "nameEn": "Grafaiai",
         "color": "灰",
@@ -13834,7 +15081,8 @@ const POKEMON_DATA = {
         "move2": ["アシッドボム", "どくどくのキバ", "ヘドロばくだん", "イカサマ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "946":               {"dex":  946,"name": "アノクサ", "nameEn": "Bramblin",
         "color": "茶",
@@ -13845,7 +15093,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "ナイトヘッド", "パワーウィップ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "947":               {"dex":  947,"name": "アノホラグサ", "nameEn": "Brambleghast",
         "color": "茶",
@@ -13856,7 +15105,8 @@ const POKEMON_DATA = {
         "move2": ["かげうち", "ナイトヘッド", "パワーウィップ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "948":               {"dex":  948,"name": "ノノクラゲ", "nameEn": "Toedscool",
         "color": "黄",
@@ -13867,7 +15117,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "だいちのちから", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "949":               {"dex":  949,"name": "リククラゲ", "nameEn": "Toedscruel",
         "color": "黒",
@@ -13878,7 +15129,8 @@ const POKEMON_DATA = {
         "move2": ["まきつく", "アシッドボム", "だいちのちから", "タネばくだん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "950":               {"dex":  950,"name": "ガケガニ", "nameEn": "Klawf",
         "color": "赤",
@@ -13889,7 +15141,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "がんせきふうじ", "いわなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "951":               {"dex":  951,"name": "カプサイジ", "nameEn": "Capsakid",
         "color": "緑",
@@ -13900,7 +15153,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "952":               {"dex":  952,"name": "スコヴィラン", "nameEn": "Scovillain",
         "color": "緑",
@@ -13911,7 +15165,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "952-mega":          {"dex":  952,"name": "メガスコヴィラン", "nameEn": "Mega Scovillain",
         "color": "緑",
@@ -13922,7 +15177,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Paldea"]
     },
     "953":               {"dex":  953,"name": "シガロコ", "nameEn": "Rellor",
         "color": "茶",
@@ -13933,7 +15189,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "954":               {"dex":  954,"name": "ベラカス", "nameEn": "Rabsca",
         "color": "緑",
@@ -13944,7 +15201,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "955":               {"dex":  955,"name": "ヒラヒナ", "nameEn": "Flittle",
         "color": "黄",
@@ -13955,7 +15213,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコショック", "サイコキネシス"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "956":               {"dex":  956,"name": "クエスパトラ", "nameEn": "Espathra",
         "color": "黄",
@@ -13966,7 +15225,8 @@ const POKEMON_DATA = {
         "move2": ["サイケこうせん", "サイコショック", "サイコキネシス", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "957":               {"dex":  957,"name": "カヌチャン", "nameEn": "Tinkatink",
         "color": "桃",
@@ -13977,7 +15237,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "958":               {"dex":  958,"name": "ナカヌチャン", "nameEn": "Tinkatuff",
         "color": "桃",
@@ -13988,7 +15249,8 @@ const POKEMON_DATA = {
         "move2": ["ラスターカノン", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "959":               {"dex":  959,"name": "デカヌチャン", "nameEn": "Tinkaton",
         "color": "桃",
@@ -13999,7 +15261,8 @@ const POKEMON_DATA = {
         "move2": ["じならし", "ラスターカノン", "ヘビーボンバー", "じゃれつく"],
         "LegacyMove2": ["デカハンマー"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "960":               {"dex":  960,"name": "ウミディグダ", "nameEn": "Wiglett",
         "color": "白",
@@ -14010,7 +15273,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "アクアブレイク", "なみのり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "961":               {"dex":  961,"name": "ウミトリオ", "nameEn": "Wugtrio",
         "color": "赤",
@@ -14021,7 +15285,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "アクアブレイク", "なみのり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "962":               {"dex":  962,"name": "オトシドリ", "nameEn": "Bombirdier",
         "color": "白",
@@ -14032,7 +15297,8 @@ const POKEMON_DATA = {
         "move2": ["つばめがえし", "そらをとぶ", "ドリルライナー", "がんせきふうじ", "しっぺがえし"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "963":               {"dex":  963,"name": "ナミイルカ", "nameEn": "Finizen",
         "color": "青",
@@ -14043,7 +15309,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "964-zero":          {"dex":  964,"name": "イルカマン(ナイーブ)", "nameEn": "Palafin (Zero)",
         "color": "青",
@@ -14054,7 +15321,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "964-hero":          {"dex":  964,"name": "イルカマン(マイティ)", "nameEn": "Palafin (Hero)",
         "color": "青",
@@ -14065,7 +15333,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "965":               {"dex":  965,"name": "ブロロン", "nameEn": "Varoom",
         "color": "灰",
@@ -14076,7 +15345,8 @@ const POKEMON_DATA = {
         "move2": ["アシッドボム", "ダストシュート", "ジャイロボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "966":               {"dex":  966,"name": "ブロロローム", "nameEn": "Revavroom",
         "color": "灰",
@@ -14087,7 +15357,8 @@ const POKEMON_DATA = {
         "move2": ["アシッドボム", "ダストシュート", "ジャイロボール", "オーバーヒート"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "967":               {"dex":  967,"name": "モトトカゲ", "nameEn": "Cyclizar",
         "color": "緑",
@@ -14098,7 +15369,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "968":               {"dex":  968,"name": "ミミズズ", "nameEn": "Orthworm",
         "color": "桃",
@@ -14109,7 +15381,8 @@ const POKEMON_DATA = {
         "move2": ["じしん", "がんせきふうじ", "アイアンヘッド"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "969":               {"dex":  969,"name": "キラーメ", "nameEn": "Glimmet",
         "color": "青",
@@ -14120,7 +15393,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "パワージェム", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "970":               {"dex":  970,"name": "キラフロル", "nameEn": "Glimmora",
         "color": "青",
@@ -14131,7 +15405,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "パワージェム", "メテオビーム", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "970-mega":          {"dex":  970,"name": "メガキラフロル", "nameEn": "Mega Glimmora",
         "color": "青",
@@ -14142,7 +15417,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロウェーブ", "パワージェム", "メテオビーム", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Paldea"]
     },
     "971":               {"dex":  971,"name": "ボチ", "nameEn": "Greavard",
         "color": "白",
@@ -14153,7 +15429,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "シャドーボール", "サイコファング"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "972":               {"dex":  972,"name": "ハカドッグ", "nameEn": "Houndstone",
         "color": "白",
@@ -14164,7 +15441,8 @@ const POKEMON_DATA = {
         "move2": ["あなをほる", "シャドーボール", "サイコファング", "じゃれつく"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "973":               {"dex":  973,"name": "カラミンゴ", "nameEn": "Flamigo",
         "color": "桃",
@@ -14175,7 +15453,8 @@ const POKEMON_DATA = {
         "move2": ["はやてがえし", "つばめがえし", "ブレイブバード", "トリプルアクセル"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "974":               {"dex":  974,"name": "アルクジラ", "nameEn": "Cetoddle",
         "color": "白",
@@ -14186,7 +15465,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ヘビーボンバー", "ゆきなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "975":               {"dex":  975,"name": "ハルクジラ", "nameEn": "Cetitan",
         "color": "白",
@@ -14197,7 +15477,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "ばかぢから", "ヘビーボンバー", "ゆきなだれ", "つららばり"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "976":               {"dex":  976,"name": "ミガルーサ", "nameEn": "Veluza",
         "color": "灰",
@@ -14208,7 +15489,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "977":               {"dex":  977,"name": "ヘイラッシャ", "nameEn": "Dondozo",
         "color": "青",
@@ -14219,7 +15501,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "アクアブレイク", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "978-curly":         {"dex":  978,"name": "シャリタツ(そった)", "nameEn": "Tatsugiri (Curly)",
         "color": "赤",
@@ -14230,7 +15513,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "だくりゅう", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "978-stretchy":      {"dex":  978,"name": "シャリタツ(のびた)", "nameEn": "Tatsugiri (Stretchy)",
         "color": "黄",
@@ -14241,7 +15525,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "だくりゅう", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "978-droopy":        {"dex":  978,"name": "シャリタツ(たれた)", "nameEn": "Tatsugiri (Droopy)",
         "color": "桃",
@@ -14252,7 +15537,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "だくりゅう", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "978-mega-curly":    {"dex":  978,"name": "メガシャリタツ(そった)", "nameEn": "Mega Tatsugiri (Curly)",
         "color": "赤",
@@ -14263,7 +15549,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "だくりゅう", "げきりん"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Paldea"]
     },
     "978-mega-stretchy": {"dex":  978,"name": "メガシャリタツ(のびた)", "nameEn": "Mega Tatsugiri (Stretchy)",
         "color": "黄",
@@ -14274,7 +15561,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "だくりゅう", "げきりん"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Paldea"]
     },
     "978-mega-droopy":   {"dex":  978,"name": "メガシャリタツ(たれた)", "nameEn": "Mega Tatsugiri (Droopy)",
         "color": "桃",
@@ -14285,7 +15573,8 @@ const POKEMON_DATA = {
         "move2": ["なみのり", "ハイドロポンプ", "だくりゅう", "げきりん"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Paldea"]
     },
     "979":               {"dex":  979,"name": "コノヨザル", "nameEn": "Annihilape",
         "color": "灰",
@@ -14296,7 +15585,8 @@ const POKEMON_DATA = {
         "move2": ["インファイト", "ローキック", "シャドーボール", "れいとうパンチ", "つじぎり"],
         "LegacyMove2": ["ふんどのこぶし", "おんがえし", "やつあたり"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "980":               {"dex":  980,"name": "ドオー", "nameEn": "Clodsire",
         "color": "茶",
@@ -14307,7 +15597,8 @@ const POKEMON_DATA = {
         "move2": ["ヘドロばくだん", "アシッドボム", "じしん", "ストーンエッジ", "みずのはどう"],
         "LegacyMove2": ["メガホーン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "981":               {"dex":  981,"name": "リキキリン", "nameEn": "Farigiraf",
         "color": "茶",
@@ -14318,7 +15609,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "982":               {"dex":  982,"name": "ノココッチ", "nameEn": "Dudunsparce",
         "color": "黄",
@@ -14329,7 +15621,8 @@ const POKEMON_DATA = {
         "move2": ["のしかかり", "あなをほる", "ドリルライナー", "いわなだれ"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "983":               {"dex":  983,"name": "ドドゲザン", "nameEn": "Kingambit",
         "color": "黒",
@@ -14340,7 +15633,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "シザークロス", "アイアンヘッド", "あくのはどう", "イカサマ"],
         "LegacyMove2": ["ドゲザン"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "984":               {"dex":  984,"name": "イダイナキバ", "nameEn": "Great Tusk",
         "color": "紫",
@@ -14351,7 +15645,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "985":               {"dex":  985,"name": "サケブシッポ", "nameEn": "Scream Tail",
         "color": "桃",
@@ -14362,7 +15657,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "986":               {"dex":  986,"name": "アラブルタケ", "nameEn": "Brute Bonnet",
         "color": "白",
@@ -14373,7 +15669,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "987":               {"dex":  987,"name": "ハバタクカミ", "nameEn": "Flutter Mane",
         "color": "灰",
@@ -14384,7 +15681,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "988":               {"dex":  988,"name": "チヲハウハネ", "nameEn": "Slither Wing",
         "color": "白",
@@ -14395,7 +15693,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "989":               {"dex":  989,"name": "スナノケガワ", "nameEn": "Sandy Shocks",
         "color": "灰",
@@ -14406,7 +15705,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "990":               {"dex":  990,"name": "テツノワダチ", "nameEn": "Iron Treads",
         "color": "灰",
@@ -14417,7 +15717,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "991":               {"dex":  991,"name": "テツノツツミ", "nameEn": "Iron Bundle",
         "color": "赤",
@@ -14428,7 +15729,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "992":               {"dex":  992,"name": "テツノカイナ", "nameEn": "Iron Hands",
         "color": "灰",
@@ -14439,7 +15741,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "993":               {"dex":  993,"name": "テツノコウベ", "nameEn": "Iron Jugulis",
         "color": "青",
@@ -14450,7 +15753,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "994":               {"dex":  994,"name": "テツノドクガ", "nameEn": "Iron Moth",
         "color": "白",
@@ -14461,7 +15765,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "995":               {"dex":  995,"name": "テツノイバラ", "nameEn": "Iron Thorns",
         "color": "緑",
@@ -14472,7 +15777,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "996":               {"dex":  996,"name": "セビエ", "nameEn": "Frigibax",
         "color": "灰",
@@ -14483,7 +15789,8 @@ const POKEMON_DATA = {
         "move2": ["ゆきなだれ", "こごえるかぜ", "ドラゴンクロー", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "997":               {"dex":  997,"name": "セゴール", "nameEn": "Arctibax",
         "color": "青",
@@ -14494,7 +15801,8 @@ const POKEMON_DATA = {
         "move2": ["ゆきなだれ", "こごえるかぜ", "ドラゴンクロー", "げきりん"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "998":               {"dex":  998,"name": "セグレイブ", "nameEn": "Baxcalibur",
         "color": "青",
@@ -14505,7 +15813,8 @@ const POKEMON_DATA = {
         "move2": ["ゆきなだれ", "ふぶき", "こごえるかぜ", "ドラゴンクロー", "げきりん"],
         "LegacyMove2": ["きょけんとつげき"],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "998-mega":          {"dex":  998,"name": "メガセグレイブ", "nameEn": "Mega Baxcalibur",
         "color": "青",
@@ -14516,7 +15825,8 @@ const POKEMON_DATA = {
         "move2": ["こごえるかぜ", "げきりん", "ドラゴンクロー", "ゆきなだれ", "ふぶき"],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mega"]
+        "category": ["mega"],
+        "region": ["Paldea"]
     },
     "999-box":           {"dex":  999,"name": "コレクレー(はこ)", "nameEn": "Gimmighoul (Box)",
         "color": "赤",
@@ -14527,7 +15837,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "999-roaming":       {"dex":  999,"name": "コレクレー(とほ)", "nameEn": "Gimmighoul (Roaming)",
         "color": "灰",
@@ -14538,7 +15849,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "1000":              {"dex": 1000,"name": "サーフゴー", "nameEn": "Gholdengo",
         "color": "黄",
@@ -14549,7 +15861,8 @@ const POKEMON_DATA = {
         "move2": ["きあいだま", "パワージェム", "シャドーボール", "マジカルシャイン"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "1001":              {"dex": 1001,"name": "チオンジェン", "nameEn": "Wo-Chien",
         "color": "茶",
@@ -14560,7 +15873,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea"]
     },
     "1002":              {"dex": 1002,"name": "パオジアン", "nameEn": "Chien-Pao",
         "color": "白",
@@ -14571,7 +15885,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea"]
     },
     "1003":              {"dex": 1003,"name": "ディンルー", "nameEn": "Ting-Lu",
         "color": "茶",
@@ -14582,7 +15897,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea"]
     },
     "1004":              {"dex": 1004,"name": "イーユイ", "nameEn": "Chi-Yu",
         "color": "赤",
@@ -14593,7 +15909,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea"]
     },
     "1005":              {"dex": 1005,"name": "トドロクツキ", "nameEn": "Roaring Moon",
         "color": "青",
@@ -14604,7 +15921,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1006":              {"dex": 1006,"name": "テツノブジン", "nameEn": "Iron Valiant",
         "color": "白",
@@ -14615,7 +15933,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1007":              {"dex": 1007,"name": "コライドン", "nameEn": "Koraidon",
         "color": "赤",
@@ -14626,7 +15945,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary", "paradox"]
+        "category": ["legendary", "paradox"],
+        "region": ["Paldea"]
     },
     "1008":              {"dex": 1008,"name": "ミライドン", "nameEn": "Miraidon",
         "color": "紫",
@@ -14637,7 +15957,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary", "paradox"]
+        "category": ["legendary", "paradox"],
+        "region": ["Paldea"]
     },
     "1009":              {"dex": 1009,"name": "ウネルミナモ", "nameEn": "Walking Wake",
         "color": "青",
@@ -14648,7 +15969,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1010":              {"dex": 1010,"name": "テツノイサハ", "nameEn": "Iron Leaves",
         "color": "緑",
@@ -14659,7 +15981,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1011":              {"dex": 1011,"name": "カミッチュ", "nameEn": "Dipplin",
         "color": "緑",
@@ -14670,7 +15993,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "げきりん", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1012":              {"dex": 1012,"name": "チャデス", "nameEn": "Poltchageist",
         "color": "緑",
@@ -14681,7 +16005,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ポルターガイスト", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1013":              {"dex": 1013,"name": "ヤバソチャ", "nameEn": "Sinistcha",
         "color": "緑",
@@ -14692,7 +16017,8 @@ const POKEMON_DATA = {
         "move2": ["シャドーボール", "ポルターガイスト", "エナジーボール"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1014":              {"dex": 1014,"name": "イイネイヌ", "nameEn": "Okidogi",
         "color": "黒",
@@ -14703,7 +16029,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1015":              {"dex": 1015,"name": "マシマシラ", "nameEn": "Munkidori",
         "color": "黒",
@@ -14714,7 +16041,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1016":              {"dex": 1016,"name": "キチキギス", "nameEn": "Fezandipiti",
         "color": "黒",
@@ -14725,7 +16053,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1017-teal":         {"dex": 1017,"name": "オーガポン(みどりのめん)", "nameEn": "Ogerpon (Teal Mask)",
         "color": "緑",
@@ -14736,7 +16065,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1017-wellspring":   {"dex": 1017,"name": "オーガポン(いどのめん)", "nameEn": "Ogerpon (Wellspring Mask)",
         "color": "青",
@@ -14747,7 +16077,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1017-hearthflame":  {"dex": 1017,"name": "オーガポン(かまどのめん)", "nameEn": "Ogerpon (Hearthflame Mask)",
         "color": "赤",
@@ -14758,7 +16089,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1017-cornerstone":  {"dex": 1017,"name": "オーガポン(いしずえのめん)", "nameEn": "Ogerpon (Cornerstone Mask)",
         "color": "灰",
@@ -14769,7 +16101,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea", "Kitakami"]
     },
     "1018":              {"dex": 1018,"name": "ブリジュラス", "nameEn": "Archaludon",
         "color": "白",
@@ -14780,7 +16113,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "1019":              {"dex": 1019,"name": "カミツオロチ", "nameEn": "Hydrapple",
         "color": "緑",
@@ -14791,7 +16125,8 @@ const POKEMON_DATA = {
         "move2": ["タネばくだん", "げきりん", "りゅうのはどう"],
         "LegacyMove2": [],
         "released": true,
-        "category": ["normal"]
+        "category": ["normal"],
+        "region": ["Paldea"]
     },
     "1020":              {"dex": 1020,"name": "ウガツホムラ", "nameEn": "Gouging Fire",
         "color": "茶",
@@ -14802,7 +16137,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1021":              {"dex": 1021,"name": "タケルライコ", "nameEn": "Raging Bolt",
         "color": "黄",
@@ -14813,7 +16149,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1022":              {"dex": 1022,"name": "テツノイワオ", "nameEn": "Iron Boulder",
         "color": "灰",
@@ -14824,7 +16161,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1023":              {"dex": 1023,"name": "テツノカシラ", "nameEn": "Iron Crown",
         "color": "青",
@@ -14835,7 +16173,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["paradox"]
+        "category": ["paradox"],
+        "region": ["Paldea"]
     },
     "1024-normal":       {"dex": 1024,"name": "テラパゴス(ノーマル)", "nameEn": "Terapagos (Normal)",
         "color": "青",
@@ -14846,7 +16185,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea"]
     },
     "1024-terastal":     {"dex": 1024,"name": "テラパゴス(テラスタル)", "nameEn": "Terapagos (Terastal)",
         "color": "青",
@@ -14857,7 +16197,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea"]
     },
     "1024-stellar":      {"dex": 1024,"name": "テラパゴス(ステラ)", "nameEn": "Terapagos (Stellar)",
         "color": "青",
@@ -14868,7 +16209,8 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["legendary"]
+        "category": ["legendary"],
+        "region": ["Paldea"]
     },
     "1025":              {"dex": 1025,"name": "モモワロウ", "nameEn": "Pecharunt",
         "color": "紫",
@@ -14879,6 +16221,7 @@ const POKEMON_DATA = {
         "move2": [],
         "LegacyMove2": [],
         "released": false,
-        "category": ["mythical"]
+        "category": ["mythical"],
+        "region": ["Paldea", "Kitakami"]
     }
 };

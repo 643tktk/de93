@@ -220,6 +220,35 @@
     .type-chip-btn[data-type="はがね"] { --type-color: rgb(119, 167, 198); }
     .type-chip-btn[data-type="フェアリー"] { --type-color: rgb(212, 181, 210); }
 
+    /* 地方（横6 × 縦2） */
+    .region-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .region-btn {
+      height: 34px;
+      padding: 0 2px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      background: #f1f5f9;
+      color: #334155;
+      font-size: clamp(9px, 2.8vw, 13px);
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+
+    .region-btn.active {
+      background: #2c3e50;
+      border-color: #2c3e50;
+      color: #ffffff;
+    }
+
     /* 体色（横10 × 縦1） */
     .type-chip-grid.color-chip-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
     .type-chip-btn[data-color="赤"] { --type-color: #e35b54; }
@@ -978,6 +1007,27 @@
 
     <div class="divider"></div>
 
+    <!-- 地方（複数選択：OR検索） -->
+    <div>
+      <div class="section-title">・ 地方</div>
+      <div class="region-grid">
+        <button type="button" class="region-btn" data-region="Kanto" aria-pressed="false">カントー</button>
+        <button type="button" class="region-btn" data-region="Johto" aria-pressed="false">ジョウト</button>
+        <button type="button" class="region-btn" data-region="Hoenn" aria-pressed="false">ホウエン</button>
+        <button type="button" class="region-btn" data-region="Sinnoh" aria-pressed="false">シンオウ</button>
+        <button type="button" class="region-btn" data-region="Unova" aria-pressed="false">イッシュ</button>
+        <button type="button" class="region-btn" data-region="Kalos" aria-pressed="false">カロス</button>
+        <button type="button" class="region-btn" data-region="Alola" aria-pressed="false">アローラ</button>
+        <button type="button" class="region-btn" data-region="Galar" aria-pressed="false">ガラル</button>
+        <button type="button" class="region-btn" data-region="Hisui" aria-pressed="false">ヒスイ</button>
+        <button type="button" class="region-btn" data-region="Paldea" aria-pressed="false">パルデア</button>
+        <button type="button" class="region-btn" data-region="Kitakami" aria-pressed="false">キタカミ</button>
+        <button type="button" class="region-btn" data-region="Unknown" aria-pressed="false">未確認</button>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
     <!-- 体色（複数選択：OR検索） -->
     <div>
       <div class="section-title">・ 体色</div>
@@ -1570,6 +1620,14 @@
     });
   });
 
+  // 地方ボタンのトグル（複数選択可）
+  document.querySelectorAll('.region-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isActive = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    });
+  });
+
   // タイプ相性 ランク見出しクリックで展開／折りたたみ
   document.querySelectorAll('.affinity-rank-group').forEach(group => {
     const toggleBtn = group.querySelector('.affinity-rank-toggle');
@@ -2151,6 +2209,11 @@
 
     const isMoveFilterActive = (moveConds.length > 0) || (move1TypeConds.length > 0) || (move2TypeConds.length > 0) || (selectedEffects.length > 0);
 
+    const activeRegionBtns = Array.from(document.querySelectorAll('.region-btn.active'));
+    const selectedRegions = activeRegionBtns.map(btn => btn.dataset.region);
+    // data.js 側が正式な綴り "Hoenn" の場合もホウエンとして扱う
+    if (selectedRegions.includes('Hoenn')) selectedRegions.push('Hoenn');
+
     const selectedColors = Array.from(document.querySelectorAll('.color-chip-btn.active'), btn => btn.dataset.color);
 
     const pokemonEntriesWithIndex = Object.entries(POKEMON_DATA).map(([key, pokemon], index) => ({
@@ -2166,6 +2229,9 @@
 
       const hasCategoryMatch = activeCategories.some(cat => categories.includes(cat));
       if (!hasCategoryMatch) return false;
+
+      // 地方（選択した地方のいずれかに該当）
+      if (selectedRegions.length > 0 && !(pokemon.region || []).some(r => selectedRegions.includes(r))) return false;
 
       // 体色（選択した色のいずれかに一致）
       if (selectedColors.length > 0 && !selectedColors.includes(pokemon.color)) return false;
@@ -2304,6 +2370,10 @@
     });
     if (activeCatLabels.length > 0) {
       summaryTexts.push(`${activeCatLabels.join(', ')} 有`);
+    }
+
+    if (activeRegionBtns.length > 0) {
+      summaryTexts.push(`地方: ${activeRegionBtns.map(btn => btn.innerText).join(', ')}`);
     }
 
     if (selectedColors.length > 0) {
@@ -2601,6 +2671,11 @@
 
     const scpInput = document.getElementById('scpInput');
     if (scpInput) scpInput.value = '';
+
+    document.querySelectorAll('.region-btn').forEach(btn => {
+      btn.classList.remove('active');
+      btn.setAttribute('aria-pressed', 'false');
+    });
 
     document.querySelectorAll('.type-chip-btn').forEach(btn => {
       btn.classList.remove('active');
