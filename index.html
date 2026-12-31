@@ -486,6 +486,7 @@
           category: 'pokemon',
           name: p.name,
           nameEn: p.nameEn || p.name_en || '',
+          aliases: p.aliases || [],
           dex: p.dex || 9999,
           raw: p,
           order: index
@@ -503,6 +504,7 @@
           category: 'move',
           name: moveName,
           nameEn: item.nameEn || item.name_en || '',
+          aliases: item.aliases || [],
           raw: item,
           order: moveIndex++
         });
@@ -514,9 +516,11 @@
     const normalizedQuery = normalizeText(query);
 
     const matches = allCandidates.filter(item => {
-      const targetText = currentMode === 'jaToEn' ? item.name : item.nameEn;
-      const normText = normalizeText(targetText);
-      return normText.includes(normalizedQuery);
+      // 和→英では略称も検索対象にする
+      const targets = currentMode === 'jaToEn'
+        ? [item.name, ...(item.aliases || [])]
+        : [item.nameEn];
+      return targets.some(text => normalizeText(text).includes(normalizedQuery));
     });
 
     matches.sort((a, b) => {

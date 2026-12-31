@@ -1789,6 +1789,13 @@
     return null;
   }
 
+  // 技名または略称が検索語を含むか判定
+  function isMoveNameMatch(moveName, query) {
+    const mData = getMoveData(moveName);
+    const q = normalizeText(query);
+    return [moveName, ...(mData?.aliases || [])].some(text => normalizeText(text).includes(q));
+  }
+
   function hasMoveEffect(mData, effKey) {
     if (!mData || !mData.effects || !Array.isArray(mData.effects)) return false;
 
@@ -1911,7 +1918,9 @@
 
       const matches = masterList.filter(item => {
         if (!query) return true;
-        return normalizeText(item).includes(query);
+        return listType === 'move'
+          ? isMoveNameMatch(item, query)
+          : normalizeText(item).includes(query);
       });
 
       sugListEl.innerHTML = '';
@@ -2293,7 +2302,7 @@
           ...(pokemon.move1 || []), ...(pokemon.LegacyMove1 || []),
           ...(pokemon.move2 || []), ...(pokemon.LegacyMove2 || [])
         ];
-        const checkMove = (mCond) => allMoves.some(mName => isTextMatch(mName, mCond));
+        const checkMove = (mCond) => allMoves.some(mName => isMoveNameMatch(mName, mCond));
         const moveMatched = moveOrSearch ? moveConds.some(checkMove) : moveConds.every(checkMove);
         sectionResults.push(moveMatched);
       }
@@ -2601,7 +2610,7 @@
             const mData = getMoveData(mName);
             if (!mData) return false;
 
-            const matchName = activeFilters.moveConds.some(c => isTextMatch(mName, c));
+            const matchName = activeFilters.moveConds.some(c => isMoveNameMatch(mName, c));
             const matchType1 = activeFilters.move1TypeConds.some(c => isTextMatch(mData.type, c));
             const matchEffect = activeFilters.selectedEffects.some(effKey => hasMoveEffect(mData, effKey));
 
@@ -2612,7 +2621,7 @@
             const mData = getMoveData(mName);
             if (!mData) return false;
 
-            const matchName = activeFilters.moveConds.some(c => isTextMatch(mName, c));
+            const matchName = activeFilters.moveConds.some(c => isMoveNameMatch(mName, c));
             const matchType2 = activeFilters.move2TypeConds.some(c => isTextMatch(mData.type, c));
             const matchEffect = activeFilters.selectedEffects.some(effKey => hasMoveEffect(mData, effKey));
 
